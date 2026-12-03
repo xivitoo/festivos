@@ -1,0 +1,6 @@
+{
+  "name": "Festivos by XivIoT",
+  "description": "Calendario laboral minimalista para consultar de un vistazo todos los días festivos nacionales, autonómicos, locales y puentes del año. Funciona 100% offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

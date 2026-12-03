@@ -1,0 +1,2741 @@
+{
+  "source": "Nager.Date",
+  "updatedAt": "2026-12-03T12:05:12.282Z",
+  "defaultCountry": "ES",
+  "countries": [
+    {
+      "countryCode": "AD",
+      "name": "Andorra"
+    },
+    {
+      "countryCode": "AG",
+      "name": "Antigua and Barbuda"
+    },
+    {
+      "countryCode": "AI",
+      "name": "Anguilla"
+    },
+    {
+      "countryCode": "AL",
+      "name": "Albania"
+    },
+    {
+      "countryCode": "AM",
+      "name": "Armenia"
+    },
+    {
+      "countryCode": "AO",
+      "name": "Angola"
+    },
+    {
+      "countryCode": "AR",
+      "name": "Argentina"
+    },
+    {
+      "countryCode": "AT",
+      "name": "Austria"
+    },
+    {
+      "countryCode": "AU",
+      "name": "Australia"
+    },
+    {
+      "countryCode": "AW",
+      "name": "Aruba"
+    },
+    {
+      "countryCode": "AX",
+      "name": "Åland Islands"
+    },
+    {
+      "countryCode": "BA",
+      "name": "Bosnia and Herzegovina"
+    },
+    {
+      "countryCode": "BB",
+      "name": "Barbados"
+    },
+    {
+      "countryCode": "BD",
+      "name": "Bangladesh"
+    },
+    {
+      "countryCode": "BE",
+      "name": "Belgium"
+    },
+    {
+      "countryCode": "BF",
+      "name": "Burkina Faso"
+    },
+    {
+      "countryCode": "BG",
+      "name": "Bulgaria"
+    },
+    {
+      "countryCode": "BH",
+      "name": "Bahrain"
+    },
+    {
+      "countryCode": "BI",
+      "name": "Burundi"
+    },
+    {
+      "countryCode": "BJ",
+      "name": "Benin"
+    },
+    {
+      "countryCode": "BL",
+      "name": "Saint Barthélemy"
+    },
+    {
+      "countryCode": "BM",
+      "name": "Bermuda"
+    },
+    {
+      "countryCode": "BO",
+      "name": "Bolivia"
+    },
+    {
+      "countryCode": "BQ",
+      "name": "Caribbean Netherlands"
+    },
+    {
+      "countryCode": "BR",
+      "name": "Brazil"
+    },
+    {
+      "countryCode": "BS",
+      "name": "Bahamas"
+    },
+    {
+      "countryCode": "BW",
+      "name": "Botswana"
+    },
+    {
+      "countryCode": "BY",
+      "name": "Belarus"
+    },
+    {
+      "countryCode": "BZ",
+      "name": "Belize"
+    },
+    {
+      "countryCode": "CA",
+      "name": "Canada"
+    },
+    {
+      "countryCode": "CC",
+      "name": "Cocos (Keeling) Islands"
+    },
+    {
+      "countryCode": "CD",
+      "name": "DR Congo"
+    },
+    {
+      "countryCode": "CF",
+      "name": "Central African Republic"
+    },
+    {
+      "countryCode": "CG",
+      "name": "Congo"
+    },
+    {
+      "countryCode": "CH",
+      "name": "Switzerland"
+    },
+    {
+      "countryCode": "CI",
+      "name": "Ivory Coast"
+    },
+    {
+      "countryCode": "CK",
+      "name": "Cook Islands"
+    },
+    {
+      "countryCode": "CL",
+      "name": "Chile"
+    },
+    {
+      "countryCode": "CM",
+      "name": "Cameroon"
+    },
+    {
+      "countryCode": "CN",
+      "name": "China"
+    },
+    {
+      "countryCode": "CO",
+      "name": "Colombia"
+    },
+    {
+      "countryCode": "CR",
+      "name": "Costa Rica"
+    },
+    {
+      "countryCode": "CU",
+      "name": "Cuba"
+    },
+    {
+      "countryCode": "CV",
+      "name": "Cape Verde"
+    },
+    {
+      "countryCode": "CW",
+      "name": "Curaçao"
+    },
+    {
+      "countryCode": "CX",
+      "name": "Christmas Island"
+    },
+    {
+      "countryCode": "CY",
+      "name": "Cyprus"
+    },
+    {
+      "countryCode": "CZ",
+      "name": "Czechia"
+    },
+    {
+      "countryCode": "DE",
+      "name": "Germany"
+    },
+    {
+      "countryCode": "DJ",
+      "name": "Djibouti"
+    },
+    {
+      "countryCode": "DK",
+      "name": "Denmark"
+    },
+    {
+      "countryCode": "DM",
+      "name": "Dominica"
+    },
+    {
+      "countryCode": "DO",
+      "name": "Dominican Republic"
+    },
+    {
+      "countryCode": "DZ",
+      "name": "Algeria"
+    },
+    {
+      "countryCode": "EC",
+      "name": "Ecuador"
+    },
+    {
+      "countryCode": "EE",
+      "name": "Estonia"
+    },
+    {
+      "countryCode": "EG",
+      "name": "Egypt"
+    },
+    {
+      "countryCode": "ER",
+      "name": "Eritrea"
+    },
+    {
+      "countryCode": "ES",
+      "name": "Spain"
+    },
+    {
+      "countryCode": "ET",
+      "name": "Ethiopia"
+    },
+    {
+      "countryCode": "FI",
+      "name": "Finland"
+    },
+    {
+      "countryCode": "FK",
+      "name": "Falkland Islands"
+    },
+    {
+      "countryCode": "FM",
+      "name": "Micronesia"
+    },
+    {
+      "countryCode": "FO",
+      "name": "Faroe Islands"
+    },
+    {
+      "countryCode": "FR",
+      "name": "France"
+    },
+    {
+      "countryCode": "GA",
+      "name": "Gabon"
+    },
+    {
+      "countryCode": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "countryCode": "GD",
+      "name": "Grenada"
+    },
+    {
+      "countryCode": "GE",
+      "name": "Georgia"
+    },
+    {
+      "countryCode": "GF",
+      "name": "French Guiana"
+    },
+    {
+      "countryCode": "GG",
+      "name": "Guernsey"
+    },
+    {
+      "countryCode": "GH",
+      "name": "Ghana"
+    },
+    {
+      "countryCode": "GI",
+      "name": "Gibraltar"
+    },
+    {
+      "countryCode": "GL",
+      "name": "Greenland"
+    },
+    {
+      "countryCode": "GM",
+      "name": "Gambia"
+    },
+    {
+      "countryCode": "GN",
+      "name": "Guinea"
+    },
+    {
+      "countryCode": "GP",
+      "name": "Guadeloupe"
+    },
+    {
+      "countryCode": "GQ",
+      "name": "Equatorial Guinea"
+    },
+    {
+      "countryCode": "GR",
+      "name": "Greece"
+    },
+    {
+      "countryCode": "GT",
+      "name": "Guatemala"
+    },
+    {
+      "countryCode": "GW",
+      "name": "Guinea-Bissau"
+    },
+    {
+      "countryCode": "GY",
+      "name": "Guyana"
+    },
+    {
+      "countryCode": "HK",
+      "name": "Hong Kong"
+    },
+    {
+      "countryCode": "HN",
+      "name": "Honduras"
+    },
+    {
+      "countryCode": "HR",
+      "name": "Croatia"
+    },
+    {
+      "countryCode": "HT",
+      "name": "Haiti"
+    },
+    {
+      "countryCode": "HU",
+      "name": "Hungary"
+    },
+    {
+      "countryCode": "ID",
+      "name": "Indonesia"
+    },
+    {
+      "countryCode": "IE",
+      "name": "Ireland"
+    },
+    {
+      "countryCode": "IM",
+      "name": "Isle of Man"
+    },
+    {
+      "countryCode": "IQ",
+      "name": "Iraq"
+    },
+    {
+      "countryCode": "IS",
+      "name": "Iceland"
+    },
+    {
+      "countryCode": "IT",
+      "name": "Italy"
+    },
+    {
+      "countryCode": "JE",
+      "name": "Jersey"
+    },
+    {
+      "countryCode": "JM",
+      "name": "Jamaica"
+    },
+    {
+      "countryCode": "JP",
+      "name": "Japan"
+    },
+    {
+      "countryCode": "KE",
+      "name": "Kenya"
+    },
+    {
+      "countryCode": "KH",
+      "name": "Cambodia"
+    },
+    {
+      "countryCode": "KI",
+      "name": "Kiribati"
+    },
+    {
+      "countryCode": "KM",
+      "name": "Comoros"
+    },
+    {
+      "countryCode": "KN",
+      "name": "Saint Kitts and Nevis"
+    },
+    {
+      "countryCode": "KR",
+      "name": "South Korea"
+    },
+    {
+      "countryCode": "KY",
+      "name": "Cayman Islands"
+    },
+    {
+      "countryCode": "KZ",
+      "name": "Kazakhstan"
+    },
+    {
+      "countryCode": "LC",
+      "name": "Saint Lucia"
+    },
+    {
+      "countryCode": "LI",
+      "name": "Liechtenstein"
+    },
+    {
+      "countryCode": "LR",
+      "name": "Liberia"
+    },
+    {
+      "countryCode": "LS",
+      "name": "Lesotho"
+    },
+    {
+      "countryCode": "LT",
+      "name": "Lithuania"
+    },
+    {
+      "countryCode": "LU",
+      "name": "Luxembourg"
+    },
+    {
+      "countryCode": "LV",
+      "name": "Latvia"
+    },
+    {
+      "countryCode": "LY",
+      "name": "Libya"
+    },
+    {
+      "countryCode": "MA",
+      "name": "Morocco"
+    },
+    {
+      "countryCode": "MC",
+      "name": "Monaco"
+    },
+    {
+      "countryCode": "MD",
+      "name": "Moldova"
+    },
+    {
+      "countryCode": "ME",
+      "name": "Montenegro"
+    },
+    {
+      "countryCode": "MF",
+      "name": "Saint Martin"
+    },
+    {
+      "countryCode": "MG",
+      "name": "Madagascar"
+    },
+    {
+      "countryCode": "MH",
+      "name": "Marshall Islands"
+    },
+    {
+      "countryCode": "MK",
+      "name": "North Macedonia"
+    },
+    {
+      "countryCode": "ML",
+      "name": "Mali"
+    },
+    {
+      "countryCode": "MN",
+      "name": "Mongolia"
+    },
+    {
+      "countryCode": "MP",
+      "name": "Northern Mariana Islands"
+    },
+    {
+      "countryCode": "MQ",
+      "name": "Martinique"
+    },
+    {
+      "countryCode": "MR",
+      "name": "Mauritania"
+    },
+    {
+      "countryCode": "MS",
+      "name": "Montserrat"
+    },
+    {
+      "countryCode": "MT",
+      "name": "Malta"
+    },
+    {
+      "countryCode": "MW",
+      "name": "Malawi"
+    },
+    {
+      "countryCode": "MX",
+      "name": "Mexico"
+    },
+    {
+      "countryCode": "MZ",
+      "name": "Mozambique"
+    },
+    {
+      "countryCode": "NA",
+      "name": "Namibia"
+    },
+    {
+      "countryCode": "NC",
+      "name": "New Caledonia"
+    },
+    {
+      "countryCode": "NE",
+      "name": "Niger"
+    },
+    {
+      "countryCode": "NF",
+      "name": "Norfolk Island"
+    },
+    {
+      "countryCode": "NG",
+      "name": "Nigeria"
+    },
+    {
+      "countryCode": "NI",
+      "name": "Nicaragua"
+    },
+    {
+      "countryCode": "NL",
+      "name": "Netherlands"
+    },
+    {
+      "countryCode": "NO",
+      "name": "Norway"
+    },
+    {
+      "countryCode": "NR",
+      "name": "Nauru"
+    },
+    {
+      "countryCode": "NU",
+      "name": "Niue"
+    },
+    {
+      "countryCode": "NZ",
+      "name": "New Zealand"
+    },
+    {
+      "countryCode": "PA",
+      "name": "Panama"
+    },
+    {
+      "countryCode": "PE",
+      "name": "Peru"
+    },
+    {
+      "countryCode": "PF",
+      "name": "French Polynesia"
+    },
+    {
+      "countryCode": "PG",
+      "name": "Papua New Guinea"
+    },
+    {
+      "countryCode": "PH",
+      "name": "Philippines"
+    },
+    {
+      "countryCode": "PL",
+      "name": "Poland"
+    },
+    {
+      "countryCode": "PM",
+      "name": "Saint Pierre and Miquelon"
+    },
+    {
+      "countryCode": "PN",
+      "name": "Pitcairn Islands"
+    },
+    {
+      "countryCode": "PR",
+      "name": "Puerto Rico"
+    },
+    {
+      "countryCode": "PT",
+      "name": "Portugal"
+    },
+    {
+      "countryCode": "PW",
+      "name": "Palau"
+    },
+    {
+      "countryCode": "PY",
+      "name": "Paraguay"
+    },
+    {
+      "countryCode": "RO",
+      "name": "Romania"
+    },
+    {
+      "countryCode": "RS",
+      "name": "Serbia"
+    },
+    {
+      "countryCode": "RU",
+      "name": "Russia"
+    },
+    {
+      "countryCode": "RW",
+      "name": "Rwanda"
+    },
+    {
+      "countryCode": "SB",
+      "name": "Solomon Islands"
+    },
+    {
+      "countryCode": "SC",
+      "name": "Seychelles"
+    },
+    {
+      "countryCode": "SD",
+      "name": "Sudan"
+    },
+    {
+      "countryCode": "SE",
+      "name": "Sweden"
+    },
+    {
+      "countryCode": "SG",
+      "name": "Singapore"
+    },
+    {
+      "countryCode": "SH",
+      "name": "Saint Helena, Ascension and Tristan da Cunha"
+    },
+    {
+      "countryCode": "SI",
+      "name": "Slovenia"
+    },
+    {
+      "countryCode": "SJ",
+      "name": "Svalbard and Jan Mayen"
+    },
+    {
+      "countryCode": "SK",
+      "name": "Slovakia"
+    },
+    {
+      "countryCode": "SL",
+      "name": "Sierra Leone"
+    },
+    {
+      "countryCode": "SM",
+      "name": "San Marino"
+    },
+    {
+      "countryCode": "SN",
+      "name": "Senegal"
+    },
+    {
+      "countryCode": "SO",
+      "name": "Somalia"
+    },
+    {
+      "countryCode": "SR",
+      "name": "Suriname"
+    },
+    {
+      "countryCode": "SS",
+      "name": "South Sudan"
+    },
+    {
+      "countryCode": "ST",
+      "name": "São Tomé and Príncipe"
+    },
+    {
+      "countryCode": "SV",
+      "name": "El Salvador"
+    },
+    {
+      "countryCode": "SX",
+      "name": "Sint Maarten"
+    },
+    {
+      "countryCode": "SY",
+      "name": "Syria"
+    },
+    {
+      "countryCode": "SZ",
+      "name": "Eswatini"
+    },
+    {
+      "countryCode": "TC",
+      "name": "Turks and Caicos Islands"
+    },
+    {
+      "countryCode": "TD",
+      "name": "Chad"
+    },
+    {
+      "countryCode": "TG",
+      "name": "Togo"
+    },
+    {
+      "countryCode": "TK",
+      "name": "Tokelau"
+    },
+    {
+      "countryCode": "TN",
+      "name": "Tunisia"
+    },
+    {
+      "countryCode": "TO",
+      "name": "Tonga"
+    },
+    {
+      "countryCode": "TR",
+      "name": "Türkiye"
+    },
+    {
+      "countryCode": "TT",
+      "name": "Trinidad and Tobago"
+    },
+    {
+      "countryCode": "TV",
+      "name": "Tuvalu"
+    },
+    {
+      "countryCode": "TZ",
+      "name": "Tanzania"
+    },
+    {
+      "countryCode": "UA",
+      "name": "Ukraine"
+    },
+    {
+      "countryCode": "UG",
+      "name": "Uganda"
+    },
+    {
+      "countryCode": "US",
+      "name": "United States"
+    },
+    {
+      "countryCode": "UY",
+      "name": "Uruguay"
+    },
+    {
+      "countryCode": "VA",
+      "name": "Vatican City"
+    },
+    {
+      "countryCode": "VC",
+      "name": "Saint Vincent and the Grenadines"
+    },
+    {
+      "countryCode": "VE",
+      "name": "Venezuela"
+    },
+    {
+      "countryCode": "VG",
+      "name": "British Virgin Islands"
+    },
+    {
+      "countryCode": "VI",
+      "name": "United States Virgin Islands"
+    },
+    {
+      "countryCode": "VN",
+      "name": "Vietnam"
+    },
+    {
+      "countryCode": "VU",
+      "name": "Vanuatu"
+    },
+    {
+      "countryCode": "WF",
+      "name": "Wallis and Futuna"
+    },
+    {
+      "countryCode": "WS",
+      "name": "Samoa"
+    },
+    {
+      "countryCode": "YE",
+      "name": "Yemen"
+    },
+    {
+      "countryCode": "ZA",
+      "name": "South Africa"
+    },
+    {
+      "countryCode": "ZM",
+      "name": "Zambia"
+    },
+    {
+      "countryCode": "ZW",
+      "name": "Zimbabwe"
+    }
+  ],
+  "holidaysByYear": {
+    "2025": [
+      {
+        "date": "2025-01-01",
+        "localName": "Año Nuevo",
+        "name": "New Year's Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-01-06",
+        "localName": "Día de Reyes / Epifanía del Señor",
+        "name": "Epiphany",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-02-28",
+        "localName": "Día de Andalucía",
+        "name": "Day of Andalucía",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AN"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-03-01",
+        "localName": "Dia de les Illes Balears",
+        "name": "Day of the Balearic Islands",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-IB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-04-17",
+        "localName": "Jueves Santo",
+        "name": "Maundy Thursday",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AN",
+          "ES-AR",
+          "ES-CL",
+          "ES-CM",
+          "ES-CN",
+          "ES-EX",
+          "ES-GA",
+          "ES-IB",
+          "ES-RI",
+          "ES-MD",
+          "ES-MC",
+          "ES-NC",
+          "ES-AS",
+          "ES-PV",
+          "ES-CB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-04-18",
+        "localName": "Viernes Santo",
+        "name": "Good Friday",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-04-21",
+        "localName": "Lunes de Pascua",
+        "name": "Easter Monday",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT",
+          "ES-IB",
+          "ES-RI",
+          "ES-NC",
+          "ES-PV",
+          "ES-VC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-04-23",
+        "localName": "Día de Castilla y León",
+        "name": "Castile and León Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CL"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-04-23",
+        "localName": "San Jorge (Día de Aragón)",
+        "name": "Day of Aragón",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AR"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-05-01",
+        "localName": "Fiesta del trabajo",
+        "name": "Labour Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-05-02",
+        "localName": "Fiesta de la Comunidad de Madrid",
+        "name": "Day of Madrid",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-MD"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-05-17",
+        "localName": "Día das Letras Galegas",
+        "name": "Galician Literature Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-GA"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-05-30",
+        "localName": "Día de Canarias",
+        "name": "Day of the Canary Islands",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CN"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-05-31",
+        "localName": "Día de la Región Castilla-La Mancha",
+        "name": "Day of Castilla-La Mancha",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CM"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-06-09",
+        "localName": "Día de La Rioja",
+        "name": "Day of La Rioja",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-RI"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-06-09",
+        "localName": "Día de la Región de Murcia",
+        "name": "Day of Murcia",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-MC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-06-19",
+        "localName": "Corpus Christi",
+        "name": "Corpus Christi",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CM"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-06-24",
+        "localName": "Sant Joan",
+        "name": "St. John's Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT",
+          "ES-VC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-07-25",
+        "localName": "Santiago Apóstol",
+        "name": "Santiago Apóstol",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-GA",
+          "ES-PV"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-07-28",
+        "localName": "Día de las Instituciones de Cantabria",
+        "name": "Day of the Cantabrian Institutions",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-08-15",
+        "localName": "Asunción",
+        "name": "Assumption",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-09-08",
+        "localName": "Día de Asturias",
+        "name": "Day of Asturias",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AS"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-09-08",
+        "localName": "Día de Extremadura",
+        "name": "Day of Extremadura",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-EX"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-09-11",
+        "localName": "Diada Nacional de Catalunya",
+        "name": "National Day of Catalonia",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-09-15",
+        "localName": "Festividad de la Bien Aparecida",
+        "name": "Feast of Our Lady of Bien Aparecida",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-10-09",
+        "localName": "Dia de la Comunitat Valenciana",
+        "name": "Day of the Valencian Community",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-VC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-10-12",
+        "localName": "Fiesta Nacional de España",
+        "name": "National Day of Spain",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-11-01",
+        "localName": "Día de todos los Santos",
+        "name": "All Saints Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-12-06",
+        "localName": "Día de la Constitución",
+        "name": "Constitution Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-12-08",
+        "localName": "Inmaculada Concepción",
+        "name": "Immaculate Conception",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-12-25",
+        "localName": "Navidad",
+        "name": "Christmas Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2025-12-26",
+        "localName": "Feast of Saint Stephen",
+        "name": "St. Stephen's Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      }
+    ],
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "localName": "Año Nuevo",
+        "name": "New Year's Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-01-06",
+        "localName": "Día de Reyes / Epifanía del Señor",
+        "name": "Epiphany",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-02-28",
+        "localName": "Día de Andalucía",
+        "name": "Day of Andalucía",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AN"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-03-01",
+        "localName": "Dia de les Illes Balears",
+        "name": "Day of the Balearic Islands",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-IB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-04-02",
+        "localName": "Jueves Santo",
+        "name": "Maundy Thursday",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AN",
+          "ES-AR",
+          "ES-CL",
+          "ES-CM",
+          "ES-CN",
+          "ES-EX",
+          "ES-GA",
+          "ES-IB",
+          "ES-RI",
+          "ES-MD",
+          "ES-MC",
+          "ES-NC",
+          "ES-AS",
+          "ES-PV",
+          "ES-CB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-04-03",
+        "localName": "Viernes Santo",
+        "name": "Good Friday",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-04-06",
+        "localName": "Lunes de Pascua",
+        "name": "Easter Monday",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT",
+          "ES-IB",
+          "ES-RI",
+          "ES-NC",
+          "ES-PV",
+          "ES-VC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-04-23",
+        "localName": "Día de Castilla y León",
+        "name": "Castile and León Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CL"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-04-23",
+        "localName": "San Jorge (Día de Aragón)",
+        "name": "Day of Aragón",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AR"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-05-01",
+        "localName": "Fiesta del trabajo",
+        "name": "Labour Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-05-02",
+        "localName": "Fiesta de la Comunidad de Madrid",
+        "name": "Day of Madrid",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-MD"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-05-17",
+        "localName": "Día das Letras Galegas",
+        "name": "Galician Literature Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-GA"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-05-30",
+        "localName": "Día de Canarias",
+        "name": "Day of the Canary Islands",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CN"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-05-31",
+        "localName": "Día de la Región Castilla-La Mancha",
+        "name": "Day of Castilla-La Mancha",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CM"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-06-04",
+        "localName": "Corpus Christi",
+        "name": "Corpus Christi",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CM"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-06-09",
+        "localName": "Día de La Rioja",
+        "name": "Day of La Rioja",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-RI"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-06-09",
+        "localName": "Día de la Región de Murcia",
+        "name": "Day of Murcia",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-MC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-06-24",
+        "localName": "Sant Joan",
+        "name": "St. John's Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT",
+          "ES-VC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-07-25",
+        "localName": "Santiago Apóstol",
+        "name": "Santiago Apóstol",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-GA",
+          "ES-PV"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-07-28",
+        "localName": "Día de las Instituciones de Cantabria",
+        "name": "Day of the Cantabrian Institutions",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-08-15",
+        "localName": "Asunción",
+        "name": "Assumption",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-09-08",
+        "localName": "Día de Asturias",
+        "name": "Day of Asturias",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AS"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-09-08",
+        "localName": "Día de Extremadura",
+        "name": "Day of Extremadura",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-EX"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-09-11",
+        "localName": "Diada Nacional de Catalunya",
+        "name": "National Day of Catalonia",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-09-15",
+        "localName": "Festividad de la Bien Aparecida",
+        "name": "Feast of Our Lady of Bien Aparecida",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-10-09",
+        "localName": "Dia de la Comunitat Valenciana",
+        "name": "Day of the Valencian Community",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-VC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-10-12",
+        "localName": "Fiesta Nacional de España",
+        "name": "National Day of Spain",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-11-01",
+        "localName": "Día de todos los Santos",
+        "name": "All Saints Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "localName": "Día de la Constitución",
+        "name": "Constitution Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "localName": "Inmaculada Concepción",
+        "name": "Immaculate Conception",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "localName": "Navidad",
+        "name": "Christmas Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "localName": "Feast of Saint Stephen",
+        "name": "St. Stephen's Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "localName": "Año Nuevo",
+        "name": "New Year's Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "localName": "Día de Reyes / Epifanía del Señor",
+        "name": "Epiphany",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-02-28",
+        "localName": "Día de Andalucía",
+        "name": "Day of Andalucía",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AN"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-03-01",
+        "localName": "Dia de les Illes Balears",
+        "name": "Day of the Balearic Islands",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-IB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-03-25",
+        "localName": "Jueves Santo",
+        "name": "Maundy Thursday",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AN",
+          "ES-AR",
+          "ES-CL",
+          "ES-CM",
+          "ES-CN",
+          "ES-EX",
+          "ES-GA",
+          "ES-IB",
+          "ES-RI",
+          "ES-MD",
+          "ES-MC",
+          "ES-NC",
+          "ES-AS",
+          "ES-PV",
+          "ES-CB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-03-26",
+        "localName": "Viernes Santo",
+        "name": "Good Friday",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-03-29",
+        "localName": "Lunes de Pascua",
+        "name": "Easter Monday",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT",
+          "ES-IB",
+          "ES-RI",
+          "ES-NC",
+          "ES-PV",
+          "ES-VC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-04-23",
+        "localName": "Día de Castilla y León",
+        "name": "Castile and León Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CL"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-04-23",
+        "localName": "San Jorge (Día de Aragón)",
+        "name": "Day of Aragón",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AR"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-05-01",
+        "localName": "Fiesta del trabajo",
+        "name": "Labour Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-05-02",
+        "localName": "Fiesta de la Comunidad de Madrid",
+        "name": "Day of Madrid",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-MD"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-05-17",
+        "localName": "Día das Letras Galegas",
+        "name": "Galician Literature Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-GA"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-05-27",
+        "localName": "Corpus Christi",
+        "name": "Corpus Christi",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CM"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-05-30",
+        "localName": "Día de Canarias",
+        "name": "Day of the Canary Islands",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CN"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-05-31",
+        "localName": "Día de la Región Castilla-La Mancha",
+        "name": "Day of Castilla-La Mancha",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CM"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-06-09",
+        "localName": "Día de La Rioja",
+        "name": "Day of La Rioja",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-RI"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-06-09",
+        "localName": "Día de la Región de Murcia",
+        "name": "Day of Murcia",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-MC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-06-24",
+        "localName": "Sant Joan",
+        "name": "St. John's Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT",
+          "ES-VC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-07-25",
+        "localName": "Santiago Apóstol",
+        "name": "Santiago Apóstol",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-GA",
+          "ES-PV"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-07-28",
+        "localName": "Día de las Instituciones de Cantabria",
+        "name": "Day of the Cantabrian Institutions",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-08-15",
+        "localName": "Asunción",
+        "name": "Assumption",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-09-08",
+        "localName": "Día de Asturias",
+        "name": "Day of Asturias",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AS"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-09-08",
+        "localName": "Día de Extremadura",
+        "name": "Day of Extremadura",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-EX"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-09-11",
+        "localName": "Diada Nacional de Catalunya",
+        "name": "National Day of Catalonia",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-09-15",
+        "localName": "Festividad de la Bien Aparecida",
+        "name": "Feast of Our Lady of Bien Aparecida",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-10-09",
+        "localName": "Dia de la Comunitat Valenciana",
+        "name": "Day of the Valencian Community",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-VC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-10-12",
+        "localName": "Fiesta Nacional de España",
+        "name": "National Day of Spain",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-11-01",
+        "localName": "Día de todos los Santos",
+        "name": "All Saints Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-12-06",
+        "localName": "Día de la Constitución",
+        "name": "Constitution Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-12-08",
+        "localName": "Inmaculada Concepción",
+        "name": "Immaculate Conception",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-12-25",
+        "localName": "Navidad",
+        "name": "Christmas Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2027-12-26",
+        "localName": "Feast of Saint Stephen",
+        "name": "St. Stephen's Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "localName": "Año Nuevo",
+        "name": "New Year's Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-01-06",
+        "localName": "Día de Reyes / Epifanía del Señor",
+        "name": "Epiphany",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-02-28",
+        "localName": "Día de Andalucía",
+        "name": "Day of Andalucía",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AN"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-03-01",
+        "localName": "Dia de les Illes Balears",
+        "name": "Day of the Balearic Islands",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-IB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-04-13",
+        "localName": "Jueves Santo",
+        "name": "Maundy Thursday",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AN",
+          "ES-AR",
+          "ES-CL",
+          "ES-CM",
+          "ES-CN",
+          "ES-EX",
+          "ES-GA",
+          "ES-IB",
+          "ES-RI",
+          "ES-MD",
+          "ES-MC",
+          "ES-NC",
+          "ES-AS",
+          "ES-PV",
+          "ES-CB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-04-14",
+        "localName": "Viernes Santo",
+        "name": "Good Friday",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-04-17",
+        "localName": "Lunes de Pascua",
+        "name": "Easter Monday",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT",
+          "ES-IB",
+          "ES-RI",
+          "ES-NC",
+          "ES-PV",
+          "ES-VC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-04-23",
+        "localName": "Día de Castilla y León",
+        "name": "Castile and León Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CL"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-04-24",
+        "localName": "San Jorge (Día de Aragón)",
+        "name": "Day of Aragón",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AR"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-05-01",
+        "localName": "Fiesta del trabajo",
+        "name": "Labour Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-05-02",
+        "localName": "Fiesta de la Comunidad de Madrid",
+        "name": "Day of Madrid",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-MD"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-05-17",
+        "localName": "Día das Letras Galegas",
+        "name": "Galician Literature Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-GA"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-05-30",
+        "localName": "Día de Canarias",
+        "name": "Day of the Canary Islands",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CN"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-05-31",
+        "localName": "Día de la Región Castilla-La Mancha",
+        "name": "Day of Castilla-La Mancha",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CM"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-06-09",
+        "localName": "Día de La Rioja",
+        "name": "Day of La Rioja",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-RI"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-06-09",
+        "localName": "Día de la Región de Murcia",
+        "name": "Day of Murcia",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-MC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-06-15",
+        "localName": "Corpus Christi",
+        "name": "Corpus Christi",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CM"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-06-24",
+        "localName": "Sant Joan",
+        "name": "St. John's Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT",
+          "ES-VC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-07-28",
+        "localName": "Día de las Instituciones de Cantabria",
+        "name": "Day of the Cantabrian Institutions",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-08-15",
+        "localName": "Asunción",
+        "name": "Assumption",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-09-08",
+        "localName": "Día de Asturias",
+        "name": "Day of Asturias",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-AS"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-09-08",
+        "localName": "Día de Extremadura",
+        "name": "Day of Extremadura",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-EX"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-09-11",
+        "localName": "Diada Nacional de Catalunya",
+        "name": "National Day of Catalonia",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-09-15",
+        "localName": "Festividad de la Bien Aparecida",
+        "name": "Feast of Our Lady of Bien Aparecida",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CB"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-10-09",
+        "localName": "Dia de la Comunitat Valenciana",
+        "name": "Day of the Valencian Community",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-VC"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-10-12",
+        "localName": "Fiesta Nacional de España",
+        "name": "National Day of Spain",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-11-01",
+        "localName": "Día de todos los Santos",
+        "name": "All Saints Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-12-06",
+        "localName": "Día de la Constitución",
+        "name": "Constitution Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-12-08",
+        "localName": "Inmaculada Concepción",
+        "name": "Immaculate Conception",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-12-25",
+        "localName": "Navidad",
+        "name": "Christmas Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": true,
+        "counties": null,
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      },
+      {
+        "date": "2028-12-26",
+        "localName": "Feast of Saint Stephen",
+        "name": "St. Stephen's Day",
+        "countryCode": "ES",
+        "fixed": false,
+        "global": false,
+        "counties": [
+          "ES-CT"
+        ],
+        "launchYear": null,
+        "types": [
+          "Public"
+        ]
+      }
+    ]
+  }
+}

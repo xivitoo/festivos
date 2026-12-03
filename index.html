@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="content-language" content="es-ES" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <title>Festivos by XivIoT – Calendario laboral, festivos y puentes</title>
+    <meta
+      name="description"
+      content="Consulta de un vistazo los festivos nacionales, autonómicos y locales del año y descubre los mejores puentes con Festivos by XivIoT. Funciona 100% offline."
+    />
+    <meta
+      name="keywords"
+      content="festivos, calendario laboral, puentes, dias festivos España, festivos comunidades autonomas, calendario festivos offline, Festivos by XivIoT, XivIoT"
+    />
+    <meta name="author" content="XivIoT" />
+    <meta name="publisher" content="XivIoT" />
+    <meta name="creator" content="XivIoT" />
+    <meta name="application-name" content="Festivos by XivIoT" />
+    <meta name="robots" content="index, follow" />
+    <meta name="geo.region" content="ES" />
+
+    <link rel="canonical" href="https://xiviot.github.io/festivos/" />
+    <link rel="alternate" hreflang="es-ES" href="https://xiviot.github.io/festivos/" />
+    <link rel="alternate" hreflang="x-default" href="https://xiviot.github.io/festivos/" />
+
+    <!-- PWA & iOS Safari Meta -->
+    <meta name="theme-color" content="#fafafa" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Festivos by XivIoT" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/pwa-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="./icons/pwa-512x512.png" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="Festivos by XivIoT" />
+    <meta property="og:title" content="Festivos by XivIoT – Calendario laboral, festivos y puentes" />
+    <meta
+      property="og:description"
+      content="Consulta de un vistazo los festivos nacionales, autonómicos y locales del año y descubre los mejores puentes con Festivos by XivIoT."
+    />
+    <meta property="og:url" content="https://xiviot.github.io/festivos/" />
+    <meta property="og:image" content="./og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Festivos by XivIoT – Calendario laboral, festivos y puentes" />
+    <meta
+      name="twitter:description"
+      content="Consulta todos los días festivos nacionales, autonómicos, locales y puentes del año. Funciona 100% offline."
+    />
+    <meta name="twitter:image" content="./og-image.png" />
+
+    <!-- Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Initial Theme Restoration (prevents flash before React hydration) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('festivos_xiviot_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', '#0f0f0f');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Schema.org Structured Data (@graph) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://xiviot.github.io/festivos/#organization",
+            "name": "XivIoT",
+            "url": "https://xiviot.github.io/festivos/"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://xiviot.github.io/festivos/#website",
+            "name": "Festivos by XivIoT",
+            "url": "https://xiviot.github.io/festivos/",
+            "inLanguage": "es-ES",
+            "publisher": {
+              "@id": "https://xiviot.github.io/festivos/#organization"
+            }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://xiviot.github.io/festivos/#app",
+            "name": "Festivos by XivIoT",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "All",
+            "inLanguage": "es-ES",
+            "description": "Aplicación web progresiva para consultar días festivos nacionales, autonómicos y locales, calcular puentes del año y funcionar 100% sin conexión.",
+            "creator": {
+              "@id": "https://xiviot.github.io/festivos/#organization"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "HowTo",
+            "name": "Cómo consultar festivos y puentes del año en Festivos by XivIoT",
+            "inLanguage": "es-ES",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Selecciona país, comunidad autónoma y año",
+                "text": "Elige España o cualquier otro país disponible junto a tu comunidad autónoma o región."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Añade tus festivos locales",
+                "text": "Introduce los festivos municipales de tu localidad para integrarlos automáticamente en el calendario."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Consulta los puentes detectados",
+                "text": "Revisa la pestaña Puentes para ver qué días laborables pedir y cuántos días libres seguidos consigues."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué tipos de festivos muestra Festivos by XivIoT?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Muestra festivos nacionales, festivos autonómicos o regionales de cada comunidad y los festivos locales que añadas manualmente."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo detecta los puentes del año?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Analiza festivos en martes o jueves junto a fines de semana, días laborables aislados entre festivos y fines de semana largos naturales."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Funciona Festivos by XivIoT sin conexión a internet?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Una vez cargado un territorio, el calendario completo se guarda en caché local y en el Service Worker para consultarlo 100% offline."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <main style="max-width: 720px; margin: 48px auto; padding: 0 20px; font-family: system-ui, sans-serif;">
+        <h1>Festivos by XivIoT – Calendario laboral, festivos y puentes</h1>
+        <p>
+          Consulta de un vistazo los días festivos nacionales, autonómicos y locales del año, calcula tus próximos puentes y guarda tu calendario para usarlo 100 % sin conexión.
+        </p>
+      </main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
