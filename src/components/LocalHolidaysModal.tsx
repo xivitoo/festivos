@@ -3,6 +3,7 @@ import {Pencil, Plus, Trash2, X} from 'lucide-react';
 import type {LocalHoliday} from '../types/holidays';
 import {formatDateFullEs} from '../utils/dateUtils';
 import {getRegionDisplayName} from '../utils/territories';
+import {BackToSuiteButton} from './BackToSuiteButton';
 
 interface LocalHolidaysModalProps {
   isOpen: boolean;
@@ -91,23 +92,26 @@ export const LocalHolidaysModal: React.FC<LocalHolidaysModalProps> = ({
       className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/60 p-0 sm:p-4"
     >
       <div className="w-full sm:max-w-lg max-h-[90vh] flex flex-col rounded-t-2xl sm:rounded-2xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 shadow-xl overflow-hidden">
-        <div className="flex items-center justify-between gap-4 px-5 py-4 border-b border-neutral-200 dark:border-neutral-800">
-          <div>
-            <h2 id="local-holidays-modal-title" className="text-base font-bold text-neutral-900 dark:text-white">
+        <div className="flex items-center justify-between gap-3 px-5 py-4 border-b border-neutral-200 dark:border-neutral-800">
+          <div className="min-w-0">
+            <h2 id="local-holidays-modal-title" className="text-base font-bold text-neutral-900 dark:text-white truncate">
               Festivos locales
             </h2>
-            <p className="text-xs text-neutral-500 dark:text-neutral-400">
-              {getRegionDisplayName(countryCode, regionCode)} · Se guardan en este dispositivo
+            <p className="text-xs text-neutral-500 dark:text-neutral-400 truncate">
+              {getRegionDisplayName(countryCode, regionCode)} · Guardado local
             </p>
           </div>
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label="Cerrar gestor de festivos locales"
-            className="min-w-[44px] min-h-[44px] -mr-2 flex items-center justify-center rounded-lg text-neutral-500 hover:text-neutral-900 dark:hover:text-white hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
-          >
-            <X className="w-5 h-5" />
-          </button>
+          <div className="flex items-center gap-1.5 shrink-0">
+            <BackToSuiteButton />
+            <button
+              type="button"
+              onClick={onClose}
+              aria-label="Cerrar gestor de festivos locales"
+              className="min-w-[44px] min-h-[44px] -mr-2 flex items-center justify-center rounded-lg text-neutral-500 hover:text-neutral-900 dark:hover:text-white hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+            >
+              <X className="w-5 h-5" />
+            </button>
+          </div>
         </div>
 
         <div className="flex-1 overflow-y-auto p-5 space-y-6">

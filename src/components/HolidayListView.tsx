@@ -78,7 +78,7 @@ export const HolidayListView: React.FC<HolidayListViewProps> = ({
         <div
           role="tablist"
           aria-label="Filtrar listado de festivos"
-          className="inline-flex items-center p-1 rounded-lg bg-neutral-100 dark:bg-neutral-800 border border-neutral-200 dark:border-neutral-800 overflow-x-auto max-w-full"
+          className="inline-flex flex-wrap items-center p-1 rounded-lg bg-neutral-100 dark:bg-neutral-800 border border-neutral-200 dark:border-neutral-800 max-w-full"
         >
           {(
             [

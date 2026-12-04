@@ -11,6 +11,7 @@ import {
   WifiOff,
   X,
 } from 'lucide-react';
+import {BackToSuiteButton} from './components/BackToSuiteButton';
 import {BridgesView} from './components/BridgesView';
 import {CalendarView} from './components/CalendarView';
 import {CountdownHero} from './components/CountdownHero';
@@ -288,82 +289,94 @@ export default function App() {
           </span>
         </div>
 
-        <div className="flex items-center gap-1 shrink-0">
-          <button
-            type="button"
-            onClick={() => setMobileTerritoryOpen(true)}
-            aria-label="Cambiar país, comunidad y año"
-            className="inline-flex items-center gap-1 min-h-[44px] px-2.5 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-900 text-xs font-semibold text-neutral-900 dark:text-white whitespace-nowrap max-w-[132px]"
-          >
-            <MapPin className="w-3.5 h-3.5 shrink-0 text-neutral-500" aria-hidden="true" />
-            <span className="truncate font-mono tabular-nums">
-              {regionCode ? regionCode.replace(`${countryCode}-`, '') : countryCode} · {year}
-            </span>
-          </button>
+        <BackToSuiteButton compact />
+      </header>
 
+      {/* MOBILE CONTROLS SUB-BAR */}
+      <div className="lg:hidden px-3 py-2 bg-white dark:bg-neutral-950 border-b border-neutral-200 dark:border-neutral-800 flex items-center justify-between gap-2">
+        <button
+          type="button"
+          onClick={() => setMobileTerritoryOpen(true)}
+          aria-label="Cambiar país, comunidad y año"
+          className="inline-flex items-center gap-1.5 min-h-[44px] px-3 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-900 text-xs font-semibold text-neutral-900 dark:text-white whitespace-nowrap min-w-0"
+        >
+          <MapPin className="w-3.5 h-3.5 shrink-0 text-neutral-500" aria-hidden="true" />
+          <span className="truncate font-mono tabular-nums">
+            {regionCode ? regionCode.replace(`${countryCode}-`, '') : countryCode} · {year}
+          </span>
+        </button>
+
+        <div className="flex items-center gap-1.5 shrink-0">
           <span
             title={connectivityLabel}
             aria-label={connectivityLabel}
-            className="min-w-[32px] min-h-[44px] flex items-center justify-center text-neutral-600 dark:text-neutral-300"
+            className="inline-flex items-center gap-1.5 px-2 min-h-[44px] text-xs font-medium text-neutral-600 dark:text-neutral-300 whitespace-nowrap"
           >
             {!isOnline || usingSavedCache ? (
-              <WifiOff className="w-4 h-4 text-amber-600 dark:text-amber-400" aria-hidden="true" />
+              <WifiOff className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0" aria-hidden="true" />
             ) : (
-              <Wifi className="w-4 h-4 text-neutral-700 dark:text-neutral-300" aria-hidden="true" />
+              <Wifi className="w-4 h-4 text-neutral-700 dark:text-neutral-300 shrink-0" aria-hidden="true" />
             )}
+            <span className="hidden xs:inline">{!isOnline || usingSavedCache ? 'Offline' : 'Online'}</span>
           </span>
 
           <button
             type="button"
             onClick={toggleTheme}
             aria-label={theme === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}
-            className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-lg text-neutral-700 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800"
+            className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl border border-neutral-200 dark:border-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
           >
             {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
           </button>
 
           <PWAInstallButton compact />
         </div>
-      </header>
+      </div>
 
-      {/* DESKTOP FIXED LEFT SIDEBAR */}
-      <aside className="hidden lg:flex lg:flex-col lg:w-88 xl:w-96 shrink-0 h-screen sticky top-0 border-r border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950">
-        <div className="flex-1 overflow-y-auto p-5 space-y-6">
-          {/* Brand + Theme + Install */}
-          <div className="flex items-center justify-between gap-3">
-            <div className="flex items-center gap-3 min-w-0">
+      {/* DESKTOP LEFT SIDEBAR */}
+      <aside className="hidden lg:flex lg:flex-col lg:justify-between lg:w-88 xl:w-96 shrink-0 border-r border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950">
+        <div className="p-5 space-y-5">
+          {/* Brand + Back to Suite */}
+          <div className="flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2.5 min-w-0">
               <img
                 src={LOGO_SRC}
                 alt="Logo de Festivos by XivIoT"
                 referrerPolicy="no-referrer"
-                className="w-10 h-10 rounded-xl object-cover bg-black shrink-0 border border-neutral-200 dark:border-neutral-800"
+                className="w-9 h-9 rounded-xl object-cover bg-black shrink-0 border border-neutral-200 dark:border-neutral-800"
               />
               <div className="min-w-0">
-                <p className="text-base font-bold tracking-tight text-neutral-900 dark:text-white truncate">
+                <p className="text-sm font-bold tracking-tight text-neutral-900 dark:text-white truncate">
                   Festivos by XivIoT
                 </p>
-                <p className="inline-flex items-center gap-1.5 text-[11px] font-medium text-neutral-500 dark:text-neutral-400">
+                <p className="inline-flex items-center gap-1.5 text-[11px] font-medium text-neutral-500 dark:text-neutral-400 truncate">
                   {!isOnline || usingSavedCache ? (
-                    <WifiOff className="w-3 h-3 text-amber-600 dark:text-amber-400" aria-hidden="true" />
+                    <WifiOff className="w-3 h-3 text-amber-600 dark:text-amber-400 shrink-0" aria-hidden="true" />
                   ) : (
-                    <Wifi className="w-3 h-3" aria-hidden="true" />
+                    <Wifi className="w-3 h-3 shrink-0" aria-hidden="true" />
                   )}
-                  <span>{connectivityLabel}</span>
+                  <span className="truncate">{connectivityLabel}</span>
                 </p>
               </div>
             </div>
 
+            <BackToSuiteButton />
+          </div>
+
+          {/* Theme + Install Controls */}
+          <div className="flex items-center gap-2">
             <button
               type="button"
               onClick={toggleTheme}
               aria-label={theme === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}
-              className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-lg border border-neutral-200 dark:border-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors shrink-0"
+              className="inline-flex items-center justify-center gap-2 min-h-[44px] px-3 py-2 rounded-xl border border-neutral-200 dark:border-neutral-800 text-xs font-semibold text-neutral-700 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors whitespace-nowrap shrink-0"
             >
-              {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+              {theme === 'dark' ? <Sun className="w-4 h-4 shrink-0" /> : <Moon className="w-4 h-4 shrink-0" />}
+              <span>{theme === 'dark' ? 'Claro' : 'Oscuro'}</span>
             </button>
-          </div>
 
-          <PWAInstallButton />
+            <PWAInstallButton />
+          </div>
 
           {/* Territory & Year Selectors */}
           <TerritorySelectors
@@ -569,7 +582,7 @@ export default function App() {
           )}
 
           {/* Mobile Footer */}
-          <footer className="lg:hidden pt-6 mt-6 border-t border-neutral-200 dark:border-neutral-800 flex items-center justify-between gap-3">
+          <footer className="lg:hidden pt-6 mt-6 border-t border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-3">
             <div>
               <p className="text-xs font-semibold text-neutral-900 dark:text-white">
                 Festivos by XivIoT
@@ -578,7 +591,10 @@ export default function App() {
                 {connectivityLabel}
               </p>
             </div>
-            <KofiFooterButton />
+            <div className="flex items-center gap-2">
+              <BackToSuiteButton />
+              <KofiFooterButton />
+            </div>
           </footer>
         </div>
       </main>
@@ -619,18 +635,21 @@ export default function App() {
           className="lg:hidden fixed inset-0 z-50 flex items-end justify-center bg-black/60"
         >
           <div className="w-full rounded-t-2xl border-t border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 p-5 space-y-4 max-h-[85vh] overflow-y-auto">
-            <div className="flex items-center justify-between gap-3">
-              <h2 id="mobile-territory-title" className="text-base font-bold text-neutral-900 dark:text-white">
+            <div className="flex items-center justify-between gap-2">
+              <h2 id="mobile-territory-title" className="text-base font-bold text-neutral-900 dark:text-white min-w-0 truncate">
                 Territorio y año
               </h2>
-              <button
-                type="button"
-                onClick={() => setMobileTerritoryOpen(false)}
-                aria-label="Cerrar selector de territorio"
-                className="min-w-[44px] min-h-[44px] -mr-2 flex items-center justify-center rounded-lg text-neutral-500 hover:text-neutral-900 dark:hover:text-white"
-              >
-                <X className="w-5 h-5" />
-              </button>
+              <div className="flex items-center gap-1.5 shrink-0">
+                <BackToSuiteButton />
+                <button
+                  type="button"
+                  onClick={() => setMobileTerritoryOpen(false)}
+                  aria-label="Cerrar selector de territorio"
+                  className="min-w-[44px] min-h-[44px] -mr-2 flex items-center justify-center rounded-lg text-neutral-500 hover:text-neutral-900 dark:hover:text-white"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+              </div>
             </div>
 
             <TerritorySelectors

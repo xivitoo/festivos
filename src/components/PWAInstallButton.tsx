@@ -1,6 +1,7 @@
 import React, {useState} from 'react';
 import {Download, Share, PlusSquare, X} from 'lucide-react';
 import {usePWAInstall} from '../hooks/usePWAInstall';
+import {BackToSuiteButton} from './BackToSuiteButton';
 
 interface PWAInstallButtonProps {
   compact?: boolean;
@@ -59,18 +60,21 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({compact = fal
             className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/60 p-4"
           >
             <div className="w-full max-w-sm rounded-2xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 p-5 shadow-xl">
-              <div className="flex items-center justify-between gap-3">
-                <h3 id="ios-pwa-title" className="text-base font-bold text-neutral-900 dark:text-white">
-                  Instalar Festivos by XivIoT en iOS
+              <div className="flex items-center justify-between gap-2">
+                <h3 id="ios-pwa-title" className="text-base font-bold text-neutral-900 dark:text-white min-w-0 truncate">
+                  Instalar en iOS
                 </h3>
-                <button
-                  type="button"
-                  onClick={() => setShowIOSGuide(false)}
-                  aria-label="Cerrar guía de instalación"
-                  className="min-w-[44px] min-h-[44px] -mr-2 flex items-center justify-center rounded-lg text-neutral-500 hover:text-neutral-900 dark:hover:text-white"
-                >
-                  <X className="w-4 h-4" />
-                </button>
+                <div className="flex items-center gap-1 shrink-0">
+                  <BackToSuiteButton compact />
+                  <button
+                    type="button"
+                    onClick={() => setShowIOSGuide(false)}
+                    aria-label="Cerrar guía de instalación"
+                    className="min-w-[44px] min-h-[44px] -mr-2 flex items-center justify-center rounded-lg text-neutral-500 hover:text-neutral-900 dark:hover:text-white"
+                  >
+                    <X className="w-4 h-4" />
+                  </button>
+                </div>
               </div>
               <ol className="mt-4 space-y-3 text-sm text-neutral-700 dark:text-neutral-300">
                 <li className="flex items-start gap-3">
