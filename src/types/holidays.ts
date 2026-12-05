@@ -17,13 +17,20 @@ export interface NagerPublicHoliday {
   types: string[];
 }
 
-export interface LocalHoliday {
+export interface CityOption {
   id: string;
-  date: string; // YYYY-MM-DD (or if recurring, uses month-day for any year)
   name: string;
+  subtitle: string;
   countryCode: string;
-  regionCode: string; // '' means whole country, or specific region code like 'ES-MD'
-  recurring: boolean;
+  regionCode: string;
+  ancestorCodes?: string[];
+  esMeta?: {
+    regionSlug: string;
+    provinceSlug: string;
+    citySlug: string;
+    regionName: string;
+    provinceName: string;
+  };
 }
 
 export interface UnifiedHoliday {
@@ -34,9 +41,6 @@ export interface UnifiedHoliday {
   scope: HolidayScope;
   countryCode: string;
   counties: string[] | null;
-  isCustomLocal?: boolean;
-  recurring?: boolean;
-  localId?: string;
 }
 
 export type BridgeKind = 'bridge' | 'long_weekend';
@@ -55,7 +59,7 @@ export interface BridgeOpportunity {
 
 export interface UserPreferences {
   countryCode: string;
-  regionCode: string;
+  cityId: string;
   year: number;
   calendarMode: 'monthly' | 'annual';
 }

@@ -1,5 +1,5 @@
 import React, {useMemo, useState} from 'react';
-import {Plus, Search, Trash2} from 'lucide-react';
+import {Search} from 'lucide-react';
 import type {HolidayScope, UnifiedHoliday} from '../types/holidays';
 import {formatDateShortEs, formatWeekdayEs} from '../utils/dateUtils';
 
@@ -8,8 +8,6 @@ interface HolidayListViewProps {
   todayIso: string;
   holidays: UnifiedHoliday[];
   onSelectDate: (iso: string) => void;
-  onOpenLocalModal: () => void;
-  onDeleteLocalHoliday: (localId: string) => void;
 }
 
 type ListFilter = 'all' | 'national' | 'regional' | 'local' | 'upcoming';
@@ -31,8 +29,6 @@ export const HolidayListView: React.FC<HolidayListViewProps> = ({
   todayIso,
   holidays,
   onSelectDate,
-  onOpenLocalModal,
-  onDeleteLocalHoliday,
 }) => {
   const [filter, setFilter] = useState<ListFilter>('all');
   const [query, setQuery] = useState('');
@@ -53,24 +49,13 @@ export const HolidayListView: React.FC<HolidayListViewProps> = ({
 
   return (
     <div className="space-y-5">
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <div>
-          <h2 className="text-xl font-bold tracking-tight text-neutral-900 dark:text-white">
-            Listado de festivos <span className="font-mono tabular-nums">{year}</span>
-          </h2>
-          <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-400 font-mono tabular-nums">
-            {filtered.length} {filtered.length === 1 ? 'festivo mostrado' : 'festivos mostrados'}
-          </p>
-        </div>
-
-        <button
-          type="button"
-          onClick={onOpenLocalModal}
-          className="inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2 rounded-lg bg-neutral-900 text-white dark:bg-white dark:text-neutral-950 text-xs font-semibold hover:opacity-90 transition-opacity whitespace-nowrap self-start"
-        >
-          <Plus className="w-4 h-4" />
-          <span>Gestionar festivos locales</span>
-        </button>
+      <div>
+        <h2 className="text-xl font-bold tracking-tight text-neutral-900 dark:text-white">
+          Listado de festivos <span className="font-mono tabular-nums">{year}</span>
+        </h2>
+        <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-400 font-mono tabular-nums">
+          {filtered.length} {filtered.length === 1 ? 'festivo mostrado' : 'festivos mostrados'}
+        </p>
       </div>
 
       {/* Filters + Search */}
@@ -129,7 +114,7 @@ export const HolidayListView: React.FC<HolidayListViewProps> = ({
             No se encontraron festivos con este filtro
           </p>
           <p className="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
-            Cambia el filtro o añade tus festivos locales municipales.
+            Prueba otro filtro o selecciona otra ciudad en el panel.
           </p>
         </div>
       ) : (
@@ -137,54 +122,33 @@ export const HolidayListView: React.FC<HolidayListViewProps> = ({
           {filtered.map((h) => {
             const isPast = h.date < todayIso;
             return (
-              <div
+              <button
                 key={h.id}
-                className={`flex items-center justify-between gap-3 px-4 py-3 hover:bg-neutral-50 dark:hover:bg-neutral-800/40 transition-colors ${
+                type="button"
+                onClick={() => onSelectDate(h.date)}
+                className={`w-full flex items-center gap-4 px-4 py-3 text-left min-h-[56px] hover:bg-neutral-50 dark:hover:bg-neutral-800/40 transition-colors ${
                   isPast ? 'opacity-60' : ''
                 }`}
               >
-                <button
-                  type="button"
-                  onClick={() => onSelectDate(h.date)}
-                  className="flex-1 min-w-0 flex items-center gap-4 text-left min-h-[44px]"
-                >
-                  <div className="w-20 sm:w-24 shrink-0">
-                    <p className="font-mono tabular-nums text-sm font-bold text-neutral-900 dark:text-white">
-                      {formatDateShortEs(h.date)}
-                    </p>
-                    <p className="text-xs text-neutral-500 dark:text-neutral-400">
-                      {formatWeekdayEs(h.date)}
-                    </p>
-                  </div>
+                <div className="w-20 sm:w-24 shrink-0">
+                  <p className="font-mono tabular-nums text-sm font-bold text-neutral-900 dark:text-white">
+                    {formatDateShortEs(h.date)}
+                  </p>
+                  <p className="text-xs text-neutral-500 dark:text-neutral-400">
+                    {formatWeekdayEs(h.date)}
+                  </p>
+                </div>
 
-                  <div className="min-w-0 flex-1">
-                    <p className="text-sm font-semibold text-neutral-900 dark:text-white truncate">
-                      {h.localName}
-                    </p>
-                    <div className="mt-0.5 flex items-center gap-1.5 text-xs text-neutral-500 dark:text-neutral-400">
-                      <span className={`w-2 h-2 rounded-full ${SCOPE_DOT[h.scope]}`} aria-hidden="true" />
-                      <span>{SCOPE_LABELS[h.scope]}</span>
-                      {h.isCustomLocal && (
-                        <>
-                          <span aria-hidden="true">·</span>
-                          <span>Municipio</span>
-                        </>
-                      )}
-                    </div>
+                <div className="min-w-0 flex-1">
+                  <p className="text-sm font-semibold text-neutral-900 dark:text-white truncate">
+                    {h.localName}
+                  </p>
+                  <div className="mt-0.5 flex items-center gap-1.5 text-xs text-neutral-500 dark:text-neutral-400">
+                    <span className={`w-2 h-2 rounded-full ${SCOPE_DOT[h.scope]}`} aria-hidden="true" />
+                    <span>{SCOPE_LABELS[h.scope]}</span>
                   </div>
-                </button>
-
-                {h.isCustomLocal && h.localId && (
-                  <button
-                    type="button"
-                    onClick={() => onDeleteLocalHoliday(h.localId!)}
-                    aria-label={`Eliminar festivo local ${h.localName}`}
-                    className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-lg text-neutral-400 hover:text-red-600 dark:hover:text-red-400 hover:bg-neutral-100 dark:hover:bg-neutral-800 shrink-0"
-                  >
-                    <Trash2 className="w-4 h-4" />
-                  </button>
-                )}
-              </div>
+                </div>
+              </button>
             );
           })}
         </div>

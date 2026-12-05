@@ -1,6 +1,6 @@
 {
-  "source": "Nager.Date",
-  "updatedAt": "2026-12-03T12:05:12.282Z",
+  "source": "Nager.Date + Calendarios Nacionales",
+  "updatedAt": "2026-12-04T21:07:33.019Z",
   "defaultCountry": "ES",
   "countries": [
     {
@@ -2737,5 +2737,2658 @@
         ]
       }
     ]
+  },
+  "topCitiesHolidays": {
+    "2025": {
+      "and/cordoba/cordoba": {
+        "regional": [
+          {
+            "date": "2025-02-28",
+            "name": "Día de Andalucía",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2025-09-08",
+            "name": "FIESTA LOCAL EN CÓRDOBA (CÓRDOBA)",
+            "scope": "local",
+            "source": "Junta de Andalucía (Open Data)",
+            "sourceUrl": "https://www.juntadeandalucia.es/ssdigitales/festa/download-pro/dataset-work-calendar.csv",
+            "preserved": true,
+            "lastConfirmedAt": "2026-10-31"
+          },
+          {
+            "date": "2025-10-24",
+            "name": "FIESTA LOCAL EN CÓRDOBA (CÓRDOBA)",
+            "scope": "local",
+            "source": "Junta de Andalucía (Open Data)",
+            "sourceUrl": "https://www.juntadeandalucia.es/ssdigitales/festa/download-pro/dataset-work-calendar.csv",
+            "preserved": true,
+            "lastConfirmedAt": "2026-10-31"
+          }
+        ]
+      },
+      "and/granada/granada": {
+        "regional": [
+          {
+            "date": "2025-02-28",
+            "name": "Día de Andalucía",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2025-01-02",
+            "name": "FIESTA LOCAL EN GRANADA (GRANADA)",
+            "scope": "local",
+            "source": "Junta de Andalucía (Open Data)",
+            "sourceUrl": "https://www.juntadeandalucia.es/ssdigitales/festa/download-pro/dataset-work-calendar.csv",
+            "preserved": true,
+            "lastConfirmedAt": "2026-10-31"
+          },
+          {
+            "date": "2025-06-19",
+            "name": "FIESTA LOCAL EN GRANADA (GRANADA)",
+            "scope": "local",
+            "source": "Junta de Andalucía (Open Data)",
+            "sourceUrl": "https://www.juntadeandalucia.es/ssdigitales/festa/download-pro/dataset-work-calendar.csv",
+            "preserved": true,
+            "lastConfirmedAt": "2026-10-31"
+          }
+        ]
+      },
+      "and/malaga/malaga": {
+        "regional": [
+          {
+            "date": "2025-02-28",
+            "name": "Día de Andalucía",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2025-08-19",
+            "name": "FIESTA LOCAL EN MÁLAGA (MÁLAGA)",
+            "scope": "local",
+            "source": "Junta de Andalucía (Open Data)",
+            "sourceUrl": "https://www.juntadeandalucia.es/ssdigitales/festa/download-pro/dataset-work-calendar.csv",
+            "preserved": true,
+            "lastConfirmedAt": "2026-10-31"
+          },
+          {
+            "date": "2025-09-08",
+            "name": "FIESTA LOCAL EN MÁLAGA (MÁLAGA)",
+            "scope": "local",
+            "source": "Junta de Andalucía (Open Data)",
+            "sourceUrl": "https://www.juntadeandalucia.es/ssdigitales/festa/download-pro/dataset-work-calendar.csv",
+            "preserved": true,
+            "lastConfirmedAt": "2026-10-31"
+          }
+        ]
+      },
+      "and/sevilla/sevilla": {
+        "regional": [
+          {
+            "date": "2025-02-28",
+            "name": "Día de Andalucía",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2025-05-07",
+            "name": "FIESTA LOCAL EN SEVILLA (SEVILLA)",
+            "scope": "local",
+            "source": "Junta de Andalucía (Open Data)",
+            "sourceUrl": "https://www.juntadeandalucia.es/ssdigitales/festa/download-pro/dataset-work-calendar.csv",
+            "preserved": true,
+            "lastConfirmedAt": "2026-10-31"
+          },
+          {
+            "date": "2025-06-19",
+            "name": "FIESTA LOCAL EN SEVILLA (SEVILLA)",
+            "scope": "local",
+            "source": "Junta de Andalucía (Open Data)",
+            "sourceUrl": "https://www.juntadeandalucia.es/ssdigitales/festa/download-pro/dataset-work-calendar.csv",
+            "preserved": true,
+            "lastConfirmedAt": "2026-10-31"
+          }
+        ]
+      },
+      "ara/zaragoza/zaragoza": {
+        "regional": [
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-04-23",
+            "name": "San Jorge/Día de Aragón",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": []
+      },
+      "ast/asturias/gijon": {
+        "regional": [
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-09-08",
+            "name": "Día de Asturias",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": []
+      },
+      "ast/asturias/oviedo": {
+        "regional": [
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-09-08",
+            "name": "Día de Asturias",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": []
+      },
+      "can/santa-cruz-de-tenerife/santa-cruz-de-tenerife": {
+        "regional": [
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-05-30",
+            "name": "Día de Canarias",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": []
+      },
+      "cat/barcelona/barcelona": {
+        "regional": [
+          {
+            "date": "2025-04-21",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-06-24",
+            "name": "San Juan",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-09-11",
+            "name": "Fiesta Nacional de Cataluña",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-12-26",
+            "name": "San Esteban",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2025-06-09",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "DOGC núm. 9320, de 31-12-2024",
+            "sourceUrl": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003280&type=01&language=ca_ES"
+          },
+          {
+            "date": "2025-09-24",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "DOGC núm. 9320, de 31-12-2024",
+            "sourceUrl": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003280&type=01&language=ca_ES"
+          }
+        ]
+      },
+      "ceu/ceuta/ceuta": {
+        "regional": [
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-06-06",
+            "name": "Fiesta del Sacrificio - Eidul Adha",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-08-05",
+            "name": "Nuestra Señora de África",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": []
+      },
+      "clm/toledo/toledo": {
+        "regional": [
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-05-31",
+            "name": "Día de Castilla-La Mancha",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-06-19",
+            "name": "Fiesta del Corpus Christi",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2025-01-23",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "Datos Abiertos CLM",
+            "sourceUrl": "https://datosabiertos.castillalamancha.es/sites/datosabiertos.castillalamancha.es/files/CALENDARIO%20FESTIVOS%20LOCALES%202025.xlsx",
+            "preserved": true,
+            "lastConfirmedAt": "2026-10-06"
+          },
+          {
+            "date": "2025-04-21",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "Datos Abiertos CLM",
+            "sourceUrl": "https://datosabiertos.castillalamancha.es/sites/datosabiertos.castillalamancha.es/files/CALENDARIO%20FESTIVOS%20LOCALES%202025.xlsx",
+            "preserved": true,
+            "lastConfirmedAt": "2026-10-06"
+          }
+        ]
+      },
+      "cnt/cantabria/santander": {
+        "regional": [
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-07-28",
+            "name": "Día de las Instituciones de Cantabria",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-09-15",
+            "name": "La Bien Aparecida",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": []
+      },
+      "cyl/valladolid/valladolid": {
+        "regional": [
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-04-23",
+            "name": "Fiesta de Castilla y León",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2025-05-13",
+            "name": "SAN PEDRO REGALADO",
+            "scope": "local",
+            "source": "Datos Abiertos CYL (OpenDataSoft)",
+            "sourceUrl": "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/fiestas-locales-calendario-de-fiestas-de-caracter-local/records"
+          },
+          {
+            "date": "2025-09-08",
+            "name": "NUESTRA SEÑORA DE SAN LORENZO",
+            "scope": "local",
+            "source": "Datos Abiertos CYL (OpenDataSoft)",
+            "sourceUrl": "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/fiestas-locales-calendario-de-fiestas-de-caracter-local/records"
+          }
+        ]
+      },
+      "eus/alava/vitoria-gasteiz": {
+        "regional": [
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-04-21",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-07-25",
+            "name": "Santiago Apóstol",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2025-04-28",
+            "name": "San Prudencio",
+            "scope": "local",
+            "source": "Open Data Euskadi (fiesta común del territorio histórico)",
+            "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_eventos/calendario_laboral_2025/opendata/calendario_laboral_2025.csv"
+          },
+          {
+            "date": "2025-08-05",
+            "name": "Virgen Blanca",
+            "scope": "local",
+            "source": "Open Data Euskadi",
+            "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_eventos/calendario_laboral_2025/opendata/calendario_laboral_2025.csv"
+          }
+        ]
+      },
+      "eus/vizcaya/bilbao": {
+        "regional": [
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-04-21",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-07-25",
+            "name": "Santiago Apóstol",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2025-07-31",
+            "name": "San Ignacio de Loyola",
+            "scope": "local",
+            "source": "Open Data Euskadi (fiesta común del territorio histórico)",
+            "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_eventos/calendario_laboral_2025/opendata/calendario_laboral_2025.csv"
+          },
+          {
+            "date": "2025-08-22",
+            "name": "Viernes de la Semana Grande",
+            "scope": "local",
+            "source": "Open Data Euskadi",
+            "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_eventos/calendario_laboral_2025/opendata/calendario_laboral_2025.csv"
+          }
+        ]
+      },
+      "gal/pontevedra/vigo": {
+        "regional": [
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-05-17",
+            "name": "Día de las Letras Gallegas",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-07-25",
+            "name": "Santiago Apóstol/Día Nacional de Galicia",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": []
+      },
+      "mad/madrid/madrid": {
+        "regional": [
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-05-02",
+            "name": "Fiesta de la Comunidad de Madrid",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-07-25",
+            "name": "Santiago Apóstol/Día Nacional de Galicia",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": []
+      },
+      "mel/melilla/melilla": {
+        "regional": [
+          {
+            "date": "2025-03-31",
+            "name": "Fiesta del Eid Fitr",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-06-06",
+            "name": "Fiesta del Sacrificio - Aid Al Adha",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": []
+      },
+      "mur/murcia/murcia": {
+        "regional": [
+          {
+            "date": "2025-03-19",
+            "name": "San José",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-06-09",
+            "name": "Día de la Región de Murcia",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": []
+      },
+      "rio/la-rioja/logrono": {
+        "regional": [
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-04-21",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-06-09",
+            "name": "Día de la Rioja",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": []
+      },
+      "val/valencia/valencia": {
+        "regional": [
+          {
+            "date": "2025-03-19",
+            "name": "San José",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "nacional"
+          },
+          {
+            "date": "2025-04-21",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-06-24",
+            "name": "San Juan",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2025-10-09",
+            "name": "Día de la Comunitat Valenciana",
+            "source": "BOE (BOE-A-2024-21316)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": []
+      }
+    },
+    "2026": {
+      "and/cordoba/cordoba": {
+        "regional": [
+          {
+            "date": "2026-02-28",
+            "name": "Día de Andalucía",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-09-08",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 197, de 14-10-2025",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2025/197/28.html"
+          },
+          {
+            "date": "2026-10-24",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 197, de 14-10-2025",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2025/197/28.html"
+          }
+        ]
+      },
+      "and/granada/granada": {
+        "regional": [
+          {
+            "date": "2026-02-28",
+            "name": "Día de Andalucía",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-01-02",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 197, de 14-10-2025",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2025/197/28.html"
+          },
+          {
+            "date": "2026-06-04",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 197, de 14-10-2025",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2025/197/28.html"
+          }
+        ]
+      },
+      "and/malaga/malaga": {
+        "regional": [
+          {
+            "date": "2026-02-28",
+            "name": "Día de Andalucía",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-08-19",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 197, de 14-10-2025",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2025/197/28.html"
+          },
+          {
+            "date": "2026-09-08",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 197, de 14-10-2025",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2025/197/28.html"
+          }
+        ]
+      },
+      "and/sevilla/sevilla": {
+        "regional": [
+          {
+            "date": "2026-02-28",
+            "name": "Día de Andalucía",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-04-22",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 197, de 14-10-2025",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2025/197/28.html"
+          },
+          {
+            "date": "2026-06-04",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 197, de 14-10-2025",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2025/197/28.html"
+          }
+        ]
+      },
+      "ara/zaragoza/zaragoza": {
+        "regional": [
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-04-23",
+            "name": "San Jorge/Día de Aragón",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-01-29",
+            "name": "San Valero",
+            "scope": "local",
+            "source": "Open Data Aragón",
+            "sourceUrl": "https://opendata.aragon.es/datos/catalogo/dataset/f861c5f7-5424-4b3c-90bf-a6d2c2f5b0bd/recurso/5ff8c1f8-fb7e-4343-abba-eb7dbd796dbc/descarga/festivos_aragon_2026_completo.csv"
+          },
+          {
+            "date": "2026-03-05",
+            "name": "Cincomarzada",
+            "scope": "local",
+            "source": "Open Data Aragón",
+            "sourceUrl": "https://opendata.aragon.es/datos/catalogo/dataset/f861c5f7-5424-4b3c-90bf-a6d2c2f5b0bd/recurso/5ff8c1f8-fb7e-4343-abba-eb7dbd796dbc/descarga/festivos_aragon_2026_completo.csv"
+          }
+        ]
+      },
+      "ast/asturias/gijon": {
+        "regional": [
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-09-08",
+            "name": "Día de Asturias",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-02-17",
+            "name": "Carnaval/Antroxu",
+            "scope": "local",
+            "source": "BOPA núm. 114, de 16-06-2025",
+            "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2025-04744&p_r_p_dispositionReference=2025-04744&p_r_p_dispositionDate=16%2F06%2F2025&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_isTextDateSearch=true"
+          },
+          {
+            "date": "2026-06-29",
+            "name": "San Pedro",
+            "scope": "local",
+            "source": "BOPA núm. 114, de 16-06-2025",
+            "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2025-04744&p_r_p_dispositionReference=2025-04744&p_r_p_dispositionDate=16%2F06%2F2025&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_isTextDateSearch=true"
+          }
+        ]
+      },
+      "ast/asturias/oviedo": {
+        "regional": [
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-09-08",
+            "name": "Día de Asturias",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-05-26",
+            "name": "Martes de Campo",
+            "scope": "local",
+            "source": "BOPA núm. 114, de 16-06-2025",
+            "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2025-04744&p_r_p_dispositionReference=2025-04744&p_r_p_dispositionDate=16%2F06%2F2025&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_isTextDateSearch=true"
+          },
+          {
+            "date": "2026-09-21",
+            "name": "San Mateo",
+            "scope": "local",
+            "source": "BOPA núm. 114, de 16-06-2025",
+            "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2025-04744&p_r_p_dispositionReference=2025-04744&p_r_p_dispositionDate=16%2F06%2F2025&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_isTextDateSearch=true"
+          }
+        ]
+      },
+      "can/santa-cruz-de-tenerife/santa-cruz-de-tenerife": {
+        "regional": [
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-05-30",
+            "name": "Día de Canarias",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-02-02",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "Seguridad Social",
+            "sourceUrl": "https://www.seg-social.es/wps/PA_POINCALAB/CalendarioServlet?exportacion=CSV&tipo=0"
+          },
+          {
+            "date": "2026-02-17",
+            "name": "Martes de Carnaval",
+            "scope": "local",
+            "source": "BOC núm. 165, de 21-08-2025",
+            "sourceUrl": "https://www.gobiernodecanarias.org/boc/2025/165/3029.html"
+          },
+          {
+            "date": "2026-05-04",
+            "name": "Festividad del Día de la Cruz",
+            "scope": "local",
+            "source": "BOC núm. 165, de 21-08-2025",
+            "sourceUrl": "https://www.gobiernodecanarias.org/boc/2025/165/3029.html"
+          }
+        ]
+      },
+      "cat/barcelona/barcelona": {
+        "regional": [
+          {
+            "date": "2026-04-06",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-06-24",
+            "name": "San Juan",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-09-11",
+            "name": "Fiesta Nacional de Cataluña",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-12-26",
+            "name": "San Esteban",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-05-25",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "DOGC núm. 9565, de 17-12-2025",
+            "sourceUrl": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1032232&type=01&language=ca_ES"
+          },
+          {
+            "date": "2026-09-24",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "DOGC núm. 9565, de 17-12-2025",
+            "sourceUrl": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1032232&type=01&language=ca_ES"
+          }
+        ]
+      },
+      "ceu/ceuta/ceuta": {
+        "regional": [
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-05-27",
+            "name": "Fiesta Sacrificio-Eidul Adha",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-08-05",
+            "name": "Nuestra Señora de África",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-09-02",
+            "name": "Día de Ceuta",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-03-20",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "Seguridad Social",
+            "sourceUrl": "https://www.seg-social.es/wps/PA_POINCALAB/CalendarioServlet?exportacion=CSV&tipo=0"
+          },
+          {
+            "date": "2026-06-13",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "Seguridad Social",
+            "sourceUrl": "https://www.seg-social.es/wps/PA_POINCALAB/CalendarioServlet?exportacion=CSV&tipo=0"
+          }
+        ]
+      },
+      "clm/toledo/toledo": {
+        "regional": [
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-04-06",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-06-04",
+            "name": "Corpus Christi",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-01-23",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "Seguridad Social",
+            "sourceUrl": "https://www.seg-social.es/wps/PA_POINCALAB/CalendarioServlet?exportacion=CSV&tipo=0"
+          },
+          {
+            "date": "2026-11-26",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "Seguridad Social",
+            "sourceUrl": "https://www.seg-social.es/wps/PA_POINCALAB/CalendarioServlet?exportacion=CSV&tipo=0"
+          }
+        ]
+      },
+      "cnt/cantabria/santander": {
+        "regional": [
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-07-28",
+            "name": "Día de las Instituciones de Cantabria",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-09-15",
+            "name": "La Bien Aparecida",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-05-25",
+            "name": "Virgen del Mar",
+            "scope": "local",
+            "source": "BOC núm. 238, de 11-12-2025",
+            "sourceUrl": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=428192"
+          },
+          {
+            "date": "2026-07-25",
+            "name": "Apostol Santiago",
+            "scope": "local",
+            "source": "BOC núm. 238, de 11-12-2025",
+            "sourceUrl": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=428192"
+          }
+        ]
+      },
+      "cyl/valladolid/valladolid": {
+        "regional": [
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-04-23",
+            "name": "Fiesta de Castilla y León",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-05-13",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOP de Valladolid núm. 2025/179, de 19-09-2025",
+            "sourceUrl": "https://trabajoyprevencion.jcyl.es/web/jcyl/binarios/635/169/08%20BOP%20FIESTAS%20LOCALES%20VALLADOLID%2026,0.pdf"
+          },
+          {
+            "date": "2026-09-08",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOP de Valladolid núm. 2025/179, de 19-09-2025",
+            "sourceUrl": "https://trabajoyprevencion.jcyl.es/web/jcyl/binarios/635/169/08%20BOP%20FIESTAS%20LOCALES%20VALLADOLID%2026,0.pdf"
+          }
+        ]
+      },
+      "eus/alava/vitoria-gasteiz": {
+        "regional": [
+          {
+            "date": "2026-03-19",
+            "name": "San José",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-04-06",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-07-25",
+            "name": "Santiago Apóstol",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-04-28",
+            "name": "San Prudencio",
+            "scope": "local",
+            "source": "Open Data Euskadi (fiesta común del territorio histórico)",
+            "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_eventos/calendario_laboral_2026/opendata/calendario_laboral_2026.csv"
+          },
+          {
+            "date": "2026-08-05",
+            "name": "Virgen Blanca",
+            "scope": "local",
+            "source": "Open Data Euskadi",
+            "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_eventos/calendario_laboral_2026/opendata/calendario_laboral_2026.csv"
+          }
+        ]
+      },
+      "eus/vizcaya/bilbao": {
+        "regional": [
+          {
+            "date": "2026-03-19",
+            "name": "San José",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-04-06",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-07-25",
+            "name": "Santiago Apóstol",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-07-31",
+            "name": "San Ignacio de Loyola",
+            "scope": "local",
+            "source": "Open Data Euskadi (fiesta común del territorio histórico)",
+            "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_eventos/calendario_laboral_2026/opendata/calendario_laboral_2026.csv"
+          },
+          {
+            "date": "2026-08-28",
+            "name": "Viernes de la Semana Grande",
+            "scope": "local",
+            "source": "Open Data Euskadi",
+            "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_eventos/calendario_laboral_2026/opendata/calendario_laboral_2026.csv"
+          }
+        ]
+      },
+      "gal/pontevedra/vigo": {
+        "regional": [
+          {
+            "date": "2026-03-19",
+            "name": "San José",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-06-24",
+            "name": "San Juan",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-07-25",
+            "name": "Santiago Apóstol/Día Nacional de Galicia",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-03-28",
+            "name": "fiesta de la Reconquista",
+            "scope": "local",
+            "source": "DOG núm. 210, de 30-10-2025",
+            "sourceUrl": "https://www.xunta.gal/dog/Publicados/2025/20251030/AnuncioG0767-221025-0001_es.html"
+          },
+          {
+            "date": "2026-08-17",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "DOG núm. 210, de 30-10-2025",
+            "sourceUrl": "https://www.xunta.gal/dog/Publicados/2025/20251030/AnuncioG0767-221025-0001_es.html"
+          }
+        ]
+      },
+      "mad/madrid/madrid": {
+        "regional": [
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-05-02",
+            "name": "Fiesta de la Comunidad de Madrid",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-05-15",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "Comunidad de Madrid (Open Data)",
+            "sourceUrl": "https://datos.comunidad.madrid/catalogo/dataset/festivos_regionales_locales/resource/ba59e7e8-3d8d-4221-a5fa-b5e78b82707f/download/festivos_locales.csv"
+          },
+          {
+            "date": "2026-11-09",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "Comunidad de Madrid (Open Data)",
+            "sourceUrl": "https://datos.comunidad.madrid/catalogo/dataset/festivos_regionales_locales/resource/ba59e7e8-3d8d-4221-a5fa-b5e78b82707f/download/festivos_locales.csv"
+          }
+        ]
+      },
+      "mel/melilla/melilla": {
+        "regional": [
+          {
+            "date": "2026-03-20",
+            "name": "Fiesta del Eid Fitr",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-05-27",
+            "name": "Fiesta Sacrificio-Aid al Adha",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-09-08",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "Seguridad Social",
+            "sourceUrl": "https://www.seg-social.es/wps/PA_POINCALAB/CalendarioServlet?exportacion=CSV&tipo=0"
+          },
+          {
+            "date": "2026-09-17",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "Seguridad Social",
+            "sourceUrl": "https://www.seg-social.es/wps/PA_POINCALAB/CalendarioServlet?exportacion=CSV&tipo=0"
+          }
+        ]
+      },
+      "mur/murcia/murcia": {
+        "regional": [
+          {
+            "date": "2026-03-19",
+            "name": "San José",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-06-09",
+            "name": "Día de la Región de Murcia",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-04-07",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BORM núm. 163, de 17-07-2025",
+            "sourceUrl": "https://www.borm.es/services/anuncio/837607"
+          },
+          {
+            "date": "2026-09-15",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BORM núm. 163, de 17-07-2025",
+            "sourceUrl": "https://www.borm.es/services/anuncio/837607"
+          }
+        ]
+      },
+      "rio/la-rioja/logrono": {
+        "regional": [
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-04-06",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-06-09",
+            "name": "Día de la Rioja",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-06-11",
+            "name": "San Bernabé",
+            "scope": "local",
+            "source": "BOR núm. 159, de 19-08-2025",
+            "sourceUrl": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=36153930-1-PDF-571537"
+          },
+          {
+            "date": "2026-09-21",
+            "name": "San Mateo",
+            "scope": "local",
+            "source": "BOR núm. 159, de 19-08-2025",
+            "sourceUrl": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=36153930-1-PDF-571537"
+          }
+        ]
+      },
+      "val/valencia/valencia": {
+        "regional": [
+          {
+            "date": "2026-03-19",
+            "name": "San José",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "nacional"
+          },
+          {
+            "date": "2026-04-06",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-06-24",
+            "name": "San Juan",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2026-10-09",
+            "name": "Día de la Comunitat Valenciana",
+            "source": "BOE (BOE-A-2025-21667)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2026-01-22",
+            "name": "San Vicente Mártir, patrón de la ciudad de València",
+            "scope": "local",
+            "source": "DOGV núm. 10238, de 14-11-2025",
+            "sourceUrl": "https://dogv.gva.es/datos/2025/11/14/pdf/2025_46326_es.pdf"
+          },
+          {
+            "date": "2026-04-13",
+            "name": "San Vicente Ferrer, patrón de la Comunidad Valenciana",
+            "scope": "local",
+            "source": "DOGV núm. 10238, de 14-11-2025",
+            "sourceUrl": "https://dogv.gva.es/datos/2025/11/14/pdf/2025_46326_es.pdf"
+          }
+        ]
+      }
+    },
+    "2027": {
+      "and/cordoba/cordoba": {
+        "regional": [
+          {
+            "date": "2027-03-01",
+            "name": "Día de Andalucía",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-09-08",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 210, de 29-10-2026",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2026/210/25.html"
+          },
+          {
+            "date": "2027-10-25",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 210, de 29-10-2026",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2026/210/25.html"
+          }
+        ]
+      },
+      "and/granada/granada": {
+        "regional": [
+          {
+            "date": "2027-03-01",
+            "name": "Día de Andalucía",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-05-03",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 210, de 29-10-2026",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2026/210/25.html"
+          },
+          {
+            "date": "2027-05-27",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 210, de 29-10-2026",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2026/210/25.html"
+          }
+        ]
+      },
+      "and/malaga/malaga": {
+        "regional": [
+          {
+            "date": "2027-03-01",
+            "name": "Día de Andalucía",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-08-19",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 210, de 29-10-2026",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2026/210/25.html"
+          },
+          {
+            "date": "2027-09-08",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 210, de 29-10-2026",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2026/210/25.html"
+          }
+        ]
+      },
+      "and/sevilla/sevilla": {
+        "regional": [
+          {
+            "date": "2027-03-01",
+            "name": "Día de Andalucía",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-04-14",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 210, de 29-10-2026",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2026/210/25.html"
+          },
+          {
+            "date": "2027-05-27",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOJA núm. 210, de 29-10-2026",
+            "sourceUrl": "https://www.juntadeandalucia.es/boja/2026/210/25.html"
+          }
+        ]
+      },
+      "ara/zaragoza/zaragoza": {
+        "regional": [
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-04-23",
+            "name": "San Jorge/Día de Aragón",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-01-29",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOA núm. 230, de 27-11-2026",
+            "sourceUrl": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1476882940808"
+          },
+          {
+            "date": "2027-03-05",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOA núm. 230, de 27-11-2026",
+            "sourceUrl": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1476882940808"
+          }
+        ]
+      },
+      "ast/asturias/gijon": {
+        "regional": [
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-09-08",
+            "name": "Día de Asturias",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-02-09",
+            "name": "Carnaval/Antroxu",
+            "scope": "local",
+            "source": "BOPA núm. 110, de 10-06-2026",
+            "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-04656&p_r_p_dispositionReference=2026-04656&p_r_p_dispositionDate=10%2F06%2F2026&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_isTextDateSearch=true"
+          },
+          {
+            "date": "2027-06-29",
+            "name": "San Pedro",
+            "scope": "local",
+            "source": "BOPA núm. 110, de 10-06-2026",
+            "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-04656&p_r_p_dispositionReference=2026-04656&p_r_p_dispositionDate=10%2F06%2F2026&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_isTextDateSearch=true"
+          }
+        ]
+      },
+      "ast/asturias/oviedo": {
+        "regional": [
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-09-08",
+            "name": "Día de Asturias",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-05-18",
+            "name": "Martes de Campo",
+            "scope": "local",
+            "source": "BOPA núm. 110, de 10-06-2026",
+            "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-04656&p_r_p_dispositionReference=2026-04656&p_r_p_dispositionDate=10%2F06%2F2026&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_isTextDateSearch=true"
+          },
+          {
+            "date": "2027-09-21",
+            "name": "San Mateo",
+            "scope": "local",
+            "source": "BOPA núm. 110, de 10-06-2026",
+            "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-04656&p_r_p_dispositionReference=2026-04656&p_r_p_dispositionDate=10%2F06%2F2026&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_isTextDateSearch=true"
+          }
+        ]
+      },
+      "can/santa-cruz-de-tenerife/santa-cruz-de-tenerife": {
+        "regional": [
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-02-23",
+            "name": "Martes de Carnaval",
+            "scope": "local",
+            "source": "BOC núm. 168, de 21-08-2026",
+            "sourceUrl": "https://www.gobiernodecanarias.org/boc/2026/168/3035.html"
+          },
+          {
+            "date": "2027-05-03",
+            "name": "Festividad del Día de la Cruz",
+            "scope": "local",
+            "source": "BOC núm. 168, de 21-08-2026",
+            "sourceUrl": "https://www.gobiernodecanarias.org/boc/2026/168/3035.html"
+          }
+        ]
+      },
+      "cat/barcelona/barcelona": {
+        "regional": [
+          {
+            "date": "2027-03-29",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-06-24",
+            "name": "Día de San Juan",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-09-11",
+            "name": "Fiesta Nacional de Cataluña",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-05-17",
+            "name": "Dilluns de Pasqua Granada",
+            "scope": "local",
+            "source": "Alcaldía de Barcelona, Decret d'Alcaldia ANY2026-15675, de 4 de juny, pel qual es fixen les festes locals a celebrar durant l'any 2027 (Gaseta Municipal de Barcelona)",
+            "sourceUrl": "https://w123.bcn.cat/APPS/egaseta/home.do?reqCode=downloadFile&publicacionsId=35009",
+            "proposal": true,
+            "proposalApprovedOn": "2026-06-04",
+            "proposalBulletin": "DOGC"
+          },
+          {
+            "date": "2027-09-24",
+            "name": "Mare de Déu de la Mercè",
+            "scope": "local",
+            "source": "Alcaldía de Barcelona, Decret d'Alcaldia ANY2026-15675, de 4 de juny, pel qual es fixen les festes locals a celebrar durant l'any 2027 (Gaseta Municipal de Barcelona)",
+            "sourceUrl": "https://w123.bcn.cat/APPS/egaseta/home.do?reqCode=downloadFile&publicacionsId=35009",
+            "proposal": true,
+            "proposalApprovedOn": "2026-06-04",
+            "proposalBulletin": "DOGC"
+          }
+        ]
+      },
+      "ceu/ceuta/ceuta": {
+        "regional": [
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-05-17",
+            "name": "Eidul Adha-Fiesta Sacrificio",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-08-05",
+            "name": "Nuestra Señora de África",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-03-10",
+            "name": "Fiesta de Culminación de Ramadán Eid al-Fitr",
+            "scope": "local",
+            "source": "BOCCE nº 6.666, de 03-11-2026",
+            "sourceUrl": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23314-bocce-6666-03-11-2026?Itemid=0"
+          },
+          {
+            "date": "2027-09-02",
+            "name": "Dia de Ceuta",
+            "scope": "local",
+            "source": "BOCCE nº 6.666, de 03-11-2026",
+            "sourceUrl": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23314-bocce-6666-03-11-2026?Itemid=0"
+          }
+        ]
+      },
+      "clm/toledo/toledo": {
+        "regional": [
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-05-27",
+            "name": "Corpus Christi",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-05-31",
+            "name": "Día de Castilla-La Mancha",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-03-19",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOP de Toledo núm. 203, de 22-10-2026",
+            "sourceUrl": "https://bop.diputoledo.es/webEbop/DocGet?id=26104825;0&insert_number=4840&insert_year=2026"
+          },
+          {
+            "date": "2027-03-29",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOP de Toledo núm. 203, de 22-10-2026",
+            "sourceUrl": "https://bop.diputoledo.es/webEbop/DocGet?id=26104825;0&insert_number=4840&insert_year=2026"
+          }
+        ]
+      },
+      "cnt/cantabria/santander": {
+        "regional": [
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-07-28",
+            "name": "Día de las Instituciones de Cantabria",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-09-15",
+            "name": "La Bien Aparecida",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-05-17",
+            "name": "Virgen del Mar",
+            "scope": "local",
+            "source": "BOC núm. 224, de 20-11-2026",
+            "sourceUrl": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443286"
+          },
+          {
+            "date": "2027-08-30",
+            "name": "Santos Mártires Emeterio y Celedonio",
+            "scope": "local",
+            "source": "BOC núm. 224, de 20-11-2026",
+            "sourceUrl": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443286"
+          }
+        ]
+      },
+      "cyl/valladolid/valladolid": {
+        "regional": [
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-04-23",
+            "name": "Fiesta de Castilla y León",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-05-13",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOP de Valladolid núm. 2026/204, de 23-10-2026",
+            "sourceUrl": "https://bop.sede.diputaciondevalladolid.es/boletines/2026/octubre/23/BOPVA-A-2026-03085.pdf"
+          },
+          {
+            "date": "2027-09-08",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BOP de Valladolid núm. 2026/204, de 23-10-2026",
+            "sourceUrl": "https://bop.sede.diputaciondevalladolid.es/boletines/2026/octubre/23/BOPVA-A-2026-03085.pdf"
+          }
+        ]
+      },
+      "eus/alava/vitoria-gasteiz": {
+        "regional": [
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-03-29",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-10-07",
+            "name": "Aniversario 1er Gobierno Euskadi",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-04-28",
+            "name": "San Prudencio",
+            "scope": "local",
+            "source": "BOTHA núm. 116, de 09-10-2026",
+            "sourceUrl": "https://www.araba.eus/botha/Boletines/2026/116/2026_116_02851_C.pdf"
+          },
+          {
+            "date": "2027-08-05",
+            "name": "Virgen Blanca",
+            "scope": "local",
+            "source": "BOTHA núm. 116, de 09-10-2026",
+            "sourceUrl": "https://www.araba.eus/botha/Boletines/2026/116/2026_116_02851_C.pdf"
+          }
+        ]
+      },
+      "eus/vizcaya/bilbao": {
+        "regional": [
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-03-29",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-10-07",
+            "name": "Aniversario 1er Gobierno Euskadi",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-07-31",
+            "name": "San Ignacio de Loyola",
+            "scope": "local",
+            "source": "BOB núm. 181, de 22-09-2026",
+            "sourceUrl": "https://www.euskadi.eus/contenidos/informacion/5907/es_2296/BOB-2026a-181.pdf"
+          },
+          {
+            "date": "2027-08-27",
+            "name": "Viernes de la Semana Grande",
+            "scope": "local",
+            "source": "BOB núm. 181, de 22-09-2026",
+            "sourceUrl": "https://www.euskadi.eus/contenidos/informacion/5907/es_2296/BOB-2026a-181.pdf"
+          }
+        ]
+      },
+      "gal/pontevedra/vigo": {
+        "regional": [
+          {
+            "date": "2027-03-19",
+            "name": "San José",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-05-17",
+            "name": "Día de las Letras Gallegas",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-03-29",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "DOG núm. 204, de 26-10-2026",
+            "sourceUrl": "https://www.xunta.gal/dog/Publicados/2026/20261026/AnuncioG0767-161026-0001_es.html"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "DOG núm. 204, de 26-10-2026",
+            "sourceUrl": "https://www.xunta.gal/dog/Publicados/2026/20261026/AnuncioG0767-161026-0001_es.html"
+          }
+        ]
+      },
+      "mad/madrid/madrid": {
+        "regional": [
+          {
+            "date": "2027-03-19",
+            "name": "San José",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-05-15",
+            "name": "San Isidro Labrador",
+            "scope": "local",
+            "source": "Pleno del Ayuntamiento de Madrid, Resumen de acuerdos de la sesión ordinaria del Pleno de 29 de septiembre de 2026, punto 21",
+            "sourceUrl": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCPleno/Actividad/Pleno/2026/2026-09-29/RA_PO_29_09_2026.pdf",
+            "proposal": true,
+            "proposalApprovedOn": "2026-09-29",
+            "proposalBulletin": "BOCM"
+          },
+          {
+            "date": "2027-11-09",
+            "name": "Nuestra Señora de La Almudena",
+            "scope": "local",
+            "source": "Pleno del Ayuntamiento de Madrid, Resumen de acuerdos de la sesión ordinaria del Pleno de 29 de septiembre de 2026, punto 21",
+            "sourceUrl": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCPleno/Actividad/Pleno/2026/2026-09-29/RA_PO_29_09_2026.pdf",
+            "proposal": true,
+            "proposalApprovedOn": "2026-09-29",
+            "proposalBulletin": "BOCM"
+          }
+        ]
+      },
+      "mel/melilla/melilla": {
+        "regional": [
+          {
+            "date": "2027-03-10",
+            "name": "Fiesta del Eid Fitr",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-05-17",
+            "name": "Fiesta Sacrificio-Aid Al Adha",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-09-08",
+            "name": "Día de Ntra. Sra. Virgen de la Victoria",
+            "scope": "local",
+            "source": "BOME Extraordinario núm. 43, de 30-09-2026",
+            "sourceUrl": "https://bomemelilla.es/bome/descargar/BOME-BX-2026-43.pdf"
+          },
+          {
+            "date": "2027-09-17",
+            "name": "Día de Melilla",
+            "scope": "local",
+            "source": "BOME Extraordinario núm. 43, de 30-09-2026",
+            "sourceUrl": "https://bomemelilla.es/bome/descargar/BOME-BX-2026-43.pdf"
+          }
+        ]
+      },
+      "mur/murcia/murcia": {
+        "regional": [
+          {
+            "date": "2027-03-19",
+            "name": "San José",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-06-09",
+            "name": "Día de la Región de Murcia",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-03-30",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BORM núm. 171, de 27-07-2026",
+            "sourceUrl": "https://www.borm.es/services/anuncio/844400"
+          },
+          {
+            "date": "2027-09-14",
+            "name": "Fiesta local",
+            "scope": "local",
+            "source": "BORM núm. 171, de 27-07-2026",
+            "sourceUrl": "https://www.borm.es/services/anuncio/844400"
+          }
+        ]
+      },
+      "rio/la-rioja/logrono": {
+        "regional": [
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-03-29",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-06-09",
+            "name": "Día de La Rioja",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-06-11",
+            "name": "San Bernabé",
+            "scope": "local",
+            "source": "BOR núm. 160, de 21-08-2026",
+            "sourceUrl": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=41863576-1-PDF-579228"
+          },
+          {
+            "date": "2027-09-21",
+            "name": "San Mateo",
+            "scope": "local",
+            "source": "BOR núm. 160, de 21-08-2026",
+            "sourceUrl": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=41863576-1-PDF-579228"
+          }
+        ]
+      },
+      "val/valencia/valencia": {
+        "regional": [
+          {
+            "date": "2027-03-19",
+            "name": "San José",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "nacional"
+          },
+          {
+            "date": "2027-03-29",
+            "name": "Lunes de Pascua",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          },
+          {
+            "date": "2027-10-09",
+            "name": "Día de la Comunitat Valenciana",
+            "source": "BOE (BOE-A-2026-21254)",
+            "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+            "scope": "autonomico"
+          }
+        ],
+        "provincial": [],
+        "local": [
+          {
+            "date": "2027-01-22",
+            "name": "San Vicente Mártir, patrón de la ciudad de València",
+            "scope": "local",
+            "source": "BOP Valencia núm. 224, de 20-11-2026",
+            "sourceUrl": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026/14547&lang=va"
+          },
+          {
+            "date": "2027-04-05",
+            "name": "San Vicente Ferrer, patrón de la Comunidad Valenciana",
+            "scope": "local",
+            "source": "BOP Valencia núm. 224, de 20-11-2026",
+            "sourceUrl": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026/14547&lang=va"
+          }
+        ]
+      }
+    }
   }
 }

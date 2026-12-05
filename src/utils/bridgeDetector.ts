@@ -1,9 +1,4 @@
-import type {
-  BridgeOpportunity,
-  LocalHoliday,
-  NagerPublicHoliday,
-  UnifiedHoliday,
-} from '../types/holidays';
+import type {BridgeOpportunity, UnifiedHoliday} from '../types/holidays';
 import {
   addDaysIso,
   diffDaysIso,
@@ -12,68 +7,6 @@ import {
   formatWeekdayEs,
   isWeekendIso,
 } from './dateUtils';
-
-/**
- * Filter Nager.Date public holidays by selected regionCode and merge with user's custom local holidays.
- */
-export function buildUnifiedHolidays(
-  year: number,
-  countryCode: string,
-  regionCode: string,
-  nagerHolidays: NagerPublicHoliday[],
-  localHolidays: LocalHoliday[],
-): UnifiedHoliday[] {
-  const result: UnifiedHoliday[] = [];
-
-  for (const h of nagerHolidays) {
-    const isNational = h.global || !h.counties || h.counties.length === 0;
-    const appliesToRegion =
-      isNational || (regionCode !== '' && Array.isArray(h.counties) && h.counties.includes(regionCode));
-
-    if (!appliesToRegion) continue;
-
-    result.push({
-      id: `${h.date}-${h.localName}-${isNational ? 'nat' : 'reg'}`,
-      date: h.date,
-      localName: h.localName || h.name,
-      name: h.name,
-      scope: isNational ? 'national' : 'regional',
-      countryCode: h.countryCode,
-      counties: h.counties,
-    });
-  }
-
-  for (const lh of localHolidays) {
-    if (lh.countryCode !== countryCode) continue;
-    if (lh.regionCode && regionCode && lh.regionCode !== regionCode) continue;
-
-    const targetDate = lh.recurring ? `${year}-${lh.date.slice(5)}` : lh.date;
-    if (!targetDate.startsWith(`${year}-`)) continue;
-
-    result.push({
-      id: `local-${lh.id}-${year}`,
-      localId: lh.id,
-      date: targetDate,
-      localName: lh.name,
-      name: lh.name,
-      scope: 'local',
-      countryCode,
-      counties: lh.regionCode ? [lh.regionCode] : null,
-      isCustomLocal: true,
-      recurring: lh.recurring,
-    });
-  }
-
-  // Sort chronologically, national first on same date
-  const scopeOrder: Record<string, number> = {national: 0, regional: 1, local: 2};
-  result.sort((a, b) => {
-    const dCmp = a.date.localeCompare(b.date);
-    if (dCmp !== 0) return dCmp;
-    return scopeOrder[a.scope] - scopeOrder[b.scope];
-  });
-
-  return result;
-}
 
 function getContinuousNonWorkingBlock(
   seedIso: string,
@@ -153,7 +86,7 @@ export function detectBridges(
     }
   }
 
-  // 2. Detect 1-day Bridges (Monday before Tuesday holiday, Friday after Thursday holiday, or isolated workday between two holidays)
+  // 2. Detect 1-day Bridges
   cursor = scanStart;
   while (cursor <= scanEnd) {
     if (!isNonWorking(cursor)) {
@@ -171,7 +104,11 @@ export function detectBridges(
           if (!seenKeys.has(key)) {
             seenKeys.add(key);
             const weekdayName = formatWeekdayEs(cursor).toLowerCase();
-            const anchorTitle = combinedHolidays.map((h) => h.localName).filter((v, i, a) => a.indexOf(v) === i).slice(0, 2).join(' + ');
+            const anchorTitle = combinedHolidays
+              .map((h) => h.localName)
+              .filter((v, i, a) => a.indexOf(v) === i)
+              .slice(0, 2)
+              .join(' + ');
 
             opportunities.push({
               id: key,
@@ -191,7 +128,7 @@ export function detectBridges(
     cursor = addDaysIso(cursor, 1);
   }
 
-  // 3. Detect 2-day Bridges strictly between two holiday blocks (e.g. Acueducto when Mon & Thu are holidays)
+  // 3. Detect 2-day Bridges strictly between two holiday blocks
   cursor = scanStart;
   while (cursor <= scanEnd) {
     const d1 = cursor;
@@ -209,7 +146,11 @@ export function detectBridges(
         const key = `br2-${leftBlock.start}-${rightBlock.end}-${d1}-${d2}`;
         if (!seenKeys.has(key)) {
           seenKeys.add(key);
-          const anchorTitle = combinedHolidays.map((h) => h.localName).filter((v, i, a) => a.indexOf(v) === i).slice(0, 2).join(' + ');
+          const anchorTitle = combinedHolidays
+            .map((h) => h.localName)
+            .filter((v, i, a) => a.indexOf(v) === i)
+            .slice(0, 2)
+            .join(' + ');
           opportunities.push({
             id: key,
             kind: 'bridge',

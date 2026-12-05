@@ -1,12 +1,11 @@
 import React, {useMemo, useState} from 'react';
-import {ChevronLeft, ChevronRight, Plus, Calendar as CalendarIcon} from 'lucide-react';
+import {Calendar as CalendarIcon, ChevronLeft, ChevronRight} from 'lucide-react';
 import type {BridgeOpportunity, HolidayScope, UnifiedHoliday} from '../types/holidays';
 import {
   MONTH_NAMES_ES,
   WEEKDAY_SHORT_MON_ES,
   formatDateFullEs,
   formatDateRangeEs,
-  formatDateShortEs,
   getMonthGrid,
   isWeekendIso,
 } from '../utils/dateUtils';
@@ -22,7 +21,6 @@ interface CalendarViewProps {
   onSelectDate: (iso: string) => void;
   holidays: UnifiedHoliday[];
   bridges: BridgeOpportunity[];
-  onAddLocalForDate: (iso: string) => void;
 }
 
 type LegendFilter = 'all' | 'national' | 'regional' | 'local' | 'bridge';
@@ -44,7 +42,6 @@ export const CalendarView: React.FC<CalendarViewProps> = ({
   onSelectDate,
   holidays,
   bridges,
-  onAddLocalForDate,
 }) => {
   const [legendFilter, setLegendFilter] = useState<LegendFilter>('all');
 
@@ -71,7 +68,6 @@ export const CalendarView: React.FC<CalendarViewProps> = ({
   const bridgeSpanByDate = useMemo(() => {
     const map = new Map<string, BridgeOpportunity[]>();
     for (const b of bridges) {
-      // Index start..end for fast detail inspection
       const listStart = map.get(b.startDate) ?? [];
       listStart.push(b);
       map.set(b.startDate, listStart);
@@ -151,7 +147,6 @@ export const CalendarView: React.FC<CalendarViewProps> = ({
       dimmed,
       dayHolidays,
       isBridgeReq,
-      isToday,
       ariaStatus,
     };
   };
@@ -384,12 +379,6 @@ export const CalendarView: React.FC<CalendarViewProps> = ({
                       <span className="font-semibold text-neutral-900 dark:text-white">
                         {SCOPE_LABELS[h.scope]}
                       </span>
-                      {h.isCustomLocal && (
-                        <>
-                          <span aria-hidden="true">·</span>
-                          <span>Personalizado</span>
-                        </>
-                      )}
                     </div>
                     <p className="text-sm font-semibold text-neutral-900 dark:text-white">
                       {h.localName}
@@ -418,7 +407,10 @@ export const CalendarView: React.FC<CalendarViewProps> = ({
                   Oportunidad de descanso
                 </p>
                 {relatedBridges.slice(0, 2).map((b) => (
-                  <div key={b.id} className="rounded-lg bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-900/60 p-3">
+                  <div
+                    key={b.id}
+                    className="rounded-lg bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-900/60 p-3"
+                  >
                     <p className="text-xs font-semibold text-neutral-900 dark:text-white">
                       {b.title}
                     </p>
@@ -429,15 +421,6 @@ export const CalendarView: React.FC<CalendarViewProps> = ({
                 ))}
               </div>
             )}
-
-            <button
-              type="button"
-              onClick={() => onAddLocalForDate(selectedDate)}
-              className="w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-950 text-xs font-semibold text-neutral-900 dark:text-white hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
-            >
-              <Plus className="w-4 h-4" />
-              <span>Añadir festivo local el {formatDateShortEs(selectedDate)}</span>
-            </button>
           </aside>
         </div>
       ) : (
@@ -526,7 +509,7 @@ export const CalendarView: React.FC<CalendarViewProps> = ({
       {calendarMode === 'annual' && (
         <div className="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 p-4 flex flex-wrap items-center justify-between gap-3 text-xs text-neutral-600 dark:text-neutral-400">
           <span>
-            Pulsa cualquier mes o día para abrir su vista mensual detallada y añadir festivos locales.
+            Pulsa cualquier mes o día para abrir su vista mensual detallada.
           </span>
           <span className="font-mono tabular-nums font-semibold text-neutral-900 dark:text-white">
             {formatDateRangeEs(`${year}-01-01`, `${year}-12-31`)}

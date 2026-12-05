@@ -107,6 +107,7 @@ function festivosPwaPlugin(basePath: string): Plugin {
                   basePath,
                   `${basePath}manifest.webmanifest`,
                   `${basePath}data/festivos_es.json`,
+                  `${basePath}data/es_cities.json`,
                   `${basePath}icons/pwa-192x192.png`,
                   `${basePath}icons/pwa-512x512.png`,
                   `${basePath}assets/aistudio/Gemini_Generated_Image_ssq0z7ssq0z7ssq0_72493fff.jpg`,

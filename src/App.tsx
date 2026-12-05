@@ -4,7 +4,6 @@ import {
   List,
   MapPin,
   Moon,
-  Plus,
   Sparkles,
   Sun,
   Wifi,
@@ -17,7 +16,6 @@ import {CalendarView} from './components/CalendarView';
 import {CountdownHero} from './components/CountdownHero';
 import {HolidayListView} from './components/HolidayListView';
 import {KofiFloatingToast, KofiFooterButton} from './components/KofiSupport';
-import {LocalHolidaysModal} from './components/LocalHolidaysModal';
 import {PWAInstallButton} from './components/PWAInstallButton';
 import {TerritorySelectors} from './components/TerritorySelectors';
 import {useKofiPrompt} from './hooks/useKofiPrompt';
@@ -25,20 +23,16 @@ import {useOnlineStatus} from './hooks/useOnlineStatus';
 import {useTheme} from './hooks/useTheme';
 import {
   fetchAvailableCountries,
-  fetchYearHolidays,
-  loadLocalHolidays,
+  fetchCityYearHolidays,
+  fetchNagerYearHolidays,
+  loadCitiesForCountry,
   loadUserPreferences,
-  saveLocalHolidays,
   saveUserPreferences,
 } from './services/holidaysService';
-import type {LocalHoliday, NagerCountry, NagerPublicHoliday} from './types/holidays';
-import {buildUnifiedHolidays, detectBridges} from './utils/bridgeDetector';
+import type {CityOption, NagerCountry, UnifiedHoliday} from './types/holidays';
+import {detectBridges} from './utils/bridgeDetector';
 import {getTodayIso} from './utils/dateUtils';
-import {
-  getAvailableRegions,
-  getCountryDisplayName,
-  getRegionDisplayName,
-} from './utils/territories';
+import {getCountryDisplayName} from './utils/territories';
 
 type ActiveTab = 'calendar' | 'bridges' | 'list';
 
@@ -56,7 +50,7 @@ export default function App() {
   const initialPrefs = useMemo(() => loadUserPreferences(currentYear), [currentYear]);
 
   const [countryCode, setCountryCode] = useState(initialPrefs.countryCode);
-  const [regionCode, setRegionCode] = useState(initialPrefs.regionCode);
+  const [cityId, setCityId] = useState(initialPrefs.cityId);
   const [year, setYear] = useState(initialPrefs.year);
   const [calendarMode, setCalendarMode] = useState<'monthly' | 'annual'>(
     initialPrefs.calendarMode,
@@ -70,25 +64,25 @@ export default function App() {
   );
 
   const [countries, setCountries] = useState<NagerCountry[]>([{countryCode: 'ES', name: 'Spain'}]);
-  const [rawHolidays, setRawHolidays] = useState<NagerPublicHoliday[]>([]);
-  const [nextYearRawHolidays, setNextYearRawHolidays] = useState<NagerPublicHoliday[]>([]);
-  const [localHolidays, setLocalHolidays] = useState<LocalHoliday[]>(() => loadLocalHolidays());
+  const [cities, setCities] = useState<CityOption[]>([]);
+  const [citiesLoading, setCitiesLoading] = useState(true);
+
+  const [unifiedHolidays, setUnifiedHolidays] = useState<UnifiedHoliday[]>([]);
+  const [nextYearHolidays, setNextYearHolidays] = useState<UnifiedHoliday[]>([]);
   const [loading, setLoading] = useState(true);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [usingSavedCache, setUsingSavedCache] = useState(false);
 
-  const [localModalOpen, setLocalModalOpen] = useState(false);
-  const [localModalSeedDate, setLocalModalSeedDate] = useState<string | null>(null);
   const [mobileTerritoryOpen, setMobileTerritoryOpen] = useState(false);
 
   const {theme, toggleTheme} = useTheme();
   const isOnline = useOnlineStatus();
   const {isVisible: kofiVisible, dismissAndReschedule: dismissKofi} = useKofiPrompt();
 
-  // Persist preferences
+  // Persist user preferences
   useEffect(() => {
-    saveUserPreferences({countryCode, regionCode, year, calendarMode});
-  }, [countryCode, regionCode, year, calendarMode]);
+    saveUserPreferences({countryCode, cityId, year, calendarMode});
+  }, [countryCode, cityId, year, calendarMode]);
 
   // Load countries once
   useEffect(() => {
@@ -103,70 +97,81 @@ export default function App() {
     };
   }, []);
 
-  // Load selected year + next year holidays (for seamless Dec->Jan countdown & bridges)
+  // Load cities whenever countryCode changes
+  useEffect(() => {
+    let active = true;
+    setCitiesLoading(true);
+    (async () => {
+      try {
+        const sampleRes =
+          countryCode === 'ES'
+            ? {holidays: []}
+            : await fetchNagerYearHolidays(countryCode, year).catch(() => ({holidays: []}));
+        const list = await loadCitiesForCountry(countryCode, sampleRes.holidays);
+        if (!active) return;
+        setCities(list);
+
+        // Ensure cityId points to a valid entry in the loaded list
+        const found = list.find((c) => c.id === cityId);
+        if (!found && list.length > 0) {
+          const defaultCity =
+            countryCode === 'ES'
+              ? list.find((c) => c.id === 'mad/madrid/madrid') || list[0]
+              : list[0];
+          setCityId(defaultCity.id);
+        }
+      } finally {
+        if (active) setCitiesLoading(false);
+      }
+    })();
+
+    return () => {
+      active = false;
+    };
+  }, [countryCode]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const selectedCity = useMemo(
+    () => cities.find((c) => c.id === cityId) ?? cities[0] ?? null,
+    [cities, cityId],
+  );
+
+  // Fetch holidays for selected Country + City + Year (+ Year+1 for seamless Dec->Jan countdown)
   const loadHolidays = useCallback(async () => {
+    if (citiesLoading && cities.length === 0) return;
+
     setLoading(true);
     setErrorMsg(null);
     try {
       const [mainRes, nextRes] = await Promise.all([
-        fetchYearHolidays(countryCode, year),
-        fetchYearHolidays(countryCode, year + 1).catch(() => ({
-          holidays: [] as NagerPublicHoliday[],
+        fetchCityYearHolidays(countryCode, selectedCity, year),
+        fetchCityYearHolidays(countryCode, selectedCity, year + 1).catch(() => ({
+          holidays: [] as UnifiedHoliday[],
           fromCache: true,
         })),
       ]);
-      setRawHolidays(mainRes.holidays);
-      setNextYearRawHolidays(nextRes.holidays);
+      setUnifiedHolidays(mainRes.holidays);
+      setNextYearHolidays(nextRes.holidays);
       setUsingSavedCache(mainRes.fromCache);
     } catch (err) {
       setErrorMsg(
         err instanceof Error
           ? err.message
-          : 'No se pudo cargar el calendario de este territorio sin conexión.',
+          : 'No se pudo cargar el calendario de esta ciudad sin conexión.',
       );
-      setRawHolidays([]);
-      setNextYearRawHolidays([]);
+      setUnifiedHolidays([]);
+      setNextYearHolidays([]);
     } finally {
       setLoading(false);
     }
-  }, [countryCode, year]);
+  }, [countryCode, selectedCity, year, citiesLoading, cities.length]);
 
   useEffect(() => {
     void loadHolidays();
   }, [loadHolidays]);
 
-  const availableRegions = useMemo(
-    () => getAvailableRegions(countryCode, rawHolidays),
-    [countryCode, rawHolidays],
-  );
-
-  // Ensure regionCode stays valid when switching countries
-  useEffect(() => {
-    if (countryCode === 'ES') {
-      if (regionCode && !regionCode.startsWith('ES-')) {
-        setRegionCode('ES-MD');
-      }
-      return;
-    }
-    if (regionCode && availableRegions.length > 0 && !availableRegions.some((r) => r.code === regionCode)) {
-      setRegionCode('');
-    }
-  }, [countryCode, regionCode, availableRegions]);
-
-  const unifiedHolidays = useMemo(
-    () => buildUnifiedHolidays(year, countryCode, regionCode, rawHolidays, localHolidays),
-    [year, countryCode, regionCode, rawHolidays, localHolidays],
-  );
-
-  const nextYearUnified = useMemo(
-    () =>
-      buildUnifiedHolidays(year + 1, countryCode, regionCode, nextYearRawHolidays, localHolidays),
-    [year, countryCode, regionCode, nextYearRawHolidays, localHolidays],
-  );
-
   const combinedBoundaryHolidays = useMemo(
-    () => [...unifiedHolidays, ...nextYearUnified],
-    [unifiedHolidays, nextYearUnified],
+    () => [...unifiedHolidays, ...nextYearHolidays],
+    [unifiedHolidays, nextYearHolidays],
   );
 
   const bridges = useMemo(
@@ -175,11 +180,10 @@ export default function App() {
   );
 
   const nextYearBridges = useMemo(
-    () => detectBridges(year + 1, nextYearUnified),
-    [year, nextYearUnified],
+    () => detectBridges(year + 1, nextYearHolidays),
+    [year, nextYearHolidays],
   );
 
-  // Countdown targets (works across year-end into year+1)
   const nextHoliday = useMemo(() => {
     const referenceDate = year === currentYear ? todayIso : `${year}-01-01`;
     return combinedBoundaryHolidays.find((h) => h.date >= referenceDate) ?? null;
@@ -195,27 +199,33 @@ export default function App() {
     () => getCountryDisplayName(countryCode, countries),
     [countryCode, countries],
   );
-  const regionLabel = useMemo(
-    () => (regionCode ? getRegionDisplayName(countryCode, regionCode) : ''),
-    [countryCode, regionCode],
-  );
 
-  // Dynamic SEO title & meta description per territory and year
+  const cityDisplayName = selectedCity?.name || countryLabel;
+  const citySubtitle = selectedCity?.subtitle || '';
+
+  // Dynamic SEO title & meta description per country, city and year
   useEffect(() => {
-    const territory = regionLabel ? `${regionLabel} (${countryLabel})` : countryLabel;
-    document.title = `Festivos ${territory} ${year} – Festivos by XivIoT`;
+    const locationLabel =
+      selectedCity && selectedCity.id !== ''
+        ? `${selectedCity.name} (${countryLabel})`
+        : countryLabel;
+    document.title = `Festivos ${locationLabel} ${year} – Festivos by XivIoT`;
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
       metaDesc.setAttribute(
         'content',
-        `Consulta todos los festivos nacionales, autonómicos y locales de ${territory} en ${year}, cuenta atrás y puentes del año en Festivos by XivIoT.`,
+        `Consulta todos los festivos nacionales, autonómicos y locales de ${locationLabel} en ${year}, cuenta atrás y puentes del año en Festivos by XivIoT.`,
       );
     }
-  }, [countryLabel, regionLabel, year]);
+  }, [countryLabel, selectedCity, year]);
 
   const handleCountryChange = (newCode: string) => {
     setCountryCode(newCode);
-    setRegionCode(newCode === 'ES' ? 'ES-MD' : '');
+    setCityId(newCode === 'ES' ? 'mad/madrid/madrid' : '');
+  };
+
+  const handleCityChange = (city: CityOption) => {
+    setCityId(city.id);
   };
 
   const handleYearChange = (newYear: number) => {
@@ -229,23 +239,6 @@ export default function App() {
     }
   };
 
-  const handleSaveLocalHoliday = (item: LocalHoliday) => {
-    setLocalHolidays((prev) => {
-      const exists = prev.some((p) => p.id === item.id);
-      const next = exists ? prev.map((p) => (p.id === item.id ? item : p)) : [...prev, item];
-      saveLocalHolidays(next);
-      return next;
-    });
-  };
-
-  const handleDeleteLocalHoliday = (id: string) => {
-    setLocalHolidays((prev) => {
-      const next = prev.filter((p) => p.id !== id);
-      saveLocalHolidays(next);
-      return next;
-    });
-  };
-
   const handleJumpToDate = (iso: string) => {
     const [targetY, targetM] = iso.split('-').map(Number);
     if (targetY !== year) {
@@ -257,12 +250,9 @@ export default function App() {
     setActiveTab('calendar');
   };
 
-  const localCountForTerritory = useMemo(
-    () =>
-      localHolidays.filter(
-        (h) => h.countryCode === countryCode && (!h.regionCode || !regionCode || h.regionCode === regionCode),
-      ).length,
-    [localHolidays, countryCode, regionCode],
+  const localHolidaysCount = useMemo(
+    () => unifiedHolidays.filter((h) => h.scope === 'local').length,
+    [unifiedHolidays],
   );
 
   const navItems: Array<{id: ActiveTab; label: string; icon: React.ReactNode}> = [
@@ -271,7 +261,8 @@ export default function App() {
     {id: 'list', label: 'Listado', icon: <List className="w-4 h-4 shrink-0" />},
   ];
 
-  const connectivityLabel = !isOnline || usingSavedCache ? 'Offline · Calendario guardado' : 'Online';
+  const connectivityLabel =
+    !isOnline || usingSavedCache ? 'Offline · Calendario guardado' : 'Online';
 
   return (
     <div className="min-h-screen bg-[#fafafa] dark:bg-[#0f0f0f] text-neutral-900 dark:text-neutral-100 flex flex-col lg:flex-row">
@@ -297,13 +288,14 @@ export default function App() {
         <button
           type="button"
           onClick={() => setMobileTerritoryOpen(true)}
-          aria-label="Cambiar país, comunidad y año"
+          aria-label="Cambiar país, ciudad y año"
           className="inline-flex items-center gap-1.5 min-h-[44px] px-3 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-900 text-xs font-semibold text-neutral-900 dark:text-white whitespace-nowrap min-w-0"
         >
           <MapPin className="w-3.5 h-3.5 shrink-0 text-neutral-500" aria-hidden="true" />
-          <span className="truncate font-mono tabular-nums">
-            {regionCode ? regionCode.replace(`${countryCode}-`, '') : countryCode} · {year}
+          <span className="truncate">
+            {selectedCity && selectedCity.id !== '' ? selectedCity.name : countryLabel}
           </span>
+          <span className="font-mono tabular-nums text-neutral-500 shrink-0">· {year}</span>
         </button>
 
         <div className="flex items-center gap-1.5 shrink-0">
@@ -317,7 +309,9 @@ export default function App() {
             ) : (
               <Wifi className="w-4 h-4 text-neutral-700 dark:text-neutral-300 shrink-0" aria-hidden="true" />
             )}
-            <span className="hidden xs:inline">{!isOnline || usingSavedCache ? 'Offline' : 'Online'}</span>
+            <span className="hidden xs:inline">
+              {!isOnline || usingSavedCache ? 'Offline' : 'Online'}
+            </span>
           </span>
 
           <button
@@ -378,14 +372,15 @@ export default function App() {
             <PWAInstallButton />
           </div>
 
-          {/* Territory & Year Selectors */}
+          {/* Country + City + Year Selectors */}
           <TerritorySelectors
             countries={countries}
             countryCode={countryCode}
             onCountryChange={handleCountryChange}
-            regions={availableRegions}
-            regionCode={regionCode}
-            onRegionChange={setRegionCode}
+            cities={cities}
+            selectedCity={selectedCity}
+            onCityChange={handleCityChange}
+            citiesLoading={citiesLoading}
             year={year}
             years={selectableYears}
             onYearChange={handleYearChange}
@@ -401,27 +396,14 @@ export default function App() {
             onOpenBridges={() => setActiveTab('bridges')}
           />
 
-          {/* Local Holidays Quick Summary */}
-          <div className="flex items-center justify-between gap-3 py-3 border-y border-neutral-200 dark:border-neutral-800">
-            <div className="min-w-0">
-              <p className="text-xs font-semibold text-neutral-900 dark:text-white">
-                Festivos locales
-              </p>
-              <p className="text-[11px] text-neutral-500 dark:text-neutral-400 font-mono tabular-nums">
-                {localCountForTerritory} {localCountForTerritory === 1 ? 'añadido' : 'añadidos'}
-              </p>
-            </div>
-            <button
-              type="button"
-              onClick={() => {
-                setLocalModalSeedDate(selectedDate);
-                setLocalModalOpen(true);
-              }}
-              className="inline-flex items-center gap-1.5 min-h-[44px] px-3 py-2 rounded-lg border border-neutral-200 dark:border-neutral-800 text-xs font-semibold text-neutral-900 dark:text-white hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors whitespace-nowrap"
-            >
-              <Plus className="w-3.5 h-3.5" />
-              <span>Gestionar</span>
-            </button>
+          {/* City Local Holidays Quick Summary */}
+          <div className="flex items-center justify-between gap-3 py-3 border-y border-neutral-200 dark:border-neutral-800 text-xs">
+            <span className="font-medium text-neutral-600 dark:text-neutral-400">
+              Festivos locales incluidos
+            </span>
+            <span className="font-mono tabular-nums font-semibold text-neutral-900 dark:text-white">
+              {localHolidaysCount}
+            </span>
           </div>
 
           {/* 3-Tab Desktop Navigation */}
@@ -476,35 +458,26 @@ export default function App() {
       {/* MAIN CONTENT AREA */}
       <main className="flex-1 min-w-0 pb-24 lg:pb-10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-5 lg:py-8 space-y-6">
-          {/* Desktop Context Header */}
+          {/* Context Header */}
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-neutral-200 dark:border-neutral-800 pb-4">
             <div>
               <p className="text-xs font-medium text-neutral-500 dark:text-neutral-400">
                 {countryLabel}
-                {regionLabel ? ` · ${regionLabel}` : ''}
+                {citySubtitle && selectedCity?.id !== '' ? ` · ${citySubtitle}` : ''}
                 {' · '}
                 <span className="font-mono tabular-nums">{year}</span>
               </p>
               <h1 className="mt-1 text-2xl sm:text-3xl font-bold tracking-tight text-neutral-900 dark:text-white">
-                {regionLabel || countryLabel}
+                {cityDisplayName}
               </h1>
             </div>
 
             <div className="flex items-center gap-3 text-xs text-neutral-600 dark:text-neutral-400 font-mono tabular-nums">
               <span>{unifiedHolidays.length} festivos</span>
               <span aria-hidden="true">·</span>
-              <span>{bridges.filter((b) => b.kind === 'bridge').length} puentes</span>
+              <span>{localHolidaysCount} locales</span>
               <span aria-hidden="true">·</span>
-              <button
-                type="button"
-                onClick={() => {
-                  setLocalModalSeedDate(selectedDate);
-                  setLocalModalOpen(true);
-                }}
-                className="lg:hidden font-sans font-semibold text-neutral-900 dark:text-white underline underline-offset-4 min-h-[44px] inline-flex items-center"
-              >
-                + Festivo local
-              </button>
+              <span>{bridges.filter((b) => b.kind === 'bridge').length} puentes</span>
             </div>
           </div>
 
@@ -555,10 +528,6 @@ export default function App() {
               onSelectDate={setSelectedDate}
               holidays={unifiedHolidays}
               bridges={bridges}
-              onAddLocalForDate={(iso) => {
-                setLocalModalSeedDate(iso);
-                setLocalModalOpen(true);
-              }}
             />
           ) : activeTab === 'bridges' ? (
             <BridgesView
@@ -573,11 +542,6 @@ export default function App() {
               todayIso={todayIso}
               holidays={unifiedHolidays}
               onSelectDate={handleJumpToDate}
-              onOpenLocalModal={() => {
-                setLocalModalSeedDate(selectedDate);
-                setLocalModalOpen(true);
-              }}
-              onDeleteLocalHoliday={handleDeleteLocalHoliday}
             />
           )}
 
@@ -634,17 +598,17 @@ export default function App() {
           aria-labelledby="mobile-territory-title"
           className="lg:hidden fixed inset-0 z-50 flex items-end justify-center bg-black/60"
         >
-          <div className="w-full rounded-t-2xl border-t border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 p-5 space-y-4 max-h-[85vh] overflow-y-auto">
+          <div className="w-full rounded-t-2xl border-t border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 p-5 space-y-4 max-h-[88vh] overflow-y-auto">
             <div className="flex items-center justify-between gap-2">
               <h2 id="mobile-territory-title" className="text-base font-bold text-neutral-900 dark:text-white min-w-0 truncate">
-                Territorio y año
+                País y ciudad
               </h2>
               <div className="flex items-center gap-1.5 shrink-0">
                 <BackToSuiteButton />
                 <button
                   type="button"
                   onClick={() => setMobileTerritoryOpen(false)}
-                  aria-label="Cerrar selector de territorio"
+                  aria-label="Cerrar selector de país y ciudad"
                   className="min-w-[44px] min-h-[44px] -mr-2 flex items-center justify-center rounded-lg text-neutral-500 hover:text-neutral-900 dark:hover:text-white"
                 >
                   <X className="w-5 h-5" />
@@ -656,9 +620,10 @@ export default function App() {
               countries={countries}
               countryCode={countryCode}
               onCountryChange={handleCountryChange}
-              regions={availableRegions}
-              regionCode={regionCode}
-              onRegionChange={setRegionCode}
+              cities={cities}
+              selectedCity={selectedCity}
+              onCityChange={handleCityChange}
+              citiesLoading={citiesLoading}
               year={year}
               years={selectableYears}
               onYearChange={handleYearChange}
@@ -666,40 +631,14 @@ export default function App() {
 
             <button
               type="button"
-              onClick={() => {
-                setMobileTerritoryOpen(false);
-                setLocalModalSeedDate(selectedDate);
-                setLocalModalOpen(true);
-              }}
-              className="w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2 rounded-lg border border-neutral-200 dark:border-neutral-800 text-xs font-semibold text-neutral-900 dark:text-white"
-            >
-              <Plus className="w-4 h-4" />
-              <span>Gestionar festivos locales ({localCountForTerritory})</span>
-            </button>
-
-            <button
-              type="button"
               onClick={() => setMobileTerritoryOpen(false)}
-              className="w-full min-h-[44px] rounded-lg bg-neutral-900 text-white dark:bg-white dark:text-neutral-950 text-sm font-semibold"
+              className="w-full min-h-[44px] rounded-xl bg-neutral-900 text-white dark:bg-white dark:text-neutral-950 text-sm font-semibold"
             >
-              Aplicar
+              Ver calendario
             </button>
           </div>
         </div>
       )}
-
-      {/* LOCAL HOLIDAYS MODAL */}
-      <LocalHolidaysModal
-        isOpen={localModalOpen}
-        onClose={() => setLocalModalOpen(false)}
-        countryCode={countryCode}
-        regionCode={regionCode}
-        year={year}
-        initialDate={localModalSeedDate}
-        localHolidays={localHolidays}
-        onSaveHoliday={handleSaveLocalHoliday}
-        onDeleteHoliday={handleDeleteLocalHoliday}
-      />
 
       {/* KO-FI FLOATING PROMPT */}
       <KofiFloatingToast visible={kofiVisible} onDismiss={dismissKofi} />

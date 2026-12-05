@@ -1,65 +1,139 @@
 import type {
-  LocalHoliday,
+  CityOption,
+  HolidayScope,
   NagerCountry,
   NagerPublicHoliday,
+  UnifiedHoliday,
   UserPreferences,
 } from '../types/holidays';
+import {buildFallbackCitiesFromNager, SPAIN_REGIONS} from '../utils/territories';
 
-const CACHE_PREFIX = 'festivos_xiviot_cache_v1_';
+const NAGER_CACHE_PREFIX = 'festivos_xiviot_cache_v1_';
+const CN_CITY_CACHE_PREFIX = 'festivos_xiviot_city_v1_ES_';
+const OH_HOLIDAYS_CACHE_PREFIX = 'festivos_xiviot_oh_v1_';
+const OH_SUBDIVS_CACHE_PREFIX = 'festivos_xiviot_subdivs_v1_';
 const COUNTRIES_CACHE_KEY = 'festivos_xiviot_countries_v1';
-const LOCAL_HOLIDAYS_KEY = 'festivos_xiviot_local_v1';
-const PREFS_KEY = 'festivos_xiviot_prefs_v1';
+const PREFS_KEY = 'festivos_xiviot_prefs_v2';
 
 const NAGER_DIRECT_BASE = 'https://date.nager.at/api/v3';
+const CN_DIRECT_BASE = 'https://calendariosnacionales.com/es/v1';
+const OH_DIRECT_BASE = 'https://openholidaysapi.org';
 
-interface CachedYearPayload {
-  holidays: NagerPublicHoliday[];
+const OPEN_HOLIDAYS_COUNTRIES = new Set([
+  'AD', 'AL', 'AT', 'BE', 'BG', 'BR', 'BY', 'CH', 'CZ', 'DE', 'EE', 'ES',
+  'FR', 'HR', 'HU', 'IE', 'IT', 'LI', 'LT', 'LU', 'LV', 'MC', 'MD', 'MT',
+  'MX', 'NL', 'PL', 'PT', 'RO', 'RS', 'SE', 'SI', 'SK', 'SM', 'VA', 'ZA',
+]);
+
+const MAJOR_ES_CITY_ORDER = [
+  'mad/madrid/madrid',
+  'cat/barcelona/barcelona',
+  'val/valencia/valencia',
+  'and/sevilla/sevilla',
+  'ara/zaragoza/zaragoza',
+  'and/malaga/malaga',
+  'mur/murcia/murcia',
+  'bal/illes-balears/palma',
+  'can/las-palmas/las-palmas-de-gran-canaria',
+  'eus/vizcaya/bilbao',
+  'val/alicante/alicante',
+  'and/cordoba/cordoba',
+  'cyl/valladolid/valladolid',
+  'gal/pontevedra/vigo',
+  'ast/asturias/gijon',
+  'and/granada/granada',
+  'eus/alava/vitoria-gasteiz',
+  'gal/la-coruna/a-coruna',
+  'ast/asturias/oviedo',
+  'can/santa-cruz-de-tenerife/santa-cruz-de-tenerife',
+  'nav/navarra/pamplona',
+  'cnt/cantabria/santander',
+  'clm/toledo/toledo',
+  'rio/la-rioja/logrono',
+  'ceu/ceuta/ceuta',
+  'mel/melilla/melilla',
+];
+
+interface CachedYearPayload<T> {
+  data: T;
   fetchedAt: string;
+}
+
+interface EsCitiesJson {
+  regions: Array<{code: string; iso: string; slug: string; name: string}>;
+  provinces: Array<{slug: string; name: string; r: number}>;
+  cities: Array<[string, string, number]>;
+}
+
+interface CnHolidayItem {
+  date: string;
+  name: string;
+  scope?: string;
+}
+
+interface CnLocalidadResponse {
+  calendar?: {
+    national?: CnHolidayItem[];
+    regional?: CnHolidayItem[];
+    provincial?: CnHolidayItem[];
+    local?: CnHolidayItem[];
+  };
 }
 
 interface StaticFallbackPayload {
   countries?: NagerCountry[];
   holidaysByYear?: Record<string, NagerPublicHoliday[]>;
+  topCitiesHolidays?: Record<
+    string,
+    Record<
+      string,
+      {
+        regional?: CnHolidayItem[];
+        provincial?: CnHolidayItem[];
+        local?: CnHolidayItem[];
+      }
+    >
+  >;
+}
+
+interface OhLocalizedText {
+  language: string;
+  text: string;
+}
+
+interface OhSubdivision {
+  code: string;
+  isoCode?: string;
+  shortName?: string;
+  category?: OhLocalizedText[];
+  name?: OhLocalizedText[];
+  children?: OhSubdivision[];
+}
+
+interface OhPublicHoliday {
+  id: string;
+  startDate: string;
+  endDate: string;
+  type: string;
+  name?: OhLocalizedText[];
+  regionalScope?: string;
+  nationwide?: boolean;
+  subdivisions?: Array<{code: string; shortName?: string}>;
 }
 
 let staticFallbackCache: StaticFallbackPayload | null = null;
+let spanishCitiesCache: CityOption[] | null = null;
 
-async function loadStaticFallback(): Promise<StaticFallbackPayload | null> {
-  if (staticFallbackCache) return staticFallbackCache;
-  try {
-    const base = import.meta.env.BASE_URL || '/';
-    const res = await fetch(`${base}data/festivos_es.json`, {cache: 'no-cache'});
-    if (!res.ok) return null;
-    const data = (await res.json()) as StaticFallbackPayload;
-    staticFallbackCache = data;
-    return data;
-  } catch {
-    return null;
-  }
+function isStaticHosting(): boolean {
+  if (typeof window === 'undefined') return false;
+  return window.location.hostname.endsWith('github.io');
 }
 
-async function fetchJsonWithFallback<T>(endpoint: string): Promise<T> {
-  const customProxy = import.meta.env.VITE_HOLIDAYS_PROXY_URL?.trim();
-  const candidates: string[] = [];
-
-  if (customProxy) {
-    candidates.push(`${customProxy.replace(/\/$/, '')}${endpoint}`);
-  }
-
-  // Try local Express proxy when available (non-static servers), then direct Nager.Date
-  const isGitHubPages =
-    typeof window !== 'undefined' && window.location.hostname.endsWith('github.io');
-  if (!isGitHubPages) {
-    candidates.push(`/api/holidays${endpoint}`);
-  }
-  candidates.push(`${NAGER_DIRECT_BASE}${endpoint}`);
-
+async function fetchJsonCandidates<T>(urls: string[]): Promise<T> {
   let lastError: unknown = null;
-  for (const url of candidates) {
+  for (const url of urls) {
     try {
-      const res = await fetch(url, {
-        headers: {Accept: 'application/json'},
-      });
+      const res = await fetch(url, {headers: {Accept: 'application/json'}});
       if (!res.ok) {
         lastError = new Error(`HTTP ${res.status}`);
         continue;
@@ -74,8 +148,198 @@ async function fetchJsonWithFallback<T>(endpoint: string): Promise<T> {
       lastError = err;
     }
   }
-
   throw lastError instanceof Error ? lastError : new Error('Network error');
+}
+
+function nagerUrls(endpoint: string): string[] {
+  const customProxy = import.meta.env.VITE_HOLIDAYS_PROXY_URL?.trim();
+  const urls: string[] = [];
+  if (customProxy) urls.push(`${customProxy.replace(/\/$/, '')}${endpoint}`);
+  if (!isStaticHosting()) urls.push(`/api/holidays${endpoint}`);
+  urls.push(`${NAGER_DIRECT_BASE}${endpoint}`);
+  return urls;
+}
+
+function readLocalCache<T>(key: string): T | null {
+  try {
+    const raw = localStorage.getItem(key);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as CachedYearPayload<T> | T;
+    if (parsed && typeof parsed === 'object' && 'data' in parsed && 'fetchedAt' in parsed) {
+      return (parsed as CachedYearPayload<T>).data;
+    }
+    return parsed as T;
+  } catch {
+    return null;
+  }
+}
+
+function writeLocalCache<T>(key: string, data: T): void {
+  try {
+    const payload: CachedYearPayload<T> = {data, fetchedAt: new Date().toISOString()};
+    localStorage.setItem(key, JSON.stringify(payload));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+async function loadStaticFallback(): Promise<StaticFallbackPayload | null> {
+  if (staticFallbackCache) return staticFallbackCache;
+  try {
+    const base = import.meta.env.BASE_URL || '/';
+    const res = await fetch(`${base}data/festivos_es.json`, {cache: 'no-cache'});
+    if (!res.ok) return null;
+    staticFallbackCache = (await res.json()) as StaticFallbackPayload;
+    return staticFallbackCache;
+  } catch {
+    return null;
+  }
+}
+
+export async function loadSpanishCities(): Promise<CityOption[]> {
+  if (spanishCitiesCache) return spanishCitiesCache;
+  try {
+    const base = import.meta.env.BASE_URL || '/';
+    const res = await fetch(`${base}data/es_cities.json`, {cache: 'force-cache'});
+    if (!res.ok) throw new Error('Unable to load es_cities.json');
+    const raw = (await res.json()) as EsCitiesJson;
+
+    const majorRank = new Map<string, number>();
+    MAJOR_ES_CITY_ORDER.forEach((id, idx) => majorRank.set(id, idx));
+
+    const list: CityOption[] = raw.cities.map(([name, citySlug, provIdx]) => {
+      const prov = raw.provinces[provIdx];
+      const reg = raw.regions[prov.r];
+      const regionDisplay = SPAIN_REGIONS[reg.iso] || reg.name;
+      const id = `${reg.slug}/${prov.slug}/${citySlug}`;
+      return {
+        id,
+        name,
+        subtitle: prov.name === regionDisplay ? regionDisplay : `${prov.name} · ${regionDisplay}`,
+        countryCode: 'ES',
+        regionCode: reg.iso,
+        esMeta: {
+          regionSlug: reg.slug,
+          provinceSlug: prov.slug,
+          citySlug,
+          regionName: regionDisplay,
+          provinceName: prov.name,
+        },
+      };
+    });
+
+    list.sort((a, b) => {
+      const ra = majorRank.get(a.id);
+      const rb = majorRank.get(b.id);
+      if (ra !== undefined && rb !== undefined) return ra - rb;
+      if (ra !== undefined) return -1;
+      if (rb !== undefined) return 1;
+      return a.name.localeCompare(b.name, 'es');
+    });
+
+    spanishCitiesCache = list;
+    return list;
+  } catch {
+    return [
+      {
+        id: 'mad/madrid/madrid',
+        name: 'Madrid',
+        subtitle: 'Comunidad de Madrid',
+        countryCode: 'ES',
+        regionCode: 'ES-MD',
+        esMeta: {
+          regionSlug: 'mad',
+          provinceSlug: 'madrid',
+          citySlug: 'madrid',
+          regionName: 'Comunidad de Madrid',
+          provinceName: 'Madrid',
+        },
+      },
+    ];
+  }
+}
+
+function pickLocalizedText(items?: OhLocalizedText[]): string {
+  if (!Array.isArray(items) || items.length === 0) return '';
+  const es = items.find((i) => i.language.toUpperCase() === 'ES');
+  if (es) return es.text;
+  const en = items.find((i) => i.language.toUpperCase() === 'EN');
+  if (en) return en.text;
+  return items[0].text;
+}
+
+export async function loadCitiesForCountry(
+  countryCode: string,
+  nagerSampleHolidays: NagerPublicHoliday[],
+): Promise<CityOption[]> {
+  const code = countryCode.toUpperCase();
+  if (code === 'ES') {
+    return loadSpanishCities();
+  }
+
+  if (OPEN_HOLIDAYS_COUNTRIES.has(code)) {
+    const cacheKey = `${OH_SUBDIVS_CACHE_PREFIX}${code}`;
+    let subdivisions = readLocalCache<OhSubdivision[]>(cacheKey);
+
+    if (!subdivisions) {
+      const urls: string[] = [];
+      if (!isStaticHosting()) urls.push(`/api/openholidays/Subdivisions/${code}`);
+      urls.push(`${OH_DIRECT_BASE}/Subdivisions?countryIsoCode=${code}&languageIsoCode=ES`);
+      try {
+        subdivisions = await fetchJsonCandidates<OhSubdivision[]>(urls);
+        if (Array.isArray(subdivisions)) {
+          writeLocalCache(cacheKey, subdivisions);
+        }
+      } catch {
+        subdivisions = null;
+      }
+    }
+
+    if (Array.isArray(subdivisions) && subdivisions.length > 0) {
+      const flattened: CityOption[] = [];
+
+      const walk = (list: OhSubdivision[], ancestors: string[], parentLabel: string) => {
+        for (const s of list) {
+          const label = pickLocalizedText(s.name) || s.shortName || s.code;
+          const chain = [...ancestors, s.code];
+          const hasChildren = Array.isArray(s.children) && s.children.length > 0;
+          const isoRegion = s.isoCode && s.isoCode.includes('-') ? s.isoCode : ancestors[0] || s.code;
+
+          if (!hasChildren) {
+            flattened.push({
+              id: s.code,
+              name: label,
+              subtitle: parentLabel ? `${parentLabel}` : s.code,
+              countryCode: code,
+              regionCode: isoRegion,
+              ancestorCodes: chain,
+            });
+          } else {
+            walk(s.children!, chain, label);
+          }
+        }
+      };
+
+      walk(subdivisions, [], '');
+
+      if (flattened.length > 0) {
+        flattened.sort((a, b) => a.name.localeCompare(b.name, 'es'));
+        return [
+          {
+            id: '',
+            name: 'Todo el país (festivos nacionales)',
+            subtitle: code,
+            countryCode: code,
+            regionCode: '',
+            ancestorCodes: [],
+          },
+          ...flattened,
+        ];
+      }
+    }
+  }
+
+  return buildFallbackCitiesFromNager(code, nagerSampleHolidays);
 }
 
 export async function fetchAvailableCountries(): Promise<{
@@ -83,29 +347,18 @@ export async function fetchAvailableCountries(): Promise<{
   fromCache: boolean;
 }> {
   try {
-    const countries = await fetchJsonWithFallback<NagerCountry[]>('/AvailableCountries');
+    const countries = await fetchJsonCandidates<NagerCountry[]>(nagerUrls('/AvailableCountries'));
     if (Array.isArray(countries) && countries.length > 0) {
-      try {
-        localStorage.setItem(COUNTRIES_CACHE_KEY, JSON.stringify(countries));
-      } catch {
-        // Ignore quota errors
-      }
+      writeLocalCache(COUNTRIES_CACHE_KEY, countries);
       return {countries, fromCache: false};
     }
   } catch {
-    // Fallback to cache or static file
+    // Fallback
   }
 
-  try {
-    const cachedRaw = localStorage.getItem(COUNTRIES_CACHE_KEY);
-    if (cachedRaw) {
-      const parsed = JSON.parse(cachedRaw) as NagerCountry[];
-      if (Array.isArray(parsed) && parsed.length > 0) {
-        return {countries: parsed, fromCache: true};
-      }
-    }
-  } catch {
-    // Ignore parse error
+  const cached = readLocalCache<NagerCountry[]>(COUNTRIES_CACHE_KEY);
+  if (cached && cached.length > 0) {
+    return {countries: cached, fromCache: true};
   }
 
   const staticData = await loadStaticFallback();
@@ -119,55 +372,26 @@ export async function fetchAvailableCountries(): Promise<{
   };
 }
 
-export function getCachedYearHolidays(
+export async function fetchNagerYearHolidays(
   countryCode: string,
   year: number,
-): NagerPublicHoliday[] | null {
-  try {
-    const key = `${CACHE_PREFIX}${countryCode.toUpperCase()}_${year}`;
-    const raw = localStorage.getItem(key);
-    if (!raw) return null;
-    const parsed = JSON.parse(raw) as CachedYearPayload;
-    if (Array.isArray(parsed.holidays)) {
-      return parsed.holidays;
-    }
-  } catch {
-    // Ignore parse error
-  }
-  return null;
-}
-
-export async function fetchYearHolidays(
-  countryCode: string,
-  year: number,
-): Promise<{
-  holidays: NagerPublicHoliday[];
-  fromCache: boolean;
-}> {
+): Promise<{holidays: NagerPublicHoliday[]; fromCache: boolean}> {
   const code = countryCode.toUpperCase();
-  const cacheKey = `${CACHE_PREFIX}${code}_${year}`;
+  const cacheKey = `${NAGER_CACHE_PREFIX}${code}_${year}`;
 
   try {
-    const holidays = await fetchJsonWithFallback<NagerPublicHoliday[]>(
-      `/PublicHolidays/${year}/${code}`,
+    const holidays = await fetchJsonCandidates<NagerPublicHoliday[]>(
+      nagerUrls(`/PublicHolidays/${year}/${code}`),
     );
     if (Array.isArray(holidays)) {
-      const payload: CachedYearPayload = {
-        holidays,
-        fetchedAt: new Date().toISOString(),
-      };
-      try {
-        localStorage.setItem(cacheKey, JSON.stringify(payload));
-      } catch {
-        // Ignore quota errors
-      }
+      writeLocalCache(cacheKey, holidays);
       return {holidays, fromCache: false};
     }
   } catch {
-    // Fallback to localStorage or static ES file
+    // Fallback
   }
 
-  const cached = getCachedYearHolidays(code, year);
+  const cached = readLocalCache<NagerPublicHoliday[]>(cacheKey);
   if (cached) {
     return {holidays: cached, fromCache: true};
   }
@@ -176,14 +400,7 @@ export async function fetchYearHolidays(
     const staticData = await loadStaticFallback();
     const yearData = staticData?.holidaysByYear?.[String(year)];
     if (Array.isArray(yearData)) {
-      try {
-        localStorage.setItem(
-          cacheKey,
-          JSON.stringify({holidays: yearData, fetchedAt: new Date().toISOString()}),
-        );
-      } catch {
-        // Ignore quota error
-      }
+      writeLocalCache(cacheKey, yearData);
       return {holidays: yearData, fromCache: true};
     }
   }
@@ -191,23 +408,236 @@ export async function fetchYearHolidays(
   throw new Error(`No hay datos guardados para ${code} (${year}) sin conexión.`);
 }
 
-export function loadLocalHolidays(): LocalHoliday[] {
-  try {
-    const raw = localStorage.getItem(LOCAL_HOLIDAYS_KEY);
-    if (!raw) return [];
-    const parsed = JSON.parse(raw) as LocalHoliday[];
-    return Array.isArray(parsed) ? parsed : [];
-  } catch {
-    return [];
+async function fetchSpanishCityCalendar(
+  city: CityOption,
+  year: number,
+): Promise<{
+  regional: CnHolidayItem[];
+  provincial: CnHolidayItem[];
+  local: CnHolidayItem[];
+  fromCache: boolean;
+} | null> {
+  if (!city.esMeta) return null;
+  const {regionSlug, provinceSlug, citySlug} = city.esMeta;
+  const cityKey = `${regionSlug}/${provinceSlug}/${citySlug}`;
+  const cacheKey = `${CN_CITY_CACHE_PREFIX}${cityKey}_${year}`;
+
+  const urls: string[] = [];
+  if (!isStaticHosting()) {
+    urls.push(`/api/cn/${year}/localidades/${regionSlug}/${provinceSlug}/${citySlug}`);
   }
+  urls.push(`${CN_DIRECT_BASE}/${year}/localidades/${regionSlug}/${provinceSlug}/${citySlug}.json`);
+
+  try {
+    const res = await fetchJsonCandidates<CnLocalidadResponse>(urls);
+    const payload = {
+      regional: res.calendar?.regional ?? [],
+      provincial: res.calendar?.provincial ?? [],
+      local: res.calendar?.local ?? [],
+    };
+    writeLocalCache(cacheKey, payload);
+    return {...payload, fromCache: false};
+  } catch {
+    // Try localStorage cache
+  }
+
+  const cached = readLocalCache<{
+    regional: CnHolidayItem[];
+    provincial: CnHolidayItem[];
+    local: CnHolidayItem[];
+  }>(cacheKey);
+  if (cached) {
+    return {...cached, fromCache: true};
+  }
+
+  // Try bundled topCitiesHolidays backup
+  const staticData = await loadStaticFallback();
+  const staticCity = staticData?.topCitiesHolidays?.[String(year)]?.[cityKey];
+  if (staticCity) {
+    const payload = {
+      regional: staticCity.regional ?? [],
+      provincial: staticCity.provincial ?? [],
+      local: staticCity.local ?? [],
+    };
+    writeLocalCache(cacheKey, payload);
+    return {...payload, fromCache: true};
+  }
+
+  return null;
 }
 
-export function saveLocalHolidays(items: LocalHoliday[]): void {
-  try {
-    localStorage.setItem(LOCAL_HOLIDAYS_KEY, JSON.stringify(items));
-  } catch {
-    // Ignore quota errors
+async function fetchOpenHolidaysYear(
+  countryCode: string,
+  year: number,
+): Promise<{holidays: OhPublicHoliday[]; fromCache: boolean} | null> {
+  const code = countryCode.toUpperCase();
+  if (!OPEN_HOLIDAYS_COUNTRIES.has(code) || code === 'ES') return null;
+
+  const cacheKey = `${OH_HOLIDAYS_CACHE_PREFIX}${code}_${year}`;
+  const urls: string[] = [];
+  if (!isStaticHosting()) {
+    urls.push(`/api/openholidays/PublicHolidays/${year}/${code}`);
   }
+  urls.push(
+    `${OH_DIRECT_BASE}/PublicHolidays?countryIsoCode=${code}&validFrom=${year}-01-01&validTo=${year}-12-31&languageIsoCode=ES`,
+  );
+
+  try {
+    const data = await fetchJsonCandidates<OhPublicHoliday[]>(urls);
+    if (Array.isArray(data)) {
+      writeLocalCache(cacheKey, data);
+      return {holidays: data, fromCache: false};
+    }
+  } catch {
+    // Fallback
+  }
+
+  const cached = readLocalCache<OhPublicHoliday[]>(cacheKey);
+  if (cached) {
+    return {holidays: cached, fromCache: true};
+  }
+
+  return null;
+}
+
+function formatLocalHolidayName(rawName: string, cityName: string): string {
+  const trimmed = rawName.trim();
+  if (!trimmed || trimmed.toLowerCase() === 'fiesta local') {
+    return `Fiesta local · ${cityName}`;
+  }
+  return trimmed;
+}
+
+export async function fetchCityYearHolidays(
+  countryCode: string,
+  city: CityOption | null,
+  year: number,
+): Promise<{
+  nagerRaw: NagerPublicHoliday[];
+  holidays: UnifiedHoliday[];
+  fromCache: boolean;
+}> {
+  const code = countryCode.toUpperCase();
+  const nagerRes = await fetchNagerYearHolidays(code, year);
+
+  const regionCode = city?.regionCode || '';
+  const merged = new Map<string, UnifiedHoliday>();
+  let fromCache = nagerRes.fromCache;
+
+  // 1. Seed with Nager.Date national + regional
+  for (const h of nagerRes.holidays) {
+    const isNational = h.global || !h.counties || h.counties.length === 0;
+    const applies =
+      isNational || (regionCode !== '' && Array.isArray(h.counties) && h.counties.includes(regionCode));
+    if (!applies) continue;
+
+    const scope: HolidayScope = isNational ? 'national' : 'regional';
+    const key = `${h.date}|${scope}`;
+    if (!merged.has(key)) {
+      merged.set(key, {
+        id: `${h.date}-${scope}-${h.localName}`,
+        date: h.date,
+        localName: h.localName || h.name,
+        name: h.name,
+        scope,
+        countryCode: code,
+        counties: h.counties,
+      });
+    }
+  }
+
+  // 2. For Spain, enrich with official municipal local holidays (and regional/provincial extras)
+  if (code === 'ES' && city?.esMeta) {
+    const cnRes = await fetchSpanishCityCalendar(city, year);
+    if (cnRes) {
+      fromCache = fromCache || cnRes.fromCache;
+
+      const hasDate = (date: string) =>
+        Array.from(merged.values()).some((existing) => existing.date === date);
+
+      for (const item of [...cnRes.regional, ...cnRes.provincial]) {
+        if (!item.date || hasDate(item.date)) continue;
+        const scope: HolidayScope = item.scope === 'nacional' ? 'national' : 'regional';
+        merged.set(`${item.date}|${scope}`, {
+          id: `${item.date}-${scope}-${item.name}`,
+          date: item.date,
+          localName: item.name,
+          name: item.name,
+          scope,
+          countryCode: 'ES',
+          counties: regionCode ? [regionCode] : null,
+        });
+      }
+
+      for (const item of cnRes.local) {
+        if (!item.date) continue;
+        const formatted = formatLocalHolidayName(item.name, city.name);
+        const key = `${item.date}|local|${formatted}`;
+        merged.set(key, {
+          id: `local-${item.date}-${city.id}-${formatted}`,
+          date: item.date,
+          localName: formatted,
+          name: formatted,
+          scope: 'local',
+          countryCode: 'ES',
+          counties: regionCode ? [regionCode] : null,
+        });
+      }
+    }
+  }
+
+  // 3. For other OpenHolidays countries, merge regional/local subdivision holidays
+  if (code !== 'ES' && city && OPEN_HOLIDAYS_COUNTRIES.has(code)) {
+    const ohRes = await fetchOpenHolidaysYear(code, year);
+    if (ohRes) {
+      fromCache = fromCache || ohRes.fromCache;
+      const chain = new Set(city.ancestorCodes && city.ancestorCodes.length > 0 ? city.ancestorCodes : city.id ? [city.id] : []);
+
+      for (const oh of ohRes.holidays) {
+        const subCodes = (oh.subdivisions || []).map((s) => s.code);
+        const applies =
+          oh.nationwide === true ||
+          (chain.size > 0 && subCodes.some((sc) => chain.has(sc)));
+        if (!applies) continue;
+
+        const title = pickLocalizedText(oh.name) || 'Festivo';
+        const scope: HolidayScope = oh.nationwide
+          ? 'national'
+          : oh.regionalScope === 'Local' || oh.type === 'Optional'
+            ? 'local'
+            : 'regional';
+
+        const existingOnDate = Array.from(merged.values()).find((e) => e.date === oh.startDate);
+        if (existingOnDate && scope !== 'local') continue;
+
+        const key = `${oh.startDate}|${scope}|${title}`;
+        if (!merged.has(key)) {
+          merged.set(key, {
+            id: `oh-${oh.id}`,
+            date: oh.startDate,
+            localName: title,
+            name: title,
+            scope,
+            countryCode: code,
+            counties: subCodes.length > 0 ? subCodes : null,
+          });
+        }
+      }
+    }
+  }
+
+  const scopeOrder: Record<HolidayScope, number> = {national: 0, regional: 1, local: 2};
+  const list = Array.from(merged.values()).sort((a, b) => {
+    const dCmp = a.date.localeCompare(b.date);
+    if (dCmp !== 0) return dCmp;
+    return scopeOrder[a.scope] - scopeOrder[b.scope];
+  });
+
+  return {
+    nagerRaw: nagerRes.holidays,
+    holidays: list,
+    fromCache,
+  };
 }
 
 export function loadUserPreferences(defaultYear: number): UserPreferences {
@@ -217,7 +647,7 @@ export function loadUserPreferences(defaultYear: number): UserPreferences {
       const parsed = JSON.parse(raw) as Partial<UserPreferences>;
       return {
         countryCode: parsed.countryCode || 'ES',
-        regionCode: typeof parsed.regionCode === 'string' ? parsed.regionCode : 'ES-MD',
+        cityId: typeof parsed.cityId === 'string' ? parsed.cityId : 'mad/madrid/madrid',
         year: typeof parsed.year === 'number' ? parsed.year : defaultYear,
         calendarMode: parsed.calendarMode === 'annual' ? 'annual' : 'monthly',
       };
@@ -227,7 +657,7 @@ export function loadUserPreferences(defaultYear: number): UserPreferences {
   }
   return {
     countryCode: 'ES',
-    regionCode: 'ES-MD',
+    cityId: 'mad/madrid/madrid',
     year: defaultYear,
     calendarMode: 'monthly',
   };

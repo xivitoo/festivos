@@ -8,6 +8,8 @@ import {fileURLToPath} from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT || 3000);
 const NAGER_BASE_URL = 'https://date.nager.at/api/v3';
+const CN_BASE_URL = 'https://calendariosnacionales.com/es/v1';
+const OPEN_HOLIDAYS_BASE_URL = 'https://openholidaysapi.org';
 
 interface CacheEntry {
   data: unknown;
@@ -17,9 +19,9 @@ interface CacheEntry {
 const memoryCache = new Map<string, CacheEntry>();
 const CACHE_TTL_MS = 1000 * 60 * 60; // 1 hour
 
-async function proxyNager(endpoint: string, res: Response) {
+async function proxyJson(url: string, res: Response, cacheKey = url) {
   const now = Date.now();
-  const cached = memoryCache.get(endpoint);
+  const cached = memoryCache.get(cacheKey);
   if (cached && cached.expiresAt > now) {
     res.setHeader('Cache-Control', 'public, max-age=3600');
     res.json(cached.data);
@@ -27,7 +29,7 @@ async function proxyNager(endpoint: string, res: Response) {
   }
 
   try {
-    const upstream = await fetch(`${NAGER_BASE_URL}${endpoint}`, {
+    const upstream = await fetch(url, {
       headers: {
         Accept: 'application/json',
         'User-Agent': 'Festivos-by-XivIoT/1.0',
@@ -40,7 +42,7 @@ async function proxyNager(endpoint: string, res: Response) {
     }
 
     const data = await upstream.json();
-    memoryCache.set(endpoint, {data, expiresAt: now + CACHE_TTL_MS});
+    memoryCache.set(cacheKey, {data, expiresAt: now + CACHE_TTL_MS});
     res.setHeader('Cache-Control', 'public, max-age=3600');
     res.json(data);
   } catch (err) {
@@ -49,25 +51,27 @@ async function proxyNager(endpoint: string, res: Response) {
   }
 }
 
+function validateYear(yearRaw: string): number | null {
+  if (!/^\d{4}$/.test(yearRaw)) return null;
+  const num = Number(yearRaw);
+  if (num < 1970 || num > 2100) return null;
+  return num;
+}
+
 async function startServer() {
   const app = express();
   app.disable('x-powered-by');
 
   app.get('/api/holidays/AvailableCountries', async (_req: Request, res: Response) => {
-    await proxyNager('/AvailableCountries', res);
+    await proxyJson(`${NAGER_BASE_URL}/AvailableCountries`, res);
   });
 
   app.get('/api/holidays/PublicHolidays/:year/:countryCode', async (req: Request, res: Response) => {
-    const yearRaw = String(req.params.year || '').trim();
+    const yearNum = validateYear(String(req.params.year || '').trim());
     const countryRaw = String(req.params.countryCode || '').trim().toUpperCase();
 
-    if (!/^\d{4}$/.test(yearRaw)) {
+    if (!yearNum) {
       res.status(400).json({error: 'Invalid year'});
-      return;
-    }
-    const yearNum = Number(yearRaw);
-    if (yearNum < 1970 || yearNum > 2100) {
-      res.status(400).json({error: 'Year out of range'});
       return;
     }
     if (!/^[A-Z]{2}$/.test(countryRaw)) {
@@ -75,7 +79,55 @@ async function startServer() {
       return;
     }
 
-    await proxyNager(`/PublicHolidays/${yearNum}/${countryRaw}`, res);
+    await proxyJson(`${NAGER_BASE_URL}/PublicHolidays/${yearNum}/${countryRaw}`, res);
+  });
+
+  // Spanish municipality holidays proxy (Calendarios Nacionales)
+  app.get(
+    '/api/cn/:year/localidades/:regionSlug/:provinceSlug/:citySlug',
+    async (req: Request, res: Response) => {
+      const yearNum = validateYear(String(req.params.year || '').trim());
+      const regionSlug = String(req.params.regionSlug || '').trim().toLowerCase();
+      const provinceSlug = String(req.params.provinceSlug || '').trim().toLowerCase();
+      const citySlug = String(req.params.citySlug || '').trim().toLowerCase();
+      const slugRe = /^[a-z0-9-]+$/;
+
+      if (!yearNum || !slugRe.test(regionSlug) || !slugRe.test(provinceSlug) || !slugRe.test(citySlug)) {
+        res.status(400).json({error: 'Invalid municipality parameters'});
+        return;
+      }
+
+      await proxyJson(
+        `${CN_BASE_URL}/${yearNum}/localidades/${regionSlug}/${provinceSlug}/${citySlug}.json`,
+        res,
+      );
+    },
+  );
+
+  // OpenHolidays subdivisions & holidays proxy (international cities/regions)
+  app.get('/api/openholidays/Subdivisions/:countryCode', async (req: Request, res: Response) => {
+    const countryRaw = String(req.params.countryCode || '').trim().toUpperCase();
+    if (!/^[A-Z]{2}$/.test(countryRaw)) {
+      res.status(400).json({error: 'Invalid country code'});
+      return;
+    }
+    await proxyJson(
+      `${OPEN_HOLIDAYS_BASE_URL}/Subdivisions?countryIsoCode=${countryRaw}&languageIsoCode=ES`,
+      res,
+    );
+  });
+
+  app.get('/api/openholidays/PublicHolidays/:year/:countryCode', async (req: Request, res: Response) => {
+    const yearNum = validateYear(String(req.params.year || '').trim());
+    const countryRaw = String(req.params.countryCode || '').trim().toUpperCase();
+    if (!yearNum || !/^[A-Z]{2}$/.test(countryRaw)) {
+      res.status(400).json({error: 'Invalid parameters'});
+      return;
+    }
+    await proxyJson(
+      `${OPEN_HOLIDAYS_BASE_URL}/PublicHolidays?countryIsoCode=${countryRaw}&validFrom=${yearNum}-01-01&validTo=${yearNum}-12-31&languageIsoCode=ES`,
+      res,
+    );
   });
 
   if (process.env.NODE_ENV !== 'production') {

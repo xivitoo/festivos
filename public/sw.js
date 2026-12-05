@@ -97,7 +97,7 @@ self.addEventListener('fetch', (event) => {
   if (isExcludedRequest(url)) return;
 
   const isNavigation = request.mode === 'navigate' || request.destination === 'document';
-  const isFallbackJson = url.pathname.endsWith('/data/festivos_es.json') || url.pathname.endsWith('festivos_es.json');
+  const isFallbackJson = url.pathname.includes('/data/') && url.pathname.endsWith('.json');
 
   if (isNavigation) {
     event.respondWith(networkFirst(request, `${BASE_PATH}index.html`));
