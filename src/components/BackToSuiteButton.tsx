@@ -6,7 +6,7 @@ interface BackToSuiteButtonProps {
   className?: string;
 }
 
-export const SUITE_URL = 'https://xivitoo.github.io/';
+export const SUITE_URL = 'https://xiviot.com/';
 
 export const BackToSuiteButton: React.FC<BackToSuiteButtonProps> = ({
   compact = false,

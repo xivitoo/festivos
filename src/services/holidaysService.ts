@@ -150,7 +150,12 @@ let spanishCitiesCache: CityOption[] | null = null;
 
 function isStaticHosting(): boolean {
   if (typeof window === 'undefined') return false;
-  return window.location.hostname.endsWith('github.io');
+  const host = window.location.hostname.toLowerCase();
+  return (
+    host === 'xiviot.com' ||
+    host.endsWith('.xiviot.com') ||
+    host.endsWith('.github.io')
+  );
 }
 
 async function fetchJsonCandidates<T>(urls: string[]): Promise<T> {

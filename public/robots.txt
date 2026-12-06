@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://xiviot.github.io/festivos/sitemap.xml
+Sitemap: https://xiviot.com/festivos/sitemap.xml
+Host: https://xiviot.com

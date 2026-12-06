@@ -12,18 +12,30 @@
     />
     <meta
       name="keywords"
-      content="festivos, calendario laboral, puentes, dias festivos España, festivos comunidades autonomas, calendario festivos offline, Festivos by XivIoT, XivIoT"
+      content="festivos, calendario laboral, puentes, dias festivos España, festivos locales, festivos comunidades autonomas, calendario festivos offline, Festivos by XivIoT, XivIoT"
     />
     <meta name="author" content="XivIoT" />
     <meta name="publisher" content="XivIoT" />
     <meta name="creator" content="XivIoT" />
     <meta name="application-name" content="Festivos by XivIoT" />
-    <meta name="robots" content="index, follow" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="googlebot" content="index, follow" />
     <meta name="geo.region" content="ES" />
+    <meta name="format-detection" content="telephone=no" />
 
-    <link rel="canonical" href="https://xiviot.github.io/festivos/" />
-    <link rel="alternate" hreflang="es-ES" href="https://xiviot.github.io/festivos/" />
-    <link rel="alternate" hreflang="x-default" href="https://xiviot.github.io/festivos/" />
+    <link rel="canonical" href="https://xiviot.com/festivos/" />
+    <link rel="alternate" hreflang="es-ES" href="https://xiviot.com/festivos/" />
+    <link rel="alternate" hreflang="es" href="https://xiviot.com/festivos/" />
+    <link rel="alternate" hreflang="x-default" href="https://xiviot.com/festivos/" />
+    <link
+      rel="sitemap"
+      type="application/xml"
+      title="Sitemap"
+      href="https://xiviot.com/festivos/sitemap.xml"
+    />
 
     <!-- PWA & iOS Safari Meta -->
     <meta name="theme-color" content="#fafafa" />
@@ -45,19 +57,30 @@
       property="og:description"
       content="Consulta de un vistazo los festivos nacionales, autonómicos y locales del año y descubre los mejores puentes con Festivos by XivIoT."
     />
-    <meta property="og:url" content="https://xiviot.github.io/festivos/" />
-    <meta property="og:image" content="./og-image.png" />
+    <meta property="og:url" content="https://xiviot.com/festivos/" />
+    <meta property="og:image" content="https://xiviot.com/festivos/og-image.png" />
+    <meta property="og:image:secure_url" content="https://xiviot.com/festivos/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Festivos by XivIoT – Calendario laboral minimalista de festivos y puentes"
+    />
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://xiviot.com/festivos/" />
     <meta name="twitter:title" content="Festivos by XivIoT – Calendario laboral, festivos y puentes" />
     <meta
       name="twitter:description"
       content="Consulta todos los días festivos nacionales, autonómicos, locales y puentes del año. Funciona 100% offline."
     />
-    <meta name="twitter:image" content="./og-image.png" />
+    <meta name="twitter:image" content="https://xiviot.com/festivos/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Festivos by XivIoT – Calendario laboral minimalista de festivos y puentes"
+    />
 
     <!-- Fonts: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -89,30 +112,90 @@
         "@graph": [
           {
             "@type": "Organization",
-            "@id": "https://xiviot.github.io/festivos/#organization",
+            "@id": "https://xiviot.com/#organization",
             "name": "XivIoT",
-            "url": "https://xiviot.github.io/festivos/"
+            "url": "https://xiviot.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://xiviot.com/festivos/icons/pwa-512x512.png"
+            }
           },
           {
             "@type": "WebSite",
-            "@id": "https://xiviot.github.io/festivos/#website",
-            "name": "Festivos by XivIoT",
-            "url": "https://xiviot.github.io/festivos/",
+            "@id": "https://xiviot.com/#website",
+            "name": "XivIoT Suite",
+            "url": "https://xiviot.com/",
             "inLanguage": "es-ES",
             "publisher": {
-              "@id": "https://xiviot.github.io/festivos/#organization"
+              "@id": "https://xiviot.com/#organization"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://xiviot.com/festivos/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Suite XivIoT",
+                "item": "https://xiviot.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Festivos by XivIoT",
+                "item": "https://xiviot.com/festivos/"
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://xiviot.com/festivos/#webpage",
+            "url": "https://xiviot.com/festivos/",
+            "name": "Festivos by XivIoT – Calendario laboral, festivos y puentes",
+            "description": "Consulta de un vistazo los festivos nacionales, autonómicos y locales del año y descubre los mejores puentes con Festivos by XivIoT. Funciona 100% offline.",
+            "inLanguage": "es-ES",
+            "isPartOf": {
+              "@id": "https://xiviot.com/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://xiviot.com/festivos/#breadcrumb"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://xiviot.com/festivos/og-image.png",
+              "width": 1200,
+              "height": 630
+            },
+            "about": {
+              "@id": "https://xiviot.com/festivos/#app"
             }
           },
           {
             "@type": "WebApplication",
-            "@id": "https://xiviot.github.io/festivos/#app",
+            "@id": "https://xiviot.com/festivos/#app",
             "name": "Festivos by XivIoT",
+            "url": "https://xiviot.com/festivos/",
             "applicationCategory": "UtilitiesApplication",
+            "applicationSubCategory": "CalendarApplication",
             "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript. Installable PWA with offline cache.",
             "inLanguage": "es-ES",
-            "description": "Aplicación web progresiva para consultar días festivos nacionales, autonómicos y locales, calcular puentes del año y funcionar 100% sin conexión.",
+            "isAccessibleForFree": true,
+            "image": "https://xiviot.com/festivos/og-image.png",
+            "screenshot": "https://xiviot.com/festivos/og-image.png",
+            "description": "Aplicación web progresiva para consultar días festivos nacionales, autonómicos y locales de más de 8.100 municipios españoles y otros países, detectar puentes del año y funcionar 100% sin conexión.",
+            "featureList": [
+              "Festivos nacionales, autonómicos y locales oficiales por ciudad",
+              "Detección automática de puentes y fines de semana largos",
+              "Cuenta atrás al próximo festivo y próximo puente",
+              "PWA instalable con funcionamiento 100% offline"
+            ],
+            "publisher": {
+              "@id": "https://xiviot.com/#organization"
+            },
             "creator": {
-              "@id": "https://xiviot.github.io/festivos/#organization"
+              "@id": "https://xiviot.com/#organization"
             },
             "offers": {
               "@type": "Offer",
@@ -181,7 +264,7 @@
         <header style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid #e5e5e5;">
           <strong style="font-size: 16px; letter-spacing: -0.01em;">Festivos by XivIoT</strong>
           <a
-            href="https://xivitoo.github.io/"
+            href="https://xiviot.com/"
             aria-label="Volver a la Suite"
             style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 12px; border-radius: 12px; border: 1px solid #e5e5e5; background: #fafafa; color: #262626; font-size: 12px; font-weight: 600; text-decoration: none; white-space: nowrap;"
           >

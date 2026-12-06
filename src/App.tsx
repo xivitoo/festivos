@@ -203,19 +203,31 @@ export default function App() {
   const cityDisplayName = selectedCity?.name || countryLabel;
   const citySubtitle = selectedCity?.subtitle || '';
 
-  // Dynamic SEO title & meta description per country, city and year
+  // Dynamic SEO title, social cards & canonical per country, city and year
   useEffect(() => {
     const locationLabel =
       selectedCity && selectedCity.id !== ''
         ? `${selectedCity.name} (${countryLabel})`
         : countryLabel;
-    document.title = `Festivos ${locationLabel} ${year} – Festivos by XivIoT`;
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) {
-      metaDesc.setAttribute(
-        'content',
-        `Consulta todos los festivos nacionales, autonómicos y locales de ${locationLabel} en ${year}, cuenta atrás y puentes del año en Festivos by XivIoT.`,
-      );
+    const title = `Festivos ${locationLabel} ${year} – Festivos by XivIoT`;
+    const description = `Consulta todos los festivos nacionales, autonómicos y locales de ${locationLabel} en ${year}, cuenta atrás y puentes del año en Festivos by XivIoT.`;
+
+    document.title = title;
+
+    const setMeta = (selector: string, content: string) => {
+      const el = document.querySelector(selector);
+      if (el) el.setAttribute('content', content);
+    };
+
+    setMeta('meta[name="description"]', description);
+    setMeta('meta[property="og:title"]', title);
+    setMeta('meta[property="og:description"]', description);
+    setMeta('meta[name="twitter:title"]', title);
+    setMeta('meta[name="twitter:description"]', description);
+
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) {
+      canonical.setAttribute('href', 'https://xiviot.com/festivos/');
     }
   }, [countryLabel, selectedCity, year]);
 
