@@ -25,6 +25,7 @@ export interface CityOption {
   regionCode: string;
   ancestorCodes?: string[];
   esMeta?: {
+    ine?: string;
     regionSlug: string;
     provinceSlug: string;
     citySlug: string;

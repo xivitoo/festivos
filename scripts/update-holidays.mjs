@@ -16,6 +16,7 @@ const citiesPath = path.join(rootDir, 'public', 'data', 'es_cities.json');
 
 const NAGER_BASE_URL = 'https://date.nager.at/api/v3';
 const CN_BASE_URL = 'https://calendariosnacionales.com/es/v1';
+const FESTIVOS_IO_BASE_URL = 'https://festivos.io/v1';
 
 const CN_TO_ISO_REGION = {
   AND: 'ES-AN',
@@ -99,8 +100,9 @@ async function main() {
     }
   }
 
-  // Fetch Calendarios Nacionales todo.json for available years to extract 8,132 municipalities + top city local backups
+  // Fetch Calendarios Nacionales todo.json for available years to extract 8,132 municipalities + INE codes
   const topCitiesHolidays = {};
+  const topCityMeta = [];
   let citiesIndexPayload = null;
 
   for (const year of [currentYear - 1, currentYear, currentYear + 1]) {
@@ -133,7 +135,13 @@ async function main() {
             });
 
             for (const m of p.municipalities || []) {
-              cities.push([m.name, m.slug, provIdx]);
+              cities.push([m.name, m.slug, provIdx, m.ine || '']);
+              if (TOP_CITY_SLUGS.has(m.slug) && m.ine) {
+                topCityMeta.push({
+                  key: `${r.slug}/${p.slug}/${m.slug}`,
+                  ine: m.ine,
+                });
+              }
             }
           }
         }
@@ -151,7 +159,26 @@ async function main() {
           for (const m of p.municipalities || []) {
             if (TOP_CITY_SLUGS.has(m.slug)) {
               const key = `${r.slug}/${p.slug}/${m.slug}`;
+              let festivosIoHolidays = null;
+
+              if (m.ine) {
+                try {
+                  const fio = await fetchJson(`${FESTIVOS_IO_BASE_URL}/${year}/municipio/${m.ine}.json`);
+                  if (Array.isArray(fio.holidays)) {
+                    festivosIoHolidays = fio.holidays.map((h) => ({
+                      date: h.date,
+                      name: h.name?.es || Object.values(h.name || {})[0] || 'Festivo',
+                      level: h.level,
+                    }));
+                  }
+                } catch {
+                  // Fallback to todo.json data
+                }
+              }
+
               yearLocals[key] = {
+                ine: m.ine || '',
+                festivosIo: festivosIoHolidays,
                 regional: r.holidays || [],
                 provincial: p.holidays || [],
                 local: m.holidays || [],
@@ -168,13 +195,40 @@ async function main() {
     }
   }
 
+  // Ensure currentYear + 1 also tries festivos.io directly if todo.json wasn't published yet
+  if (topCityMeta.length > 0 && !topCitiesHolidays[String(currentYear + 1)]) {
+    const nextYear = String(currentYear + 1);
+    const nextLocals = {};
+    for (const meta of topCityMeta) {
+      try {
+        const fio = await fetchJson(`${FESTIVOS_IO_BASE_URL}/${nextYear}/municipio/${meta.ine}.json`);
+        if (Array.isArray(fio.holidays)) {
+          nextLocals[meta.key] = {
+            ine: meta.ine,
+            festivosIo: fio.holidays.map((h) => ({
+              date: h.date,
+              name: h.name?.es || Object.values(h.name || {})[0] || 'Festivo',
+              level: h.level,
+            })),
+          };
+        }
+      } catch {
+        // Ignore if year not available yet
+      }
+    }
+    if (Object.keys(nextLocals).length > 0) {
+      topCitiesHolidays[nextYear] = nextLocals;
+      console.log(`  - Saved festivos.io top cities backup for ${nextYear}: ${Object.keys(nextLocals).length} ciudades`);
+    }
+  }
+
   fs.mkdirSync(path.dirname(festivosPath), {recursive: true});
 
   fs.writeFileSync(
     festivosPath,
     JSON.stringify(
       {
-        source: 'Nager.Date + Calendarios Nacionales',
+        source: 'festivos.io (CC BY 4.0) + Nager.Date + Calendarios Nacionales',
         updatedAt: new Date().toISOString(),
         defaultCountry: 'ES',
         countries,

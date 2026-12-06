@@ -1,6 +1,6 @@
 {
-  "source": "Nager.Date + Calendarios Nacionales",
-  "updatedAt": "2026-12-04T21:07:33.019Z",
+  "source": "festivos.io (CC BY 4.0) + Nager.Date + Calendarios Nacionales",
+  "updatedAt": "2026-12-06T09:36:28.708Z",
   "defaultCountry": "ES",
   "countries": [
     {
@@ -2741,6 +2741,79 @@
   "topCitiesHolidays": {
     "2025": {
       "and/cordoba/cordoba": {
+        "ine": "14021",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-02-28",
+            "name": "Día de Andalucía",
+            "level": "regional"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-09-08",
+            "name": "Velada de Nuestra Señora de la Fuensanta",
+            "level": "local"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2025-10-24",
+            "name": "Día de San Rafael, Custodio de Córdoba",
+            "level": "local"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-02-28",
@@ -2787,6 +2860,79 @@
         ]
       },
       "and/granada/granada": {
+        "ine": "18087",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-02",
+            "name": "Día de la Toma de Granada",
+            "level": "local"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-02-28",
+            "name": "Día de Andalucía",
+            "level": "regional"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-06-19",
+            "name": "Corpus Christi",
+            "level": "local"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-02-28",
@@ -2833,6 +2979,79 @@
         ]
       },
       "and/malaga/malaga": {
+        "ine": "29067",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-02-28",
+            "name": "Día de Andalucía",
+            "level": "regional"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-08-19",
+            "name": "Incorporación de Málaga a la Corona de Castilla",
+            "level": "local"
+          },
+          {
+            "date": "2025-09-08",
+            "name": "Nuestra Senora de la Victoria",
+            "level": "local"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-02-28",
@@ -2879,6 +3098,79 @@
         ]
       },
       "and/sevilla/sevilla": {
+        "ine": "41091",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-02-28",
+            "name": "Día de Andalucía",
+            "level": "regional"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-07",
+            "name": "Miércoles de Feria de Abril",
+            "level": "local"
+          },
+          {
+            "date": "2025-06-19",
+            "name": "Corpus Christi",
+            "level": "local"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-02-28",
@@ -2925,6 +3217,69 @@
         ]
       },
       "ara/zaragoza/zaragoza": {
+        "ine": "50297",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-23",
+            "name": "San Jorge/Día de Aragón",
+            "level": "regional"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-17",
@@ -2952,6 +3307,79 @@
         "local": []
       },
       "ast/asturias/gijon": {
+        "ine": "33024",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-03-04",
+            "name": "Carnaval/Antroxu",
+            "level": "local"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-06-30",
+            "name": "Dia siguiente a la festividad de San Pedro",
+            "level": "local"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-09-08",
+            "name": "Día de Asturias",
+            "level": "regional"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-17",
@@ -2979,6 +3407,79 @@
         "local": []
       },
       "ast/asturias/oviedo": {
+        "ine": "33044",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-06-10",
+            "name": "Martes de Campo",
+            "level": "local"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-09-08",
+            "name": "Día de Asturias",
+            "level": "regional"
+          },
+          {
+            "date": "2025-09-22",
+            "name": "Lunes posterior a San Mateo",
+            "level": "local"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-17",
@@ -3006,6 +3507,74 @@
         "local": []
       },
       "can/santa-cruz-de-tenerife/santa-cruz-de-tenerife": {
+        "ine": "38038",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-03-04",
+            "name": "Martes de Carnaval",
+            "level": "local"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-02",
+            "name": "Festividad del Día de la Cruz",
+            "level": "local"
+          },
+          {
+            "date": "2025-05-30",
+            "name": "Día de Canarias",
+            "level": "regional"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-17",
@@ -3026,6 +3595,84 @@
         "local": []
       },
       "cat/barcelona/barcelona": {
+        "ine": "08019",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-21",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-06-09",
+            "name": "Segunda Pascua (Pascua Granada)",
+            "level": "local"
+          },
+          {
+            "date": "2025-06-24",
+            "name": "San Juan",
+            "level": "regional"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-09-11",
+            "name": "Fiesta Nacional de Cataluña",
+            "level": "regional"
+          },
+          {
+            "date": "2025-09-24",
+            "name": "Virgen de la Merced",
+            "level": "local"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-26",
+            "name": "San Esteban",
+            "level": "regional"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-21",
@@ -3075,6 +3722,79 @@
         ]
       },
       "ceu/ceuta/ceuta": {
+        "ine": "51001",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-03-31",
+            "name": "Eidul Fitr (Fiesta de Culminación del Ramadán)",
+            "level": "local"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-06-06",
+            "name": "Fiesta del Sacrificio - Eidul Adha",
+            "level": "regional"
+          },
+          {
+            "date": "2025-06-13",
+            "name": "San Antonio",
+            "level": "local"
+          },
+          {
+            "date": "2025-08-05",
+            "name": "Nuestra Señora de África",
+            "level": "regional"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-17",
@@ -3102,6 +3822,79 @@
         "local": []
       },
       "clm/toledo/toledo": {
+        "ine": "45168",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-23",
+            "name": "San Ildefonso",
+            "level": "local"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-21",
+            "name": "Lunes de Pascua",
+            "level": "local"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-31",
+            "name": "Día de Castilla-La Mancha",
+            "level": "regional"
+          },
+          {
+            "date": "2025-06-19",
+            "name": "Fiesta del Corpus Christi",
+            "level": "regional"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-17",
@@ -3148,6 +3941,79 @@
         ]
       },
       "cnt/cantabria/santander": {
+        "ine": "39075",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-06-09",
+            "name": "Virgen del Mar",
+            "level": "local"
+          },
+          {
+            "date": "2025-07-25",
+            "name": "Apóstol Santiago",
+            "level": "local"
+          },
+          {
+            "date": "2025-07-28",
+            "name": "Día de las Instituciones de Cantabria",
+            "level": "regional"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-09-15",
+            "name": "La Bien Aparecida",
+            "level": "regional"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-17",
@@ -3175,6 +4041,79 @@
         "local": []
       },
       "cyl/valladolid/valladolid": {
+        "ine": "47186",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-23",
+            "name": "Fiesta de Castilla y León",
+            "level": "regional"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-13",
+            "name": "San Pedro Regalado",
+            "level": "local"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-09-08",
+            "name": "Nuestra Señora de San Lorenzo",
+            "level": "local"
+          },
+          {
+            "date": "2025-10-13",
+            "name": "Lunes siguiente al día de la Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-17",
@@ -3217,6 +4156,79 @@
         ]
       },
       "eus/alava/vitoria-gasteiz": {
+        "ine": "01059",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-21",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2025-04-28",
+            "name": "San Prudencio",
+            "level": "local"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-07-25",
+            "name": "Santiago Apóstol/Día Nacional de Galicia",
+            "level": "national"
+          },
+          {
+            "date": "2025-08-05",
+            "name": "Virgen Blanca",
+            "level": "local"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-17",
@@ -3259,6 +4271,79 @@
         ]
       },
       "eus/vizcaya/bilbao": {
+        "ine": "48020",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-21",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-07-25",
+            "name": "Santiago Apóstol/Día Nacional de Galicia",
+            "level": "national"
+          },
+          {
+            "date": "2025-07-31",
+            "name": "San Ignacio de Loyola",
+            "level": "local"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-08-22",
+            "name": "Viernes de la Semana Grande",
+            "level": "local"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-17",
@@ -3301,6 +4386,79 @@
         ]
       },
       "gal/pontevedra/vigo": {
+        "ine": "36057",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-03-04",
+            "name": "Martes de Entroido",
+            "level": "local"
+          },
+          {
+            "date": "2025-03-28",
+            "name": "festa da Reconquista",
+            "level": "local"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-17",
+            "name": "Día de las Letras Gallegas",
+            "level": "regional"
+          },
+          {
+            "date": "2025-07-25",
+            "name": "Santiago Apóstol/Día Nacional de Galicia",
+            "level": "national"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-17",
@@ -3328,6 +4486,79 @@
         "local": []
       },
       "mad/madrid/madrid": {
+        "ine": "28079",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-02",
+            "name": "Fiesta de la Comunidad de Madrid",
+            "level": "regional"
+          },
+          {
+            "date": "2025-05-15",
+            "name": "San Isidro Labrador",
+            "level": "local"
+          },
+          {
+            "date": "2025-07-25",
+            "name": "Santiago Apóstol/Día Nacional de Galicia",
+            "level": "national"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-11-10",
+            "name": "Nuestra Señora de la Almudena",
+            "level": "local"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-17",
@@ -3355,6 +4586,79 @@
         "local": []
       },
       "mel/melilla/melilla": {
+        "ine": "52001",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-03-31",
+            "name": "Fiesta del Eid Fitr",
+            "level": "regional"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-06-06",
+            "name": "Fiesta del Sacrificio - Aid Al Adha",
+            "level": "regional"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-09-08",
+            "name": "Día de Nuestra Señora la Virgen de la Victoria",
+            "level": "local"
+          },
+          {
+            "date": "2025-09-17",
+            "name": "Día de Melilla",
+            "level": "local"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-03-31",
@@ -3382,6 +4686,79 @@
         "local": []
       },
       "mur/murcia/murcia": {
+        "ine": "30030",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-03-19",
+            "name": "San José",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-22",
+            "name": "Bando de la Huerta",
+            "level": "local"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-06-09",
+            "name": "Día de la Región de Murcia",
+            "level": "regional"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-09-16",
+            "name": "Romería de la Virgen de la Fuensanta",
+            "level": "local"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-03-19",
@@ -3409,6 +4786,79 @@
         "local": []
       },
       "rio/la-rioja/logrono": {
+        "ine": "26089",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-17",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-21",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-06-09",
+            "name": "Día de la Rioja",
+            "level": "regional"
+          },
+          {
+            "date": "2025-06-11",
+            "name": "San Bernabé",
+            "level": "local"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-09-22",
+            "name": "Traslado de San Mateo",
+            "level": "local"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-04-17",
@@ -3436,6 +4886,84 @@
         "local": []
       },
       "val/valencia/valencia": {
+        "ine": "46250",
+        "festivosIo": [
+          {
+            "date": "2025-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2025-01-22",
+            "name": "San Vicente Mártir, patrón de la ciudad de València",
+            "level": "local"
+          },
+          {
+            "date": "2025-03-19",
+            "name": "San José",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-18",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2025-04-21",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2025-04-28",
+            "name": "San Vicente Ferrer, patrón de la Comunidad Valenciana",
+            "level": "local"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2025-06-24",
+            "name": "San Juan",
+            "level": "regional"
+          },
+          {
+            "date": "2025-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2025-10-09",
+            "name": "Día de la Comunitat Valenciana",
+            "level": "regional"
+          },
+          {
+            "date": "2025-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2025-03-19",
@@ -3472,6 +5000,79 @@
     },
     "2026": {
       "and/cordoba/cordoba": {
+        "ine": "14021",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-02-28",
+            "name": "Día de Andalucía",
+            "level": "regional"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-09-08",
+            "name": "Velada de Nuestra Señora de la Fuensanta",
+            "level": "local"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-10-24",
+            "name": "Día de San Rafael, Custodio de Córdoba",
+            "level": "local"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-02-28",
@@ -3521,6 +5122,79 @@
         ]
       },
       "and/granada/granada": {
+        "ine": "18087",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-02",
+            "name": "Festividad de la Toma de Granada",
+            "level": "local"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-02-28",
+            "name": "Día de Andalucía",
+            "level": "regional"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-06-04",
+            "name": "Festividad del Corpus Christi",
+            "level": "local"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-02-28",
@@ -3570,6 +5244,79 @@
         ]
       },
       "and/malaga/malaga": {
+        "ine": "29067",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-02-28",
+            "name": "Día de Andalucía",
+            "level": "regional"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-08-19",
+            "name": "Incorporación de Málaga a la corona de Castilla",
+            "level": "local"
+          },
+          {
+            "date": "2026-09-08",
+            "name": "Día de Nuestra Señora de la Victoria",
+            "level": "local"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-02-28",
@@ -3619,6 +5366,79 @@
         ]
       },
       "and/sevilla/sevilla": {
+        "ine": "41091",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-02-28",
+            "name": "Día de Andalucía",
+            "level": "regional"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-22",
+            "name": "Miércoles de Feria",
+            "level": "local"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-06-04",
+            "name": "Corpus Christi",
+            "level": "local"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-02-28",
@@ -3668,6 +5488,79 @@
         ]
       },
       "ara/zaragoza/zaragoza": {
+        "ine": "50297",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-29",
+            "name": "San Valero",
+            "level": "local"
+          },
+          {
+            "date": "2026-03-05",
+            "name": "Cincomarzada",
+            "level": "local"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-23",
+            "name": "San Jorge/Día de Aragón",
+            "level": "regional"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-04-02",
@@ -3717,6 +5610,79 @@
         ]
       },
       "ast/asturias/gijon": {
+        "ine": "33024",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-02-17",
+            "name": "Carnaval/Antroxu",
+            "level": "local"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-06-29",
+            "name": "San Pedro",
+            "level": "local"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-09-08",
+            "name": "Día de Asturias",
+            "level": "regional"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-04-02",
@@ -3766,6 +5732,79 @@
         ]
       },
       "ast/asturias/oviedo": {
+        "ine": "33044",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-26",
+            "name": "Martes de Campo",
+            "level": "local"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-09-08",
+            "name": "Día de Asturias",
+            "level": "regional"
+          },
+          {
+            "date": "2026-09-21",
+            "name": "San Mateo",
+            "level": "local"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-04-02",
@@ -3815,6 +5854,74 @@
         ]
       },
       "can/santa-cruz-de-tenerife/santa-cruz-de-tenerife": {
+        "ine": "38038",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-02-17",
+            "name": "Martes de Carnaval",
+            "level": "local"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-04",
+            "name": "Festividad del Día de la Cruz",
+            "level": "local"
+          },
+          {
+            "date": "2026-05-30",
+            "name": "Día de Canarias",
+            "level": "regional"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-04-02",
@@ -3864,6 +5971,79 @@
         ]
       },
       "cat/barcelona/barcelona": {
+        "ine": "08019",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-06",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-25",
+            "name": "Segona Pasqua",
+            "level": "local"
+          },
+          {
+            "date": "2026-06-24",
+            "name": "San Juan",
+            "level": "regional"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-09-11",
+            "name": "Fiesta Nacional de Cataluña",
+            "level": "regional"
+          },
+          {
+            "date": "2026-09-24",
+            "name": "Virgen de la Merced",
+            "level": "local"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-26",
+            "name": "San Esteban",
+            "level": "regional"
+          }
+        ],
         "regional": [
           {
             "date": "2026-04-06",
@@ -3913,6 +6093,79 @@
         ]
       },
       "ceu/ceuta/ceuta": {
+        "ine": "51001",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-03-20",
+            "name": "Eidul Fitr (Fiesta de Culminación del Ramadán)",
+            "level": "local"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-27",
+            "name": "Fiesta Sacrificio-Eidul Adha",
+            "level": "regional"
+          },
+          {
+            "date": "2026-06-13",
+            "name": "San Antonio",
+            "level": "local"
+          },
+          {
+            "date": "2026-08-05",
+            "name": "Nuestra Señora de África",
+            "level": "regional"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-09-02",
+            "name": "Día de Ceuta",
+            "level": "regional"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-04-02",
@@ -3962,6 +6215,79 @@
         ]
       },
       "clm/toledo/toledo": {
+        "ine": "45168",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-23",
+            "name": "San Ildefonso",
+            "level": "local"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-06",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-06-04",
+            "name": "Corpus Christi",
+            "level": "regional"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2026-11-26",
+            "name": "40 aniversario de Toledo Patrimonio de la Humanidad (UNESCO)",
+            "level": "local"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-04-02",
@@ -3998,19 +6324,92 @@
             "date": "2026-01-23",
             "name": "Fiesta local",
             "scope": "local",
-            "source": "Seguridad Social",
-            "sourceUrl": "https://www.seg-social.es/wps/PA_POINCALAB/CalendarioServlet?exportacion=CSV&tipo=0"
+            "source": "DOCM núm. 240, de 12-12-2025",
+            "sourceUrl": "https://docm.jccm.es/docm/verArchivoHtml.do?ruta=2025%2F12%2F12%2Fhtml%2F2025_9468.html&tipo=rutaDocm"
           },
           {
             "date": "2026-11-26",
             "name": "Fiesta local",
             "scope": "local",
-            "source": "Seguridad Social",
-            "sourceUrl": "https://www.seg-social.es/wps/PA_POINCALAB/CalendarioServlet?exportacion=CSV&tipo=0"
+            "source": "DOCM núm. 240, de 12-12-2025",
+            "sourceUrl": "https://docm.jccm.es/docm/verArchivoHtml.do?ruta=2025%2F12%2F12%2Fhtml%2F2025_9468.html&tipo=rutaDocm"
           }
         ]
       },
       "cnt/cantabria/santander": {
+        "ine": "39075",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-25",
+            "name": "Virgen del Mar",
+            "level": "local"
+          },
+          {
+            "date": "2026-07-25",
+            "name": "Apostol Santiago",
+            "level": "local"
+          },
+          {
+            "date": "2026-07-28",
+            "name": "Día de las Instituciones de Cantabria",
+            "level": "regional"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-09-15",
+            "name": "La Bien Aparecida",
+            "level": "regional"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-04-02",
@@ -4060,6 +6459,79 @@
         ]
       },
       "cyl/valladolid/valladolid": {
+        "ine": "47186",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-23",
+            "name": "Fiesta de Castilla y León",
+            "level": "regional"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-13",
+            "name": "San Pedro Regalado",
+            "level": "local"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-09-08",
+            "name": "Nuestra Señora de San Lorenzo",
+            "level": "local"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-04-02",
@@ -4109,6 +6581,79 @@
         ]
       },
       "eus/alava/vitoria-gasteiz": {
+        "ine": "01059",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-03-19",
+            "name": "San José",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-06",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2026-04-28",
+            "name": "San Prudencio",
+            "level": "local"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-07-25",
+            "name": "Santiago Apóstol/Día Nacional de Galicia",
+            "level": "national"
+          },
+          {
+            "date": "2026-08-05",
+            "name": "Virgen Blanca",
+            "level": "local"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-03-19",
@@ -4158,6 +6703,79 @@
         ]
       },
       "eus/vizcaya/bilbao": {
+        "ine": "48020",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-03-19",
+            "name": "San José",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-06",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-07-25",
+            "name": "Santiago Apóstol/Día Nacional de Galicia",
+            "level": "national"
+          },
+          {
+            "date": "2026-07-31",
+            "name": "San Ignacio de Loyola",
+            "level": "local"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-08-28",
+            "name": "Viernes de la Semana Grande",
+            "level": "local"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-03-19",
@@ -4207,6 +6825,79 @@
         ]
       },
       "gal/pontevedra/vigo": {
+        "ine": "36057",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-03-19",
+            "name": "San José",
+            "level": "national"
+          },
+          {
+            "date": "2026-03-28",
+            "name": "festa da Reconquista",
+            "level": "local"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-06-24",
+            "name": "San Juan",
+            "level": "regional"
+          },
+          {
+            "date": "2026-07-25",
+            "name": "Santiago Apóstol/Día Nacional de Galicia",
+            "level": "national"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-08-17",
+            "name": "San Roque",
+            "level": "local"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-03-19",
@@ -4256,6 +6947,79 @@
         ]
       },
       "mad/madrid/madrid": {
+        "ine": "28079",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-02",
+            "name": "Fiesta de la Comunidad de Madrid",
+            "level": "regional"
+          },
+          {
+            "date": "2026-05-15",
+            "name": "San Isidro Labrador",
+            "level": "local"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-11-02",
+            "name": "Día siguiente a Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2026-11-09",
+            "name": "Nuestra Señora de la Almudena",
+            "level": "local"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-04-02",
@@ -4305,6 +7069,79 @@
         ]
       },
       "mel/melilla/melilla": {
+        "ine": "52001",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-03-20",
+            "name": "Fiesta del Eid Fitr",
+            "level": "regional"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-05-27",
+            "name": "Fiesta Sacrificio-Aid al Adha",
+            "level": "regional"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-09-08",
+            "name": "Día de Nuestra Señora la Virgen de la Victoria",
+            "level": "local"
+          },
+          {
+            "date": "2026-09-17",
+            "name": "Día de Melilla",
+            "level": "local"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-03-20",
@@ -4354,6 +7191,79 @@
         ]
       },
       "mur/murcia/murcia": {
+        "ine": "30030",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-03-19",
+            "name": "San José",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-07",
+            "name": "Bando de la Huerta",
+            "level": "local"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-06-09",
+            "name": "Día de la Región de Murcia",
+            "level": "regional"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-09-15",
+            "name": "Romería de la Virgen de la Fuensanta",
+            "level": "local"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-03-19",
@@ -4403,6 +7313,79 @@
         ]
       },
       "rio/la-rioja/logrono": {
+        "ine": "26089",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-02",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-06",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-06-09",
+            "name": "Día de la Rioja",
+            "level": "regional"
+          },
+          {
+            "date": "2026-06-11",
+            "name": "San Bernabé",
+            "level": "local"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-09-21",
+            "name": "San Mateo",
+            "level": "local"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-07",
+            "name": "Lunes siguiente al Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-04-02",
@@ -4452,6 +7435,79 @@
         ]
       },
       "val/valencia/valencia": {
+        "ine": "46250",
+        "festivosIo": [
+          {
+            "date": "2026-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2026-01-22",
+            "name": "San Vicente Mártir, patrón de la ciudad de València",
+            "level": "local"
+          },
+          {
+            "date": "2026-03-19",
+            "name": "San José",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-03",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2026-04-06",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2026-04-13",
+            "name": "San Vicente Ferrer, patrón de la Comunidad Valenciana",
+            "level": "local"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2026-06-24",
+            "name": "San Juan",
+            "level": "regional"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "Asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2026-10-09",
+            "name": "Día de la Comunitat Valenciana",
+            "level": "regional"
+          },
+          {
+            "date": "2026-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2026-03-19",
@@ -4503,6 +7559,79 @@
     },
     "2027": {
       "and/cordoba/cordoba": {
+        "ine": "14021",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-01",
+            "name": "Día de Andalucía",
+            "level": "regional"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2027-09-08",
+            "name": "Velada de Nuestra Señora de la Fuensanta",
+            "level": "local"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-10-25",
+            "name": "Festivo local",
+            "level": "local"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-01",
@@ -4545,6 +7674,79 @@
         ]
       },
       "and/granada/granada": {
+        "ine": "18087",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-01",
+            "name": "Día de Andalucía",
+            "level": "regional"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-03",
+            "name": "Festivo local",
+            "level": "local"
+          },
+          {
+            "date": "2027-05-27",
+            "name": "Festivo local",
+            "level": "local"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-01",
@@ -4587,6 +7789,79 @@
         ]
       },
       "and/malaga/malaga": {
+        "ine": "29067",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-01",
+            "name": "Día de Andalucía",
+            "level": "regional"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2027-08-19",
+            "name": "Incorporación de Málaga a la corona de Castilla",
+            "level": "local"
+          },
+          {
+            "date": "2027-09-08",
+            "name": "Día de Nuestra Señora de la Victoria",
+            "level": "local"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-01",
@@ -4629,6 +7904,79 @@
         ]
       },
       "and/sevilla/sevilla": {
+        "ine": "41091",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-01",
+            "name": "Día de Andalucía",
+            "level": "regional"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-04-14",
+            "name": "Festivo local",
+            "level": "local"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-27",
+            "name": "Festivo local",
+            "level": "local"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-01",
@@ -4671,6 +8019,79 @@
         ]
       },
       "ara/zaragoza/zaragoza": {
+        "ine": "50297",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-29",
+            "name": "San Valero",
+            "level": "local"
+          },
+          {
+            "date": "2027-03-05",
+            "name": "Cincomarzada",
+            "level": "local"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-04-23",
+            "name": "San Jorge/Día de Aragón",
+            "level": "regional"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-25",
@@ -4713,6 +8134,79 @@
         ]
       },
       "ast/asturias/gijon": {
+        "ine": "33024",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-02-09",
+            "name": "Carnaval/Antroxu",
+            "level": "local"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-06-29",
+            "name": "San Pedro",
+            "level": "local"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2027-09-08",
+            "name": "Día de Asturias",
+            "level": "regional"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-25",
@@ -4755,6 +8249,79 @@
         ]
       },
       "ast/asturias/oviedo": {
+        "ine": "33044",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-18",
+            "name": "Martes de Campo",
+            "level": "local"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2027-09-08",
+            "name": "Día de Asturias",
+            "level": "regional"
+          },
+          {
+            "date": "2027-09-21",
+            "name": "San Mateo",
+            "level": "local"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-25",
@@ -4797,6 +8364,74 @@
         ]
       },
       "can/santa-cruz-de-tenerife/santa-cruz-de-tenerife": {
+        "ine": "38038",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-02-23",
+            "name": "Martes de Carnaval",
+            "level": "local"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-03",
+            "name": "Festividad del Día de la Cruz",
+            "level": "local"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-25",
@@ -4832,6 +8467,69 @@
         ]
       },
       "cat/barcelona/barcelona": {
+        "ine": "08019",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-29",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-06-24",
+            "name": "Día de San Juan",
+            "level": "regional"
+          },
+          {
+            "date": "2027-09-11",
+            "name": "Fiesta Nacional de Cataluña",
+            "level": "regional"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-29",
@@ -4880,6 +8578,79 @@
         ]
       },
       "ceu/ceuta/ceuta": {
+        "ine": "51001",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-10",
+            "name": "Eidul Fitr (Fiesta de Culminación del Ramadán)",
+            "level": "local"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-17",
+            "name": "Eidul Adha-Fiesta Sacrificio",
+            "level": "regional"
+          },
+          {
+            "date": "2027-08-05",
+            "name": "Nuestra Señora de África",
+            "level": "regional"
+          },
+          {
+            "date": "2027-09-02",
+            "name": "Día de Ceuta",
+            "level": "local"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-25",
@@ -4922,6 +8693,69 @@
         ]
       },
       "clm/toledo/toledo": {
+        "ine": "45168",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-27",
+            "name": "Corpus Christi",
+            "level": "regional"
+          },
+          {
+            "date": "2027-05-31",
+            "name": "Día de Castilla-La Mancha",
+            "level": "regional"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-25",
@@ -4964,6 +8798,79 @@
         ]
       },
       "cnt/cantabria/santander": {
+        "ine": "39075",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-17",
+            "name": "Virgen del Mar",
+            "level": "local"
+          },
+          {
+            "date": "2027-07-28",
+            "name": "Día de las Instituciones de Cantabria",
+            "level": "regional"
+          },
+          {
+            "date": "2027-08-30",
+            "name": "Santos Mártires Emeterio y Celedonio",
+            "level": "local"
+          },
+          {
+            "date": "2027-09-15",
+            "name": "La Bien Aparecida",
+            "level": "regional"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-25",
@@ -5006,6 +8913,79 @@
         ]
       },
       "cyl/valladolid/valladolid": {
+        "ine": "47186",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-04-23",
+            "name": "Fiesta de Castilla y León",
+            "level": "regional"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-13",
+            "name": "San Pedro Regalado",
+            "level": "local"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2027-09-08",
+            "name": "Nuestra Señora de San Lorenzo",
+            "level": "local"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-25",
@@ -5048,6 +9028,79 @@
         ]
       },
       "eus/alava/vitoria-gasteiz": {
+        "ine": "01059",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-29",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2027-04-28",
+            "name": "San Prudencio",
+            "level": "local"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-08-05",
+            "name": "Virgen Blanca",
+            "level": "local"
+          },
+          {
+            "date": "2027-10-07",
+            "name": "Aniversario 1er Gobierno Euskadi",
+            "level": "regional"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-25",
@@ -5090,6 +9143,79 @@
         ]
       },
       "eus/vizcaya/bilbao": {
+        "ine": "48020",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-29",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-07-31",
+            "name": "San Ignacio de Loyola",
+            "level": "local"
+          },
+          {
+            "date": "2027-08-27",
+            "name": "Viernes de la Semana Grande",
+            "level": "local"
+          },
+          {
+            "date": "2027-10-07",
+            "name": "Aniversario 1er Gobierno Euskadi",
+            "level": "regional"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-25",
@@ -5132,6 +9258,79 @@
         ]
       },
       "gal/pontevedra/vigo": {
+        "ine": "36057",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-19",
+            "name": "San José",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-29",
+            "name": "Festivo local",
+            "level": "local"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-17",
+            "name": "Día de las Letras Gallegas",
+            "level": "regional"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Festivo local",
+            "level": "local"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-19",
@@ -5174,6 +9373,69 @@
         ]
       },
       "mad/madrid/madrid": {
+        "ine": "28079",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-19",
+            "name": "San José",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "Lunes siguiente a asunción de la Virgen",
+            "level": "national"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-19",
@@ -5222,6 +9484,79 @@
         ]
       },
       "mel/melilla/melilla": {
+        "ine": "52001",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-10",
+            "name": "Fiesta del Eid Fitr",
+            "level": "regional"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-05-17",
+            "name": "Fiesta Sacrificio-Aid Al Adha",
+            "level": "regional"
+          },
+          {
+            "date": "2027-09-08",
+            "name": "Día de Nuestra Señora la Virgen de la Victoria",
+            "level": "local"
+          },
+          {
+            "date": "2027-09-17",
+            "name": "Día de Melilla",
+            "level": "local"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-10",
@@ -5264,6 +9599,79 @@
         ]
       },
       "mur/murcia/murcia": {
+        "ine": "30030",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-19",
+            "name": "San José",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-30",
+            "name": "Festivo local",
+            "level": "local"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-06-09",
+            "name": "Día de la Región de Murcia",
+            "level": "regional"
+          },
+          {
+            "date": "2027-09-14",
+            "name": "Festivo local",
+            "level": "local"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-19",
@@ -5306,6 +9714,79 @@
         ]
       },
       "rio/la-rioja/logrono": {
+        "ine": "26089",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-25",
+            "name": "Jueves Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-29",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-06-09",
+            "name": "Día de La Rioja",
+            "level": "regional"
+          },
+          {
+            "date": "2027-06-11",
+            "name": "San Bernabé",
+            "level": "local"
+          },
+          {
+            "date": "2027-09-21",
+            "name": "San Mateo",
+            "level": "local"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-25",
@@ -5348,6 +9829,69 @@
         ]
       },
       "val/valencia/valencia": {
+        "ine": "46250",
+        "festivosIo": [
+          {
+            "date": "2027-01-01",
+            "name": "Año Nuevo",
+            "level": "national"
+          },
+          {
+            "date": "2027-01-06",
+            "name": "Epifanía del Señor",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-19",
+            "name": "San José",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-26",
+            "name": "Viernes Santo",
+            "level": "national"
+          },
+          {
+            "date": "2027-03-29",
+            "name": "Lunes de Pascua",
+            "level": "regional"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Fiesta del Trabajo",
+            "level": "national"
+          },
+          {
+            "date": "2027-10-09",
+            "name": "Día de la Comunitat Valenciana",
+            "level": "regional"
+          },
+          {
+            "date": "2027-10-12",
+            "name": "Fiesta Nacional de España",
+            "level": "national"
+          },
+          {
+            "date": "2027-11-01",
+            "name": "Todos los Santos",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-06",
+            "name": "Día de la Constitución Española",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-08",
+            "name": "Inmaculada Concepción",
+            "level": "national"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Natividad del Señor",
+            "level": "national"
+          }
+        ],
         "regional": [
           {
             "date": "2027-03-19",

@@ -9,6 +9,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT || 3000);
 const NAGER_BASE_URL = 'https://date.nager.at/api/v3';
 const CN_BASE_URL = 'https://calendariosnacionales.com/es/v1';
+const FESTIVOS_IO_BASE_URL = 'https://festivos.io/v1';
 const OPEN_HOLIDAYS_BASE_URL = 'https://openholidaysapi.org';
 
 interface CacheEntry {
@@ -82,7 +83,19 @@ async function startServer() {
     await proxyJson(`${NAGER_BASE_URL}/PublicHolidays/${yearNum}/${countryRaw}`, res);
   });
 
-  // Spanish municipality holidays proxy (Calendarios Nacionales)
+  // Spanish municipality holidays proxy (festivos.io — primary)
+  app.get('/api/festivosio/:year/municipio/:ine', async (req: Request, res: Response) => {
+    const yearNum = validateYear(String(req.params.year || '').trim());
+    const ine = String(req.params.ine || '').trim();
+    if (!yearNum || !/^\d{5}$/.test(ine)) {
+      res.status(400).json({error: 'Invalid municipality INE parameters'});
+      return;
+    }
+
+    await proxyJson(`${FESTIVOS_IO_BASE_URL}/${yearNum}/municipio/${ine}.json`, res);
+  });
+
+  // Spanish municipality holidays proxy (Calendarios Nacionales — fallback)
   app.get(
     '/api/cn/:year/localidades/:regionSlug/:provinceSlug/:citySlug',
     async (req: Request, res: Response) => {

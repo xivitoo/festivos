@@ -447,8 +447,22 @@ export default function App() {
             <p className="text-xs font-semibold text-neutral-900 dark:text-white truncate">
               Festivos by XivIoT
             </p>
-            <p className="text-[11px] text-neutral-500 dark:text-neutral-400">
+            <p className="text-[11px] text-neutral-500 dark:text-neutral-400 truncate">
               Calendario laboral · {year}
+              {countryCode === 'ES' && (
+                <>
+                  {' · '}
+                  <a
+                    href="https://festivos.io"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline decoration-neutral-300 dark:decoration-neutral-700 hover:text-neutral-800 dark:hover:text-neutral-200"
+                  >
+                    festivos.io
+                  </a>
+                  {' (CC BY 4.0)'}
+                </>
+              )}
             </p>
           </div>
           <KofiFooterButton />
@@ -553,6 +567,20 @@ export default function App() {
               </p>
               <p className="text-[11px] text-neutral-500 dark:text-neutral-400">
                 {connectivityLabel}
+                {countryCode === 'ES' && (
+                  <>
+                    {' · '}
+                    <a
+                      href="https://festivos.io"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline decoration-neutral-300 dark:decoration-neutral-700"
+                    >
+                      festivos.io
+                    </a>
+                    {' (CC BY 4.0)'}
+                  </>
+                )}
               </p>
             </div>
             <div className="flex items-center gap-2">
